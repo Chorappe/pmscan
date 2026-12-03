@@ -2,7 +2,7 @@ name: pmscan
 
 on:
   schedule:
-    - cron: "*/15 * * * *"     # var 15:e minut (GitHub kan försena körningar)
+    - cron: "7,22,37,52 * * * *"   # var 15:e minut, utanför hel- och halvtimme då GitHub är mest belastat
   workflow_dispatch: {}         # gör att du kan starta manuellt från fliken Actions
 
 permissions:
