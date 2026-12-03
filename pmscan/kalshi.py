@@ -1,7 +1,9 @@
 """Kalshi: publika endpoints, ingen inloggning krävs för att läsa marknadsdata."""
 from __future__ import annotations
 
+import json
 import logging
+import re
 from typing import Optional
 
 from .common import Event, Http, Market, clean_ask, clean_bid, fnum, parse_ts
@@ -18,6 +20,16 @@ def _px(m: dict, key: str) -> Optional[float]:
         return v
     v = fnum(m.get(key))              # äldre fält i cent
     return v / 100 if v is not None else None
+
+
+def _group(m: dict) -> str:
+    """Identifiera underliggande. Kalshi lägger lag/spelare i custom_strike; annars
+    används undertiteln utan siffror, t.ex. 'Blake Corum: #+'."""
+    cs = m.get("custom_strike")
+    if cs:
+        return json.dumps(cs, sort_keys=True)
+    t = m.get("yes_sub_title") or m.get("subtitle") or ""
+    return re.sub(r"[-+]?\d[\d,.]*", "#", t).strip()
 
 
 def _size(m: dict, key: str) -> Optional[float]:
@@ -73,6 +85,7 @@ class Kalshi:
             cap_strike=fnum(m.get("cap_strike")),
             fee_rate=fee_rate,
             fee_round_cent=True,
+            group=_group(m),
         )
 
     def _active(self, m: dict) -> bool:

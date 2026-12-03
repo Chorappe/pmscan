@@ -17,7 +17,7 @@ CONFIG = {
 
     # Pappershandel
     "paper_max_stake_usd": 100.0,        # max kapital per pappersaffär
-    "paper_max_open_exposure_usd": 5000, # tak för totalt låst papperskapital
+    "paper_max_open_exposure_usd": 3000, # tak för låst papperskapital PER strategi och plattform
     "paper_slippage_per_leg": 0.0,       # extra pris per ben vid papperfyll (0.01 = 1 cent)
     # Öppna pappersaffärer även för strategier som kräver att utfallen är uttömmande
     # (köp-alla-JA). De loggas separat så du ser om de förlorar.
@@ -29,7 +29,7 @@ CONFIG = {
 
     # HTTP
     "http_timeout_s": 20,
-    "http_min_interval_s": 0.12,  # minsta tid mellan anrop (snällt mot API:erna)
+    "http_min_interval_s": 0.25,  # minsta tid mellan anrop (snällt mot API:erna)
 
     "db_path": "pmscan.sqlite",
     "log_path": "pmscan.log",

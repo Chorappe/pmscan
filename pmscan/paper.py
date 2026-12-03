@@ -56,8 +56,9 @@ class Store:
         self.db.commit()
 
     # ---------- pappershandel ----------
-    def open_exposure(self) -> float:
-        r = self.db.execute("SELECT COALESCE(SUM(cost),0) FROM trades WHERE status='open'").fetchone()
+    def open_exposure(self, venue: str, strategy: str) -> float:
+        r = self.db.execute("SELECT COALESCE(SUM(cost),0) FROM trades WHERE status='open'"
+                            " AND venue=? AND strategy=?", (venue, strategy)).fetchone()
         return r[0]
 
     def has_open(self, opp: Opportunity) -> bool:

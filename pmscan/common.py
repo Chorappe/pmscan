@@ -32,6 +32,7 @@ class Market:
     fee_round_cent: bool = False # Kalshi avrundar avgiften uppåt till hel cent
     token_yes: Optional[str] = None
     token_no: Optional[str] = None
+    group: Optional[str] = None  # vilken underliggande en tröskelmarknad gäller (lag, spelare ...)
 
 
 @dataclass

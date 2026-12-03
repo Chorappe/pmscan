@@ -75,6 +75,21 @@ def test_ladder_less():
     assert {(l.market_id, l.side) for l in o.legs} == {("LT100", "yes"), ("LT90", "no")}
 
 
+def test_ladder_ignores_different_underlyings():
+    # Två lag i samma spread-event: inte jämförbara
+    a = mk("KC4", .50, .52, strike_type="greater", floor_strike=3.5, group="KC")
+    b = mk("LAR17", .60, .62, strike_type="greater", floor_strike=16.5, group="LAR")
+    assert ladder(Event("kalshi", "E", "E", False, [a, b])) is None
+    b.group = "KC"
+    assert ladder(Event("kalshi", "E", "E", False, [a, b])) is not None
+
+
+def test_kalshi_group_from_custom_strike():
+    from pmscan.kalshi import _group
+    assert _group({"custom_strike": {"football_team": "x"}}) == '{"football_team": "x"}'
+    assert _group({"yes_sub_title": "Blake Corum: 40+"}) == _group({"yes_sub_title": "Blake Corum: 110+"})
+
+
 def test_ladder_consistent_none():
     a = mk("GT90", .60, .62, strike_type="greater", floor_strike=90)
     b = mk("GT100", .40, .42, strike_type="greater", floor_strike=100)

@@ -136,27 +136,30 @@ def me_all_yes(ev: Event, max_legs: int) -> Optional[Opportunity]:
 
 
 def ladder(ev: Event) -> Optional[Opportunity]:
-    """Bästa monotonicitetsbrottet i eventet."""
+    """Bästa monotonicitetsbrottet i eventet. Jämför bara marknader med samma
+    underliggande (samma lag/spelare), annars blir det falsklarm."""
     if ev.mutually_exclusive:
         return None
-    best: Optional[Opportunity] = None
-    up = sorted([m for m in ev.markets
-                 if m.strike_type in ("greater", "greater_or_equal") and m.floor_strike is not None],
-                key=lambda m: m.floor_strike)
-    down = sorted([m for m in ev.markets
-                   if m.strike_type in ("less", "less_or_equal") and m.cap_strike is not None],
-                  key=lambda m: m.cap_strike)
+    groups: dict = {}
+    for m in ev.markets:
+        groups.setdefault(m.group, []).append(m)
     pairs = []
-    # "över": lägre tröskel a ska vara minst lika trolig som högre b -> JA(a) + NEJ(b)
-    for i, a in enumerate(up):
-        for b in up[i + 1:]:
-            if b.floor_strike > a.floor_strike:
-                pairs.append((a, b))
-    # "under": högre tröskel b ska vara minst lika trolig som lägre a -> JA(b) + NEJ(a)
-    for i, a in enumerate(down):
-        for b in down[i + 1:]:
-            if b.cap_strike > a.cap_strike:
-                pairs.append((b, a))
+    for mk in groups.values():
+        up = sorted([m for m in mk if m.strike_type in ("greater", "greater_or_equal")
+                     and m.floor_strike is not None], key=lambda m: m.floor_strike)
+        down = sorted([m for m in mk if m.strike_type in ("less", "less_or_equal")
+                       and m.cap_strike is not None], key=lambda m: m.cap_strike)
+        # "över": lägre tröskel a ska vara minst lika trolig som högre b -> JA(a) + NEJ(b)
+        for i, a in enumerate(up):
+            for b in up[i + 1:]:
+                if b.floor_strike > a.floor_strike:
+                    pairs.append((a, b))
+        # "under": högre tröskel b ska vara minst lika trolig som lägre a -> JA(b) + NEJ(a)
+        for i, a in enumerate(down):
+            for b in down[i + 1:]:
+                if b.cap_strike > a.cap_strike:
+                    pairs.append((b, a))
+    best: Optional[Opportunity] = None
     for yes_m, no_m in pairs:
         ly, ln = _leg(yes_m, "yes"), _leg(no_m, "no")
         if ly is None or ln is None:

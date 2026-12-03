@@ -67,8 +67,8 @@ def scan_venue(name: str, client, store: Store, cfg: dict) -> None:
             continue
         if store.has_open(live):
             continue
-        if store.open_exposure() + res["cost"] > cfg["paper_max_open_exposure_usd"]:
-            log.info("Exponeringstak nått, ingen ny pappersaffär")
+        if store.open_exposure(live.venue, live.strategy) + res["cost"] > cfg["paper_max_open_exposure_usd"]:
+            log.debug("Exponeringstak nått för %s/%s", live.venue, live.strategy)
             continue
         store.open_trade(live, res)
         opened += 1
