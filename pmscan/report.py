@@ -54,7 +54,7 @@ def build(store: Store) -> str:
     # ---- Pappersaffärer ----
     L.append("PAPPERSAFFÄRER")
     L.append(f"{'strategi':<14}{'plats':<12}{'öppna':>6}{'låst $':>9}{'förv. vinst':>12}"
-             f"{'avgjorda':>9}{'P&L $':>9}{'ROI':>7}{'förluster':>10}{'årstakt':>9}")
+             f"{'avgjorda':>9}{'P&L $':>9}{'ROI':>7}{'förluster':>10}{'snitt dagar':>12}")
     tr = db.execute("SELECT * FROM trades").fetchall()
     tg: dict = {}
     for t in tr:
@@ -66,14 +66,13 @@ def build(store: Store) -> str:
         pnl = sum(t["pnl"] for t in se)
         cost = sum(t["cost"] for t in se)
         losses = sum(1 for t in se if t["pnl"] < 0)
-        # Årstakt: avkastning per kapital-dag (minst 1 dag), uppskalad till 365 dagar
-        cap_days = sum(t["cost"] * max((t["settled_ts"] - t["opened_ts"]) / 86400, 1.0) for t in se)
-        ann = (pnl / cap_days * 365) if cap_days else 0.0
+        # Genomsnittlig tid kapitalet var låst (årstakt blir missvisande med få affärer)
+        days = st.mean([(t["settled_ts"] - t["opened_ts"]) / 86400 for t in se]) if se else 0.0
         tot_pnl += pnl
         tot_cost_settled += cost
         L.append(f"{strat:<14}{venue:<12}{len(op):>6}{sum(t['cost'] for t in op):>9.0f}"
                  f"{sum(t['expected_profit'] for t in op):>12.2f}{len(se):>9}{pnl:>9.2f}"
-                 f"{(100*pnl/cost if cost else 0):>6.1f}%{losses:>10}{100*ann:>8.0f}%")
+                 f"{(100*pnl/cost if cost else 0):>6.1f}%{losses:>10}{days:>12.1f}")
     L.append(f"\nTotalt avgjort: P&L {tot_pnl:.2f} $ på {tot_cost_settled:.0f} $ insatt")
 
     worst = db.execute("SELECT * FROM trades WHERE status='settled' ORDER BY pnl LIMIT 5").fetchall()
@@ -88,7 +87,7 @@ def build(store: Store) -> str:
                       (time.time(),)).fetchone()
     if soon[0]:
         L.append(f"\n{soon[0]} öppna affärer har passerat stängningstid men väntar på avgörande "
-                 f"({soon[1]:.0f} $). Kör: python run.py settle")
+                 f"({soon[1]:.0f} $). Avräkning körs automatiskt vid varje skanning.")
     return "\n".join(L)
 
 
