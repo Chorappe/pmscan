@@ -1,14 +1,14 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-05 03:51
+Uppdaterad 2026-12-05 04:50
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-05 03:48   (58 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-05 04:47   (60 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
-ME_ALLA_JA    kalshi          16       80.0%   235.8%     11.89    15/16          2258 min
-ME_ALLA_JA    polymarket      47       13.7%   108.5%      2.17    36/47          2227 min
+ME_ALLA_JA    kalshi          16      108.8%   235.8%     11.89    15/16          2348 min
+ME_ALLA_JA    polymarket      47       13.7%   108.5%      2.63    36/47          2348 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
