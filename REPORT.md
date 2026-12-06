@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-06 19:31
+Uppdaterad 2026-12-06 20:32
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-06 19:27   (138 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-06 20:28   (140 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
