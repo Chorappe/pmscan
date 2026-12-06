@@ -1,19 +1,19 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-06 15:02
+Uppdaterad 2026-12-06 15:55
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-06 14:58   (128 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-06 15:52   (130 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
-ME_ALLA_JA    kalshi          28       50.9%   212.5%      3.35    25/28           692 min
+ME_ALLA_JA    kalshi          29       50.8%   212.5%      2.37    26/29           737 min
 ME_ALLA_JA    polymarket      60       11.9%   108.5%      2.38    42/60          2975 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
-ME_ALLA_JA    kalshi          21      341      233.80        1    25.33  24.4%         0         1.0
+ME_ALLA_JA    kalshi          22      346      234.10        1    25.33  24.4%         0         1.0
 ME_ALLA_JA    polymarket      55     1265      178.91        4  -128.72 -82.1%         2         0.9
 
 Totalt avgjort: P&L -103.39 $ på 260 $ insatt
