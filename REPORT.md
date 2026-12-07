@@ -1,22 +1,22 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-06 23:28
+Uppdaterad 2026-12-07 00:27
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-06 23:25   (146 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-07 00:24   (148 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
 ME_ALLA_JA    kalshi          30       50.2%   220.5%      3.12    28/30           741 min
-ME_ALLA_JA    polymarket      66       14.0%   120.5%      2.68    47/66          2528 min
+ME_ALLA_JA    polymarket      67       14.0%   115.2%      2.68    48/67          2468 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
-ME_ALLA_JA    kalshi          17      291      219.13        7    31.87  19.8%         2         1.4
-ME_ALLA_JA    polymarket      55     1306      137.97       10   -56.38 -10.0%         4         0.5
+ME_ALLA_JA    kalshi          16      288      218.76        8    30.74  18.8%         3         1.4
+ME_ALLA_JA    polymarket      56     1331      138.90       10   -56.38 -10.0%         4         0.5
 
-Totalt avgjort: P&L -24.51 $ på 723 $ insatt
+Totalt avgjort: P&L -25.64 $ på 725 $ insatt
 
 STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
    -104.27 $  ME_ALLA_JA   Chiefs vs. Rams - First Touchdown Scorer  https://polymarket.com/event/nfl-kc-la-2026-12-04-first-td-scorer
