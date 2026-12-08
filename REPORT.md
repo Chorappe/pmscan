@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-08 04:45
+Uppdaterad 2026-12-08 05:50
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-08 04:41   (192 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-08 05:47   (194 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -25,5 +25,5 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
     -25.34 $  ME_ALLA_JA   Short Course Worlds 2026: Men's 50m Freestyle Winner  https://polymarket.com/event/short-course-worlds-2026-mens-50m-freestyle-winner
      -5.88 $  ME_ALLA_JA   Green Bay vs New Orleans: Most Receiving Yards  https://kalshi.com/markets/kxnflmostrecyds
 
-7 öppna affärer har passerat stängningstid men väntar på avgörande (168 $). Avräkning körs automatiskt vid varje skanning.
+10 öppna affärer har passerat stängningstid men väntar på avgörande (253 $). Avräkning körs automatiskt vid varje skanning.
 ```
