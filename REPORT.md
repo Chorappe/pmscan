@@ -1,20 +1,20 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-08 12:57
+Uppdaterad 2026-12-08 14:28
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-08 12:54   (206 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-08 14:25   (208 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
 ME_ALLA_JA    kalshi          33       50.8%   220.5%      2.74    31/33           781 min
-ME_ALLA_JA    polymarket      80        9.9%   123.4%      2.52    55/80          1801 min
+ME_ALLA_JA    polymarket      81        9.4%   127.7%      2.43    56/81          1774 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
 ME_ALLA_JA    kalshi          14      251      196.28       13    50.57  23.9%         4         1.2
-ME_ALLA_JA    polymarket      63     1584      147.87       14   -59.89  -9.8%         6         0.8
+ME_ALLA_JA    polymarket      64     1601      148.40       14   -59.89  -9.8%         6         0.8
 
 Totalt avgjort: P&L -9.32 $ på 822 $ insatt
 
@@ -25,5 +25,5 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
     -25.34 $  ME_ALLA_JA   Short Course Worlds 2026: Men's 50m Freestyle Winner  https://polymarket.com/event/short-course-worlds-2026-mens-50m-freestyle-winner
      -5.88 $  ME_ALLA_JA   Green Bay vs New Orleans: Most Receiving Yards  https://kalshi.com/markets/kxnflmostrecyds
 
-9 öppna affärer har passerat stängningstid men väntar på avgörande (233 $). Avräkning körs automatiskt vid varje skanning.
+10 öppna affärer har passerat stängningstid men väntar på avgörande (250 $). Avräkning körs automatiskt vid varje skanning.
 ```
