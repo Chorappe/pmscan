@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-10 09:48
+Uppdaterad 2026-12-10 10:14
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-10 09:44   (268 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-10 10:11   (270 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -26,4 +26,13 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
     -25.34 $  ME_ALLA_JA   Short Course Worlds 2026: Men's 50m Freestyle Winner  https://polymarket.com/event/short-course-worlds-2026-mens-50m-freestyle-winner
 
 7 öppna affärer har passerat stängningstid men väntar på avgörande (165 $). Avräkning körs automatiskt vid varje skanning.
+
+MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
+strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
+A     kalshi           1      0       0     0.0%        0      0.00     0.00    0.00     0.00        0        0
+A     polymarket       1      0       0     0.0%        0      0.00     0.00    0.00     0.00        0        0
+B     kalshi           1      0       0     0.0%        0      0.00     0.00    0.00     0.00        0        0
+B     polymarket       1      0       0     0.0%        0      0.00     0.00    0.00     0.00        0        0
+  spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
+  (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 ```

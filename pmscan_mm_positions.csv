@@ -1,0 +1,361 @@
+strategy,venue,market_id,title,pos,cash,fees,mark,close_ts,settled,settle_value,updated_ts
+B,kalshi,KXPOYTYPE-26-SINGLE,Will a single person become TIME’s 2026 Person of the Year? | A single person,0.0,0.0,0.0,0.71,1801407600.0,0,,1796897412.5223634
+B,kalshi,KXCS2MAP-26DEC101630RUSULO-2-RUS,Rush vs. ulotota: Map 2 Winner | Rush,0.0,0.0,0.0,0.645,1797111000.0,0,,1796897412.5223634
+B,kalshi,KXTIME-26-SCO,Time's Person of the Year for 2026 | Scott Colom,0.0,0.0,0.0,0.18,1798779540.0,0,,1796897412.5223634
+B,kalshi,KXCS2MAP-26DEC101630RUSULO-2-ULO,Rush vs. ulotota: Map 2 Winner | ulotota,0.0,0.0,0.0,0.36,1797111000.0,0,,1796897412.5223634
+B,kalshi,KXTESTMATCH-26DEC082120NZAUS-TIE,Australia vs New Zealand | Draw/Tie,0.0,0.0,0.0,0.505,1797387600.0,0,,1796897412.5223634
+B,kalshi,KXRT-DUNE-75,Dune: Part Three: Rotten Tomatoes score | Above 75,0.0,0.0,0.0,0.365,1797865200.0,0,,1796897412.5223634
+B,kalshi,KXISRAELCONF-27FEB03-26DEC23,"When will the Knesset approve a new government? | Before Dec 23, 2026",0.0,0.0,0.0,0.895,1798001940.0,0,,1796897412.5223634
+B,kalshi,KXETHD-26DEC1117-T1299.99,"ETH price on Dec 11, 2026 at 5pm EST? | $1,300 or above",0.0,0.0,0.0,0.895,1797026400.0,0,,1796897412.5223634
+B,kalshi,KXNYNJPORTTEU-27FEB28-T9.1,Port of New York and New Jersey container volume in 2026 | Above 9.1 million TEUs,0.0,0.0,0.0,0.175,1803826740.0,0,,1796897412.5223634
+B,kalshi,KXITFWMATCH-26DEC10SIMTSU-TSU,Simionescu vs Tsujioka | Shiho Tsujioka,0.0,0.0,0.0,0.595,1797490800.0,0,,1796897412.5223634
+B,kalshi,KXITFWDOUBLES-26DEC09SIMSTEBUCDAS-SIMSTE,Simes / Stevens vs Buchnik / Das | Ashleigh Simes / Amy Stevens,0.0,0.0,0.0,0.9099999999999999,1797463800.0,0,,1796897412.5223634
+B,kalshi,KXCS2TOTALMAPS-26DEC100400NIPG2-3,NIP vs. G2: Total Maps | Over 2.5 maps,0.0,0.0,0.0,0.385,1797066000.0,0,,1796897412.5223634
+B,kalshi,KXYTVIEWSW-BAD26DEC13-30.0M,"Bad Bunny: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 30M",0.0,0.0,0.0,0.87,1797346800.0,0,,1796897412.5223634
+B,kalshi,KXNCAAFAWARD-26DOAK-AFLO,Doak Walker Award Winner | Aiden Flora,0.0,0.0,0.0,0.5800000000000001,1799334000.0,0,,1796897412.5223634
+B,kalshi,KXRT-CHI-45,Children of Blood and Bone · Rotten Tomatoes score | Above 45,0.0,0.0,0.0,0.78,1800284400.0,0,,1796897412.5223634
+B,kalshi,KXVALORANTGAME-26DEC100400TELEV-LEV,Trace Esports vs. Leviatán Esports | Leviatán Esports,0.0,0.0,0.0,0.9199999999999999,1797066000.0,0,,1796897412.5223634
+B,kalshi,KXBOLPDIVGAME-26DEC11ORPCDT-ORP,Oriente vs Cdt Real Oruro | Oriente,0.0,0.0,0.0,0.545,1797208200.0,0,,1796897412.5223634
+B,kalshi,KXRT-WER-65,Werwulf · Rotten Tomatoes score | Above 65,0.0,0.0,0.0,0.905,1798470000.0,0,,1796897412.5223634
+B,kalshi,KXRAINNYE-31DEC26-SEA,Where will it rain on New Year's Eve? | Seattle,0.0,0.0,0.0,0.6100000000000001,1798790340.0,0,,1796897412.5223634
+B,kalshi,KXNBLGAME-26DEC100330TASILLA-TAS,Tasmania JackJumpers vs Illawarra Hawks | Tasmania JackJumpers,0.0,0.0,0.0,0.52,1797064200.0,0,,1796897412.5223634
+B,kalshi,KXOPENVSPEND-12DEC26-T11P3,"OpenAI share of spend on Dec 12, 2026 (Vercel) | Above 11.3%",0.0,0.0,0.0,0.915,1797137940.0,0,,1796897412.5223634
+B,kalshi,KXBTCD-26DEC1117-T49499.99,"BTC price on Dec 11, 2026 at 5pm EST? | $49,500 or above",0.0,0.0,0.0,0.29500000000000004,1797026400.0,0,,1796897412.5223634
+B,kalshi,KXBTCMINY-27JAN01-35000.00,"How low will Bitcoin get in 2026? | Below $35,000",0.0,0.0,0.0,0.14,1798779600.0,0,,1796897412.5223634
+B,kalshi,KXANTHVREQ-12DEC26-T8P8,"Anthropic share of requests on Dec 12, 2026 (Vercel) | Above 8.8%",0.0,0.0,0.0,0.385,1797137940.0,0,,1796897412.5223634
+B,kalshi,KXYTVIEWSW-MOR26DEC13-4.5M,"Morgan Wallen: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 4.5M",0.0,0.0,0.0,0.86,1797346800.0,0,,1796897412.5223634
+B,kalshi,KXWTESTMATCH-26DEC090300INDRSA-IND,South Africa vs India | India,0.0,0.0,0.0,0.685,1797408000.0,0,,1796897412.5223634
+B,kalshi,KXBBSINGLE-26DEC26CHO-11T15,"""Choosin' Texas"" · Billboard Hot 100 rank (Dec 26, 2026) | Rank 11 to 15",0.0,0.0,0.0,0.435,1797865200.0,0,,1796897412.5223634
+B,kalshi,KXETHMINY-27JAN01-1250,"How low will Ethereum get in 2026? | Below $1,250.00",0.0,0.0,0.0,0.37,1798779600.0,0,,1796897412.5223634
+B,kalshi,KXYTVIEWSW-FUT26DEC13-6.5M,"Future: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 6.5M",0.0,0.0,0.0,0.78,1797346800.0,0,,1796897412.5223634
+B,kalshi,KXALBUMEQUIV-NIT26DEC10-180K,NITROUS: First Week Album Equivalent Units | Above 180K,0.0,0.0,0.0,0.73,1797174000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-JBAT,Rimington Trophy Winner | Joshua Bates,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-MCRA,Rimington Trophy Winner | Matt Craycraft,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-RCAR,Rimington Trophy Winner | Ryan Carretta,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-ALEP,Rimington Trophy Winner | Adam Lepkowski,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-BSMA,Rimington Trophy Winner | Brady Small,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-CNIC,Rimington Trophy Winner | Cam Nichols,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-VFIA,Rimington Trophy Winner | Vincent Fiacable,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-BMIT,Rimington Trophy Winner | Bruce Mitchell,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-LLIV,Rimington Trophy Winner | Landen Livingston,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-SWIL,Rimington Trophy Winner | Sheridan Wilson,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-ABEE,Rimington Trophy Winner | Ashton Beers,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-BLYN,Rimington Trophy Winner | Bray Lynch,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-BRIK,Rimington Trophy Winner | Brock Riker,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-CHIN,Rimington Trophy Winner | Carson Hinzman,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RIMI-ILAL,Rimington Trophy Winner | Iapani Laloulu,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-DATT,Ray Guy Award Winner | Dante Atton,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-OBIR,Ray Guy Award Winner | Oscar Bird,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-GCHA,Ray Guy Award Winner | Grant Chadwick,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-JCHA,Ray Guy Award Winner | John Hoyet Chance,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-ACLA,Ray Guy Award Winner | Alec Clark,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-ECRE,Ray Guy Award Winner | Evan Crenshaw,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-ODOY,Ray Guy Award Winner | Oscar Doyle,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-BEDM,Ray Guy Award Winner | Bart Edmiston,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-HGRE,Ray Guy Award Winner | Hunter Green,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-BHAN,Ray Guy Award Winner | Bryan Hansen,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-DHUG,Ray Guy Award Winner | Daniel Hughes,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-DJOY,Ray Guy Award Winner | Dylan Joyce,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-ALOG,Ray Guy Award Winner | Ashton Logan,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-BMCF,Ray Guy Award Winner | Bryce McFerson,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26RAYG-GMIL,Ray Guy Award Winner | Grayson Miller,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-DAMA,Paul Hornung Award Winner | David Amador II,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-CBAR,Paul Hornung Award Winner | Cam Barfield,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-JBAR,Paul Hornung Award Winner | Jacory Barney Jr.,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-SBEE,Paul Hornung Award Winner | Solomon Beebe,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-JBEN,Paul Hornung Award Winner | Jackson Bennee,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-JBER,Paul Hornung Award Winner | JoJo Bermudez,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-VBRO,Paul Hornung Award Winner | Vernell Brown III,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-MCOL,Paul Hornung Award Winner | Miles Coleman,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-DEPP,Paul Hornung Award Winner | DJ Epps,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-AEVA,Paul Hornung Award Winner | Anthony Evans III,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-MHIG,Paul Hornung Award Winner | Martel Hight,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-BINN,Paul Hornung Award Winner | Brandon Inniss,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-AISA,Paul Hornung Award Winner | Alvon Isaac,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-QJAC,Paul Hornung Award Winner | Quinton Jackson,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26PAUL-KJOH,Paul Hornung Award Winner | Kenny Johnson,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-TFEG,Jim Thorpe Award Winner | Tre'Quon Fegans,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-AFER,Jim Thorpe Award Winner | Amare Ferrell,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-BFIN,Jim Thorpe Award Winner | Brandon Finney Jr.,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-BFIT,Jim Thorpe Award Winner | Bryce Fitzgerald,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-CGAM,Jim Thorpe Award Winner | Chance Gamble,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-BGOR,Jim Thorpe Award Winner | Brent Gordon Jr.,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-EGRE,Jim Thorpe Award Winner | Elijah Green,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-BHAM,Jim Thorpe Award Winner | Brevin Hamblin,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-JHIL,Jim Thorpe Award Winner | Jyaire Hill,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-JJOH,Jim Thorpe Award Winner | Jamel Johnson,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-KJON,Jim Thorpe Award Winner | Kelley Jones,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-ELIT,Jim Thorpe Award Winner | Earl Little Jr.,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-JMIC,Jim Thorpe Award Winner | Jaden Mickey,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-CNIX,Jim Thorpe Award Winner | Caleb Nix,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26JIMT-CPEA,Jim Thorpe Award Winner | Chris Peal,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-RDAY,Eddie Robinson Award Winner | Ryan Day,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-DLAN,Eddie Robinson Award Winner | Dan Lanning,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-KSMA,Eddie Robinson Award Winner | Kirby Smart,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-SSAR,Eddie Robinson Award Winner | Steve Sarkisian,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-CCIG,Eddie Robinson Award Winner | Curt Cignetti,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-MCRI,Eddie Robinson Award Winner | Mario Cristobal,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-MELK,Eddie Robinson Award Winner | Mike Elko,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-PGOL,Eddie Robinson Award Winner | Pete Golding,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-JMCG,Eddie Robinson Award Winner | Joey McGuire,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-KDEB,Eddie Robinson Award Winner | Kalen DeBoer,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-KSIT,Eddie Robinson Award Winner | Kalani Sitake,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-LRIL,Eddie Robinson Award Winner | Lincoln Riley,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-JFIS,Eddie Robinson Award Winner | Jedd Fisch,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-RLAS,Eddie Robinson Award Winner | Rhett Lashlee,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26EDDI-KFER,Eddie Robinson Award Winner | Kirk Ferentz,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-XALE,Butkus Award Winner | Xe'ree Alexander,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-MBAR,Butkus Award Winner | Maverick Baranowski,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-RBIL,Butkus Award Winner | Rasheem Biles,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-TBOW,Butkus Award Winner | Troy Bowles,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-DBOW,Butkus Award Winner | Drayk Bowen,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-SBRO,Butkus Award Winner | Sammy Brown,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-TBRO,Butkus Award Winner | Taye Brown,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-GBRY,Butkus Award Winner | Gary Bryant,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-ACAM,Butkus Award Winner | Amare Campbell,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-OCHA,Butkus Award Winner | Owen Chambliss,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-RCON,Butkus Award Winner | Ray Coney,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-JCUL,Butkus Award Winner | Jeremy Culbreath,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-JCUR,Butkus Award Winner | John Curry,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-TDOT,Butkus Award Winner | TJ Dottery,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BUTK-KEBE,Butkus Award Winner | Kooper Ebel,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-MJAO,Bednarik Award Winner | Melkart Abou Jaoude,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-RHAR,Bednarik Award Winner | Rolijah Hardy,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-TRED,Bednarik Award Winner | Ty Redmond,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-XATK,Bednarik Award Winner | Xavier Atkins,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-SHAR,Bednarik Award Winner | Simeon Harris,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-BROB,Bednarik Award Winner | Ben Roberts,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-RBIL,Bednarik Award Winner | Rasheem Biles,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-AHOL,Bednarik Award Winner | A.J. Holmes Jr.,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-KROB,Bednarik Award Winner | Kam Robinson,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-KBOL,Bednarik Award Winner | KJ Bolden,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-BHOP,Bednarik Award Winner | Baron Hopson,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-MROS,Bednarik Award Winner | Matt Rose,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-DBOW,Bednarik Award Winner | Drayk Bowen,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-BHUB,Bednarik Award Winner | Bray Hubbard,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXNCAAFAWARD-26BEDN-FSAT,Bednarik Award Winner | Faletau Satuala,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-GRA,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | GRAND THEFT AUTO VI: THE ALBUM",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-YOU,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | you seem pretty sad for a girl so in love",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-ULT,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | Ultimate Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-THE,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Great Divide",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-CHR,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-DAN,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | DANDELION",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-ACH,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | A Charlie Brown Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-THEC,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Christmas Song",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-IMT,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | I'm The Problem",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-ACHR,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | A Christmas Gift For You From Phil Spector",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-MER,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | Merry Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-STI,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | Stick Season",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-THEA,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Art of Loving",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-THEAN,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Andy Williams Christmas Album",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-ULTI,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | Ultimate Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-GRA,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | GRAND THEFT AUTO VI: THE ALBUM",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-YOU,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | you seem pretty sad for a girl so in love",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-ULT,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | Ultimate Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-THE,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Great Divide",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-CHR,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-DAN,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | DANDELION",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-ACH,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | A Charlie Brown Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-THEC,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Christmas Song",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-IMT,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | I'm The Problem",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-ACHR,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | A Christmas Gift For You From Phil Spector",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-MER,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | Merry Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-STI,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | Stick Season",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-THEA,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Art of Loving",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-THEAN,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Andy Williams Christmas Album",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-ULTI,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | Ultimate Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B412,"BNB price range on Dec 11, 2026 at 5pm EST? | $410 to 414.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B417,"BNB price range on Dec 11, 2026 at 5pm EST? | $415 to 419.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B422,"BNB price range on Dec 11, 2026 at 5pm EST? | $420 to 424.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B427,"BNB price range on Dec 11, 2026 at 5pm EST? | $425 to 429.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B432,"BNB price range on Dec 11, 2026 at 5pm EST? | $430 to 434.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B437,"BNB price range on Dec 11, 2026 at 5pm EST? | $435 to 439.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B442,"BNB price range on Dec 11, 2026 at 5pm EST? | $440 to 444.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B447,"BNB price range on Dec 11, 2026 at 5pm EST? | $445 to 449.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B457,"BNB price range on Dec 11, 2026 at 5pm EST? | $455 to 459.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B462,"BNB price range on Dec 11, 2026 at 5pm EST? | $460 to 464.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B467,"BNB price range on Dec 11, 2026 at 5pm EST? | $465 to 469.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B472,"BNB price range on Dec 11, 2026 at 5pm EST? | $470 to 474.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B477,"BNB price range on Dec 11, 2026 at 5pm EST? | $475 to 479.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B377,"BNB price range on Dec 11, 2026 at 5pm EST? | $375 to 379.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B382,"BNB price range on Dec 11, 2026 at 5pm EST? | $380 to 384.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+B,polymarket,7555239,Illawarra Hawks vs. Tasmania JackJumpers | Illawarra Hawks vs. Tasmania JackJumpers,0.0,0.0,0.0,0.6950000000000001,1797496200.0,0,,1796897525.188908
+B,polymarket,7374009,Russia x Ukraine any diplomatic meeting by...? | December 15,0.0,0.0,0.0,0.44,1797397140.0,0,,1796897525.188908
+B,polymarket,7679429,Kai Cenat finishes Marvel movie marathon by...? | December 11 (11:59 PM ET),0.0,0.0,0.0,0.495,1797051540.0,0,,1796897525.188908
+B,polymarket,7696675,W15 Hamilton: Kayo Nishimura vs Ava Beck | W15 Hamilton: Kayo Nishimura vs Ava Beck,0.0,0.0,0.0,0.47,1797463800.0,0,,1796897525.188908
+B,polymarket,5727014,Bank of England decision in December? | 25 bps increase,0.0,0.0,0.0,0.905,1797551940.0,0,,1796897525.188908
+B,polymarket,7464183,TIME Person of the Year 2026 | Roy Cooper,0.0,0.0,0.0,0.0845,1798779540.0,0,,1796897525.188908
+B,polymarket,7693020,W15 Lima: Ava Rodriguez vs Valentina Garcia Rojas | W15 Lima: Ava Rodriguez vs Valentina Garcia Rojas,0.0,0.0,0.0,0.815,1797444000.0,0,,1796897525.188908
+B,polymarket,7670554,CD Oriente Petrolero vs. CDT Real Oruro | CD Oriente Petrolero,0.0,0.0,0.0,0.5700000000000001,1797035400.0,0,,1796897525.188908
+B,polymarket,6424795,Israel military action against Syria by...? | December 31,0.0,0.0,0.0,0.46499999999999997,1798779540.0,0,,1796897525.188908
+B,polymarket,7509489,Bills vs. Packers | Spread -1.5,0.0,0.0,0.0,0.405,1797211200.0,0,,1796897525.188908
+B,polymarket,5727013,Bank of England decision in December? | No change,0.0,0.0,0.0,0.0885,1797551940.0,0,,1796897525.188908
+B,polymarket,7515205,Next Vice President of Indonesia? | Sugiono,0.0,0.0,0.0,0.7050000000000001,1797051540.0,0,,1796897525.188908
+B,polymarket,7628588,Women's Test: South Africa Women vs India Women | Draw,0.0,0.0,0.0,0.265,1797408000.0,0,,1796897525.188908
+B,polymarket,3585431,"Tesla and SpaceX merger officially announced by...? | February 28, 2027",0.0,0.0,0.0,0.235,1803877140.0,0,,1796897525.188908
+B,polymarket,7506832,Will a woman become TIME's 2026 Person of the Year? | Will TIME's Person of the Year for 2026 be a woman?,0.0,0.0,0.0,0.1285,1801457940.0,0,,1796897525.188908
+B,polymarket,1132794,China Annual Inflation 2026 | 0.1 – 0.5%,0.0,0.0,0.0,0.47650000000000003,1799539200.0,0,,1796897525.188908
+B,polymarket,7107375,French presidential odds leader on December 31? | David Lisnard,0.0,0.0,0.0,0.6085,1798736400.0,0,,1796897525.188908
+B,polymarket,7326926,NVIDIA below pre-Jensen return closing low ($125.53) by...? | December 18,0.0,0.0,0.0,0.49,1797656340.0,0,,1796897525.188908
+B,polymarket,4467397,"Will Jumper launch a token by ___? | December 31, 2026",0.0,0.0,0.0,0.38,1798779540.0,0,,1796897525.188908
+B,polymarket,7697718,Highest temperature in Helsinki on December 11? | 0°C,0.0,0.0,0.0,0.505,1796990400.0,0,,1796897525.188908
+B,polymarket,7624980,Test Match: Australia vs New Zealand | New Zealand,0.0,0.0,0.0,0.21000000000000002,1797387600.0,0,,1796897525.188908
+B,polymarket,6949127,Gemini Krypton released by...? | December 31,0.0,0.0,0.0,0.29000000000000004,1798779540.0,0,,1796897525.188908
+B,polymarket,7624979,Test Match: Australia vs New Zealand | Draw,0.0,0.0,0.0,0.5,1797387600.0,0,,1796897525.188908
+B,polymarket,7681547,"Bitcoin above ___ on December 15? | 42,000",0.0,0.0,0.0,0.885,1797354000.0,0,,1796897525.188908
+B,polymarket,7670556,CD Oriente Petrolero vs. CDT Real Oruro | CDT Real Oruro,0.0,0.0,0.0,0.26,1797035400.0,0,,1796897525.188908
+B,polymarket,7107374,French presidential odds leader on December 31? | Marine Le Pen,0.0,0.0,0.0,0.394,1798736400.0,0,,1796897525.188908
+B,polymarket,3731584,NBA: 2026 NBA Cup Winner | Boston Celtics,0.0,0.0,0.0,0.405,1798779540.0,0,,1796897525.188908
+B,polymarket,7697888,Lowest temperature in Hong Kong on December 11? | 16°C,0.0,0.0,0.0,0.385,1796990400.0,0,,1796897525.188908
+B,polymarket,7628589,Women's Test: South Africa Women vs India Women | India Women,0.0,0.0,0.0,0.6799999999999999,1797408000.0,0,,1796897525.188908
+B,polymarket,7694374,"Will Costco (COST) Q1 membership fees be above __? | $1,410M",0.0,0.0,0.0,0.885,1801457940.0,0,,1796897525.188908
+A,polymarket,3365444,NCAA Football: Coach of the Year | Mario Cristobal,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365446,NCAA Football: Coach of the Year | Steve Sarkisian,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365448,NCAA Football: Coach of the Year | Lane Kiffin,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365452,NCAA Football: Coach of the Year | Ryan Day,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365455,NCAA Football: Coach of the Year | Bill Belichick,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365458,NCAA Football: Coach of the Year | James Franklin,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365459,NCAA Football: Coach of the Year | Jerry Mack,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365465,NCAA Football: Coach of the Year | Josh Heupel,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365469,NCAA Football: Coach of the Year | Kalani Sitake,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365470,NCAA Football: Coach of the Year | Matt Rhule,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365471,NCAA Football: Coach of the Year | Jim Mora,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365445,NCAA Football: Coach of the Year | Marcus Freeman,0.0,0.0,0.0,0.499,1802321940.0,0,,1796897525.188908
+A,polymarket,3365447,NCAA Football: Coach of the Year | Dan Lanning,0.0,0.0,0.0,0.499,1802321940.0,0,,1796897525.188908
+A,polymarket,3365449,NCAA Football: Coach of the Year | Kirby Smart,0.0,0.0,0.0,0.499,1802321940.0,0,,1796897525.188908
+A,polymarket,3365450,NCAA Football: Coach of the Year | Matt Campbell,0.0,0.0,0.0,0.499,1802321940.0,0,,1796897525.188908
+A,polymarket,7650490,DP World Tour: Mauritius Open Winner | Adam Blomme,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650491,DP World Tour: Mauritius Open Winner | Adam Wallin,0.0,0.0,0.0,0.4955,1797224340.0,0,,1796897525.188908
+A,polymarket,7650492,DP World Tour: Mauritius Open Winner | Adrian Otaegui,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650493,DP World Tour: Mauritius Open Winner | Adrien Saddier,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650496,DP World Tour: Mauritius Open Winner | Alejandro Del Rey,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650497,DP World Tour: Mauritius Open Winner | Alexander Levy,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650500,DP World Tour: Mauritius Open Winner | Andreas Halvorsen,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650501,DP World Tour: Mauritius Open Winner | Angel Hidalgo,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650502,DP World Tour: Mauritius Open Winner | Anirban Lahiri,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650503,DP World Tour: Mauritius Open Winner | Antoine Rozner,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650504,DP World Tour: Mauritius Open Winner | Ashun Wu,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650505,DP World Tour: Mauritius Open Winner | Austin Bautista,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650506,DP World Tour: Mauritius Open Winner | Ben Schmidt,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650507,DP World Tour: Mauritius Open Winner | Benjamin Follett-Smith,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,7650508,DP World Tour: Mauritius Open Winner | Benjamin Kedochim,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
+A,polymarket,4371059,UEFA Europa League: League Phase Most Clean Sheets (Club) | Olympiacos,0.0,0.0,0.0,,1803859140.0,0,,1796897525.188908
+A,polymarket,4371061,UEFA Europa League: League Phase Most Clean Sheets (Club) | Real Sociedad,0.0,0.0,0.0,,1803859140.0,0,,1796897525.188908
+A,polymarket,4371069,UEFA Europa League: League Phase Most Clean Sheets (Club) | Dinamo Zagreb,0.0,0.0,0.0,,1803859140.0,0,,1796897525.188908
+A,polymarket,4371046,UEFA Europa League: League Phase Most Clean Sheets (Club) | Bayer Leverkusen,0.0,0.0,0.0,0.4985,1803859140.0,0,,1796897525.188908
+A,polymarket,4371051,UEFA Europa League: League Phase Most Clean Sheets (Club) | Juventus,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
+A,polymarket,4371056,UEFA Europa League: League Phase Most Clean Sheets (Club) | AZ,0.0,0.0,0.0,0.4985,1803859140.0,0,,1796897525.188908
+A,polymarket,4371063,UEFA Europa League: League Phase Most Clean Sheets (Club) | Marseille,0.0,0.0,0.0,0.5,1803859140.0,0,,1796897525.188908
+A,polymarket,4371066,UEFA Europa League: League Phase Most Clean Sheets (Club) | Ferencvaros,0.0,0.0,0.0,0.4995,1803859140.0,0,,1796897525.188908
+A,polymarket,4371067,UEFA Europa League: League Phase Most Clean Sheets (Club) | Viktoria Plzen,0.0,0.0,0.0,0.4985,1803859140.0,0,,1796897525.188908
+A,polymarket,4371075,UEFA Europa League: League Phase Most Clean Sheets (Club) | Sturm Graz,0.0,0.0,0.0,0.503,1803859140.0,0,,1796897525.188908
+A,polymarket,4371087,UEFA Europa League: League Phase Most Clean Sheets (Club) | Hapoel Be'er Sheva,0.0,0.0,0.0,0.4985,1803859140.0,0,,1796897525.188908
+A,polymarket,4371074,UEFA Europa League: League Phase Most Clean Sheets (Club) | Anderlecht,0.0,0.0,0.0,0.5015,1803859140.0,0,,1796897525.188908
+A,polymarket,4371078,UEFA Europa League: League Phase Most Clean Sheets (Club) | Bournemouth,0.0,0.0,0.0,0.507,1803859140.0,0,,1796897525.188908
+A,polymarket,4371070,UEFA Europa League: League Phase Most Clean Sheets (Club) | Red Bull Salzburg,0.0,0.0,0.0,0.47500000000000003,1803859140.0,0,,1796897525.188908
+A,polymarket,4371084,UEFA Europa League: League Phase Most Clean Sheets (Club) | TSG Hoffenheim,0.0,0.0,0.0,0.456,1803859140.0,0,,1796897525.188908
+A,polymarket,7660270,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | MOUZ,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660271,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Spirit,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660272,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Vitality,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660273,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Falcons,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660274,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Aurora,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660275,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | BetBoom,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660276,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Natus Vincere,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660277,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | The MongolZ,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660278,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Nemiga,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660279,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | FUT,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660280,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | G2,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660281,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | PARIVISION,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660282,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Legacy,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660283,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | 1win,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7660284,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Liquid,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
+A,polymarket,7714906,Bills vs. Packers - First Touchdown Scorer | Bo Melton,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714907,Bills vs. Packers - First Touchdown Scorer | Chris Brooks,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714909,Bills vs. Packers - First Touchdown Scorer | Jordan Love,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714910,Bills vs. Packers - First Touchdown Scorer | Josh Jacobs,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714914,Bills vs. Packers - First Touchdown Scorer | Mark Redman,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714916,Bills vs. Packers - First Touchdown Scorer | MarShawn Lloyd,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714918,Bills vs. Packers - First Touchdown Scorer | Matthew Golden,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714922,Bills vs. Packers - First Touchdown Scorer | Tucker Kraft,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714924,Bills vs. Packers - First Touchdown Scorer | Dalton Kincaid,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714930,Bills vs. Packers - First Touchdown Scorer | Jackson Hawes,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714934,Bills vs. Packers - First Touchdown Scorer | Josh Allen,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714939,Bills vs. Packers - First Touchdown Scorer | Ray Davis,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714941,Bills vs. Packers - First Touchdown Scorer | Skyler Bell,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714945,Bills vs. Packers - First Touchdown Scorer | Tyrell Shavers,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,7714947,Bills vs. Packers - First Touchdown Scorer | Other,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
+A,polymarket,4371005,UEFA Europa League: League Phase Largest Goal Differential | OFI,0.0,0.0,0.0,0.4905,1803859140.0,0,,1796897525.188908
+A,polymarket,4370989,UEFA Europa League: League Phase Largest Goal Differential | Rennes,0.0,0.0,0.0,0.49,1803859140.0,0,,1796897525.188908
+A,polymarket,4371006,UEFA Europa League: League Phase Largest Goal Differential | Lillestrom,0.0,0.0,0.0,0.4845,1803859140.0,0,,1796897525.188908
+A,polymarket,4371002,UEFA Europa League: League Phase Largest Goal Differential | Torreense,0.0,0.0,0.0,0.482,1803859140.0,0,,1796897525.188908
+A,polymarket,4370987,UEFA Europa League: League Phase Largest Goal Differential | Celtic,0.0,0.0,0.0,0.481,1803859140.0,0,,1796897525.188908
+A,polymarket,4370973,UEFA Europa League: League Phase Largest Goal Differential | Bayer Leverkusen,0.0,0.0,0.0,0.4805,1803859140.0,0,,1796897525.188908
+A,polymarket,4371001,UEFA Europa League: League Phase Largest Goal Differential | Besiktas,0.0,0.0,0.0,0.48,1803859140.0,0,,1796897525.188908
+A,polymarket,4370980,UEFA Europa League: League Phase Largest Goal Differential | Real Sociedad,0.0,0.0,0.0,0.4795,1803859140.0,0,,1796897525.188908
+A,polymarket,4370990,UEFA Europa League: League Phase Largest Goal Differential | Anderlecht,0.0,0.0,0.0,0.481,1803859140.0,0,,1796897525.188908
+A,polymarket,4370977,UEFA Europa League: League Phase Largest Goal Differential | Lyon,0.0,0.0,0.0,0.479,1803859140.0,0,,1796897525.188908
+A,polymarket,4371007,UEFA Europa League: League Phase Largest Goal Differential | Levski Sofia,0.0,0.0,0.0,0.478,1803859140.0,0,,1796897525.188908
+A,polymarket,4370994,UEFA Europa League: League Phase Largest Goal Differential | Bournemouth,0.0,0.0,0.0,0.513,1803859140.0,0,,1796897525.188908
+A,polymarket,4370978,UEFA Europa League: League Phase Largest Goal Differential | AZ,0.0,0.0,0.0,0.4765,1803859140.0,0,,1796897525.188908
+A,polymarket,4370992,UEFA Europa League: League Phase Largest Goal Differential | Lech Poznan,0.0,0.0,0.0,0.476,1803859140.0,0,,1796897525.188908
+A,polymarket,4370997,UEFA Europa League: League Phase Largest Goal Differential | Jagiellonia Bialystok,0.0,0.0,0.0,0.474,1803859140.0,0,,1796897525.188908
+A,polymarket,4226424,Pro Football: 2026-27 Scrimmage Yards Leader | Bijan Robinson,0.0,0.0,0.0,0.4945,1799798340.0,0,,1796897525.188908
+A,polymarket,4226443,Pro Football: 2026-27 Scrimmage Yards Leader | Davante Adams,0.0,0.0,0.0,0.4945,1799798340.0,0,,1796897525.188908
+A,polymarket,4226460,Pro Football: 2026-27 Scrimmage Yards Leader | Ja'Marr Chase,0.0,0.0,0.0,0.4945,1799798340.0,0,,1796897525.188908
+A,polymarket,4226488,Pro Football: 2026-27 Scrimmage Yards Leader | Travis Etienne Jr.,0.0,0.0,0.0,0.4945,1799798340.0,0,,1796897525.188908
+A,polymarket,4226465,Pro Football: 2026-27 Scrimmage Yards Leader | Jaylen Warren,0.0,0.0,0.0,0.4935,1799798340.0,0,,1796897525.188908
+A,polymarket,4226479,Pro Football: 2026-27 Scrimmage Yards Leader | Jaxon Smith-Njigba,0.0,0.0,0.0,0.492,1799798340.0,0,,1796897525.188908
+A,polymarket,4226454,Pro Football: 2026-27 Scrimmage Yards Leader | CeeDee Lamb,0.0,0.0,0.0,0.4885,1799798340.0,0,,1796897525.188908
+A,polymarket,4226421,Pro Football: 2026-27 Scrimmage Yards Leader | James Cook III,0.0,0.0,0.0,0.4625,1799798340.0,0,,1796897525.188908
+A,polymarket,4226423,Pro Football: 2026-27 Scrimmage Yards Leader | Jahmyr Gibbs,0.0,0.0,0.0,0.4625,1799798340.0,0,,1796897525.188908
+A,polymarket,4226483,Pro Football: 2026-27 Scrimmage Yards Leader | Kenneth Walker III,0.0,0.0,0.0,0.4635,1799798340.0,0,,1796897525.188908
+A,polymarket,4226429,Pro Football: 2026-27 Scrimmage Yards Leader | Blake Corum,0.0,0.0,0.0,0.461,1799798340.0,0,,1796897525.188908
+A,polymarket,4226464,Pro Football: 2026-27 Scrimmage Yards Leader | George Pickens,0.0,0.0,0.0,0.46,1799798340.0,0,,1796897525.188908
+A,polymarket,4226475,Pro Football: 2026-27 Scrimmage Yards Leader | Drake London,0.0,0.0,0.0,0.46,1799798340.0,0,,1796897525.188908
+A,polymarket,4226489,Pro Football: 2026-27 Scrimmage Yards Leader | Zay Flowers,0.0,0.0,0.0,0.46,1799798340.0,0,,1796897525.188908
+A,polymarket,4226420,Pro Football: 2026-27 Scrimmage Yards Leader | Christian McCaffrey,0.0,0.0,0.0,0.4595,1799798340.0,0,,1796897525.188908
+A,polymarket,4371712,UEFA Conference League: League Phase Most Goals (Club) | Egnatia,0.0,0.0,0.0,0.471,1801439940.0,0,,1796897525.188908
+A,polymarket,4371688,UEFA Conference League: League Phase Most Goals (Club) | Brighton & Hove Albion,0.0,0.0,0.0,0.5045,1801439940.0,0,,1796897525.188908
+A,polymarket,4371711,UEFA Conference League: League Phase Most Goals (Club) | Iberia 1999,0.0,0.0,0.0,0.47000000000000003,1801439940.0,0,,1796897525.188908
+A,polymarket,4371708,UEFA Conference League: League Phase Most Goals (Club) | CSKA Sofia,0.0,0.0,0.0,0.46950000000000003,1801439940.0,0,,1796897525.188908
+A,polymarket,4371685,UEFA Conference League: League Phase Most Goals (Club) | Gent,0.0,0.0,0.0,0.46900000000000003,1801439940.0,0,,1796897525.188908
+A,polymarket,4371677,UEFA Conference League: League Phase Most Goals (Club) | Atalanta,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
+A,polymarket,4371710,UEFA Conference League: League Phase Most Goals (Club) | Mjallby AIF,0.0,0.0,0.0,0.4685,1801439940.0,0,,1796897525.188908
+A,polymarket,4371678,UEFA Conference League: League Phase Most Goals (Club) | SC Freiburg,0.0,0.0,0.0,0.468,1801439940.0,0,,1796897525.188908
+A,polymarket,4371691,UEFA Conference League: League Phase Most Goals (Club) | KuPS Kuopio,0.0,0.0,0.0,0.468,1801439940.0,0,,1796897525.188908
+A,polymarket,4371699,UEFA Conference League: League Phase Most Goals (Club) | Trabzonspor,0.0,0.0,0.0,0.467,1801439940.0,0,,1796897525.188908
+A,polymarket,4371709,UEFA Conference League: League Phase Most Goals (Club) | Kauno Zalgiris,0.0,0.0,0.0,0.467,1801439940.0,0,,1796897525.188908
+A,polymarket,4371707,UEFA Conference League: League Phase Most Goals (Club) | Thun,0.0,0.0,0.0,0.465,1801439940.0,0,,1796897525.188908
+A,polymarket,4371692,UEFA Conference League: League Phase Most Goals (Club) | Twente,0.0,0.0,0.0,0.4645,1801439940.0,0,,1796897525.188908
+A,polymarket,4371702,UEFA Conference League: League Phase Most Goals (Club) | Hajduk Split,0.0,0.0,0.0,0.4645,1801439940.0,0,,1796897525.188908
+A,polymarket,4371693,UEFA Conference League: League Phase Most Goals (Club) | Lincoln Red Imps,0.0,0.0,0.0,0.465,1801439940.0,0,,1796897525.188908
+A,polymarket,4371627,UEFA Conference League: League Phase Largest Goal Differential | Monaco,0.0,0.0,0.0,0.4895,1801439940.0,0,,1796897525.188908
+A,polymarket,4371642,UEFA Conference League: League Phase Largest Goal Differential | Borac Banja Luka,0.0,0.0,0.0,0.466,1801439940.0,0,,1796897525.188908
+A,polymarket,4371628,UEFA Conference League: League Phase Largest Goal Differential | Ajax,0.0,0.0,0.0,0.4645,1801439940.0,0,,1796897525.188908
+A,polymarket,4371630,UEFA Conference League: League Phase Largest Goal Differential | Copenhagen,0.0,0.0,0.0,0.466,1801439940.0,0,,1796897525.188908
+A,polymarket,4371636,UEFA Conference League: League Phase Largest Goal Differential | Brighton & Hove Albion,0.0,0.0,0.0,0.4645,1801439940.0,0,,1796897525.188908
+A,polymarket,4371633,UEFA Conference League: League Phase Largest Goal Differential | Gent,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371640,UEFA Conference League: League Phase Largest Goal Differential | Twente,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371641,UEFA Conference League: League Phase Largest Goal Differential | Lincoln Red Imps,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371649,UEFA Conference League: League Phase Largest Goal Differential | Riga,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371651,UEFA Conference League: League Phase Largest Goal Differential | Jablonec,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371659,UEFA Conference League: League Phase Largest Goal Differential | Iberia 1999,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371629,UEFA Conference League: League Phase Largest Goal Differential | Braga,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
+A,polymarket,4371631,UEFA Conference League: League Phase Largest Goal Differential | Midtjylland,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
+A,polymarket,4371632,UEFA Conference League: League Phase Largest Goal Differential | Red Star Belgrade,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
+A,polymarket,4371635,UEFA Conference League: League Phase Largest Goal Differential | Pafos FC,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
+A,polymarket,4749793,AFC Wimbledon vs. Stevenage FC - Exact Score | Any Other Score,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749778,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 0 - 1 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749779,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 1 - 0 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749780,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 0 - 2 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749782,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 2 - 0 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749783,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 0 - 3 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749784,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 1 - 2 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749785,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 2 - 1 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749786,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 3 - 0 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749787,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 1 - 3 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749789,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 3 - 1 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749790,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 2 - 3 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749791,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 3 - 2 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
+A,polymarket,4749792,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 3 - 3 Stevenage FC,0.0,0.0,0.0,0.3725,1800992700.0,0,,1796897525.188908
+A,polymarket,4749777,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 0 - 0 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
