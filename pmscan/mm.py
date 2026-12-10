@@ -104,10 +104,15 @@ def quotes_b(markets: list[tuple[Event, Market]], positions: dict, cfg: dict, no
     return out
 
 
+def _live_book(m: Market, cfg: dict) -> bool:
+    return (m.yes_bid is not None and m.yes_ask is not None
+            and m.yes_ask - m.yes_bid <= cfg["mm_a_max_leg_spread"] + 1e-9)
+
+
 def _pkg_me(ev: Event, cfg: dict) -> Optional[tuple[float, list[dict]]]:
     legs = []
     for m in ev.markets:
-        if m.yes_ask is None:
+        if not _live_book(m, cfg):
             continue
         p = round(m.yes_ask - m.tick, 6)           # vi säljer JA här (= köper NEJ till 1-p)
         if p <= (m.yes_bid or 0) + 1e-9 or p <= m.tick:
@@ -130,7 +135,8 @@ def _pkg_me(ev: Event, cfg: dict) -> Optional[tuple[float, list[dict]]]:
 def _pkg_ladder(ev: Event, cfg: dict) -> Optional[tuple[float, list[dict]]]:
     groups: dict = {}
     for m in ev.markets:
-        if m.strike_type in ("greater", "greater_or_equal") and m.floor_strike is not None:
+        if m.strike_type in ("greater", "greater_or_equal") and m.floor_strike is not None \
+                and _live_book(m, cfg):
             groups.setdefault(("up", m.group), []).append(m)
     best = None
     for (_, _g), ms in groups.items():

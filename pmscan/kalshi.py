@@ -113,7 +113,9 @@ class Kalshi:
             yes_ask_size=_size(m, "yes_ask_size"),
             # NEJ köps mot den som lägger JA-bud, så storleken är JA-budets storlek
             no_ask_size=_size(m, "yes_bid_size"),
-            close_ts=parse_ts(m.get("close_time")),
+            # Förväntat avgörande (t.ex. matchslut) ligger ofta långt före formell stängning
+            close_ts=min([t for t in (parse_ts(m.get("close_time")),
+                                      parse_ts(m.get("expected_expiration_time"))) if t] or [None]),
             strike_type=m.get("strike_type"),
             floor_strike=fnum(m.get("floor_strike")),
             cap_strike=fnum(m.get("cap_strike")),

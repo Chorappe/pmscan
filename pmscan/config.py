@@ -45,6 +45,7 @@ CONFIG = {
     "mm_a_package_usd": 50,
     "mm_a_min_margin": 0.01,       # minsta vinst per paket (per kontrakt) om allt fylls
     "mm_a_max_legs": 15,
+    "mm_a_max_leg_spread": 0.10,   # varje ben måste ha en levande orderbok (bud och utbud nära varandra)
 
     # HTTP
     "http_timeout_s": 20,

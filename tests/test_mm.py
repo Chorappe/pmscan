@@ -48,6 +48,13 @@ def test_pkg_me_and_ladder():
     assert abs(margin - (.59 - .56)) < 1e-9
 
 
+def test_pkg_me_skips_dead_books():
+    dead = [mkt(f"D{i}", .01, .99) for i in range(5)]
+    ev = Event("kalshi", "E", "E", True, [mkt("A", .50, .55), mkt("B", .40, .45)] + dead)
+    margin, legs = _pkg_me(ev, CONFIG)
+    assert {l["market"].id for l in legs} == {"A", "B"} and abs(margin - (.54 + .44 - 1)) < 1e-9
+
+
 def test_match_fills():
     orders = [{"market_id": "M", "side": "buy", "price": .41, "size": 10, "placed_ts": 100},
               {"market_id": "M", "side": "sell", "price": .49, "size": 10, "placed_ts": 100}]
