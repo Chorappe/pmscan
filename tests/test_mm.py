@@ -50,9 +50,9 @@ def test_pkg_me_and_ladder():
 
 def test_pkg_me_skips_dead_books():
     dead = [mkt(f"D{i}", .01, .99) for i in range(5)]
-    ev = Event("kalshi", "E", "E", True, [mkt("A", .50, .55), mkt("B", .40, .45)] + dead)
+    ev = Event("kalshi", "E", "E", True, [mkt("A", .55, .60), mkt("B", .48, .52)] + dead)
     margin, legs = _pkg_me(ev, CONFIG)
-    assert {l["market"].id for l in legs} == {"A", "B"} and abs(margin - (.54 + .44 - 1)) < 1e-9
+    assert {l["market"].id for l in legs} == {"A", "B"} and abs(margin - (.59 + .51 - 1)) < 1e-9
 
 
 def test_match_fills():
