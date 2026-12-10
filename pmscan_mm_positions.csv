@@ -1,34 +1,34 @@
 strategy,venue,market_id,title,pos,cash,fees,mark,close_ts,settled,settle_value,updated_ts
 B,kalshi,KXPOYTYPE-26-SINGLE,Will a single person become TIME’s 2026 Person of the Year? | A single person,0.0,-8.0932,0.0,1.0,1798815600.0,1,1.0,1796903182.446257
-B,kalshi,KXCS2MAP-26DEC101630RUSULO-2-RUS,Rush vs. ulotota: Map 2 Winner | Rush,0.0,0.0,0.0,0.5700000000000001,1797111000.0,0,,1796897412.5223634
+B,kalshi,KXCS2MAP-26DEC101630RUSULO-2-RUS,Rush vs. ulotota: Map 2 Winner | Rush,0.0,0.0,0.0,0.595,1797111000.0,0,,1796897412.5223634
 B,kalshi,KXTIME-26-SCO,Time's Person of the Year for 2026 | Scott Colom,0.0,-2.5378000000000007,0.0,0.0,1798779540.0,1,0.0,1796905066.607821
-B,kalshi,KXCS2MAP-26DEC101630RUSULO-2-ULO,Rush vs. ulotota: Map 2 Winner | ulotota,0.0,0.0,0.0,0.405,1797111000.0,0,,1796897412.5223634
-B,kalshi,KXTESTMATCH-26DEC082120NZAUS-TIE,Australia vs New Zealand | Draw/Tie,0.0,0.40000000000000036,0.0,0.515,1797387600.0,0,,1796897650.831009
-B,kalshi,KXRT-DUNE-75,Dune: Part Three: Rotten Tomatoes score | Above 75,-69.35,28.7295,0.0,0.415,1797865200.0,0,,1796922230.886403
-B,kalshi,KXISRAELCONF-27FEB03-26DEC23,"When will the Knesset approve a new government? | Before Dec 23, 2026",-24.59,21.966600000000003,0.0,0.885,1798001940.0,0,,1796926602.435772
-B,kalshi,KXETHD-26DEC1117-T1299.99,"ETH price on Dec 11, 2026 at 5pm EST? | $1,300 or above",0.0,0.0,0.0,0.975,1797026400.0,0,,1796897412.5223634
+B,kalshi,KXCS2MAP-26DEC101630RUSULO-2-ULO,Rush vs. ulotota: Map 2 Winner | ulotota,0.0,0.0,0.0,0.45,1797111000.0,0,,1796897412.5223634
+B,kalshi,KXTESTMATCH-26DEC082120NZAUS-TIE,Australia vs New Zealand | Draw/Tie,0.0,0.40000000000000036,0.0,0.52,1797387600.0,0,,1796897650.831009
+B,kalshi,KXRT-DUNE-75,Dune: Part Three: Rotten Tomatoes score | Above 75,-69.35,28.7295,0.0,0.48,1797865200.0,0,,1796922230.886403
+B,kalshi,KXISRAELCONF-27FEB03-26DEC23,"When will the Knesset approve a new government? | Before Dec 23, 2026",0.0,-2.6233999999999966,0.0,1.0,1798001940.0,1,1.0,1796926602.435772
+B,kalshi,KXETHD-26DEC1117-T1299.99,"ETH price on Dec 11, 2026 at 5pm EST? | $1,300 or above",0.0,0.0,0.0,0.985,1797026400.0,0,,1796897412.5223634
 B,kalshi,KXNYNJPORTTEU-27FEB28-T9.1,Port of New York and New Jersey container volume in 2026 | Above 9.1 million TEUs,30.0,-9.3,0.0,0.21500000000000002,1803826740.0,0,,1796930587.844768
 B,kalshi,KXITFWMATCH-26DEC10SIMTSU-TSU,Simionescu vs Tsujioka | Shiho Tsujioka,0.0,1.0200000000000033,0.0,0.445,1797490800.0,1,,1796897413.913618
-B,kalshi,KXITFWDOUBLES-26DEC09SIMSTEBUCDAS-SIMSTE,Simes / Stevens vs Buchnik / Das | Ashleigh Simes / Amy Stevens,0.0,0.0,0.0,0.735,1797463800.0,0,,1796897412.5223634
+B,kalshi,KXITFWDOUBLES-26DEC09SIMSTEBUCDAS-SIMSTE,Simes / Stevens vs Buchnik / Das | Ashleigh Simes / Amy Stevens,0.0,0.0,0.0,0.895,1797463800.0,0,,1796897412.5223634
 B,kalshi,KXCS2TOTALMAPS-26DEC100400NIPG2-3,NIP vs. G2: Total Maps | Over 2.5 maps,0.0,-11.879999999999999,0.0,0.0,1797066000.0,1,0.0,1796897582.812298
 B,kalshi,KXYTVIEWSW-BAD26DEC13-30.0M,"Bad Bunny: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 30M",0.0,0.0,0.0,0.9199999999999999,1797346800.0,0,,1796897412.5223634
-B,kalshi,KXNCAAFAWARD-26DOAK-AFLO,Doak Walker Award Winner | Aiden Flora,-112.24000000000001,61.331599999999995,0.0,0.51,1798729200.0,0,,1796927822.985692
+B,kalshi,KXNCAAFAWARD-26DOAK-AFLO,Doak Walker Award Winner | Aiden Flora,-153.24,83.4716,0.0,0.52,1798729200.0,0,,1796935068.947515
 B,kalshi,KXRT-CHI-45,Children of Blood and Bone · Rotten Tomatoes score | Above 45,0.0,0.0,0.0,0.76,1800284400.0,0,,1796897412.5223634
 B,kalshi,KXVALORANTGAME-26DEC100400TELEV-LEV,Trace Esports vs. Leviatán Esports | Leviatán Esports,0.0,0.46970000000000156,0.0,1.0,1797066000.0,1,1.0,1796897685.215222
 B,kalshi,KXBOLPDIVGAME-26DEC11ORPCDT-ORP,Oriente vs Cdt Real Oruro | Oriente,-37.0,20.35,0.0,0.605,1797208200.0,0,,1796897493.518524
-B,kalshi,KXRT-WER-65,Werwulf · Rotten Tomatoes score | Above 65,-11.629999999999999,11.24249999999999,0.0,0.8,1798470000.0,0,,1796926822.663122
-B,kalshi,KXRAINNYE-31DEC26-SEA,Where will it rain on New Year's Eve? | Seattle,0.0,0.0,0.0,0.625,1798790340.0,0,,1796897412.5223634
+B,kalshi,KXRT-WER-65,Werwulf · Rotten Tomatoes score | Above 65,-11.629999999999999,11.24249999999999,0.0,0.805,1798470000.0,0,,1796926822.663122
+B,kalshi,KXRAINNYE-31DEC26-SEA,Where will it rain on New Year's Eve? | Seattle,0.0,0.0,0.0,0.635,1798790340.0,0,,1796897412.5223634
 B,kalshi,KXNBLGAME-26DEC100330TASILLA-TAS,Tasmania JackJumpers vs Illawarra Hawks | Tasmania JackJumpers,0.0,1.6000000000000014,0.0,0.385,1797064200.0,1,,1796897472.790789
-B,kalshi,KXOPENVSPEND-12DEC26-T11P3,"OpenAI share of spend on Dec 12, 2026 (Vercel) | Above 11.3%",14.0,-12.179999999999996,0.0,0.875,1797137940.0,0,,1796925762.334361
-B,kalshi,KXBTCD-26DEC1117-T49499.99,"BTC price on Dec 11, 2026 at 5pm EST? | $49,500 or above",0.0,0.0,0.0,0.175,1797026400.0,0,,1796897412.5223634
-B,kalshi,KXBTCMINY-27JAN01-35000.00,"How low will Bitcoin get in 2026? | Below $35,000",0.0,0.2300000000000002,0.0,0.20500000000000002,1798779600.0,0,,1796912839.820978
-B,kalshi,KXANTHVREQ-12DEC26-T8P8,"Anthropic share of requests on Dec 12, 2026 (Vercel) | Above 8.8%",12.93,-3.8789999999999996,0.0,0.48,1797137940.0,0,,1796918537.012177
-B,kalshi,KXYTVIEWSW-MOR26DEC13-4.5M,"Morgan Wallen: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 4.5M",-25.42,22.7718,0.0,0.86,1797346800.0,0,,1796928154.224759
-B,kalshi,KXWTESTMATCH-26DEC090300INDRSA-IND,South Africa vs India | India,-3.8200000000000074,4.254999999999988,0.0,0.8049999999999999,1797235200.0,0,,1796929617.4378
-B,kalshi,KXBBSINGLE-26DEC26CHO-11T15,"""Choosin' Texas"" · Billboard Hot 100 rank (Dec 26, 2026) | Rank 11 to 15",36.0,-11.16,0.0,0.105,1797865200.0,0,,1796930338.798022
-B,kalshi,KXETHMINY-27JAN01-1250,"How low will Ethereum get in 2026? | Below $1,250.00",0.0,0.0,0.0,0.33999999999999997,1798779600.0,0,,1796897412.5223634
-B,kalshi,KXYTVIEWSW-FUT26DEC13-6.5M,"Future: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 6.5M",2.460000000000001,2.0473,0.0,0.7,1797346800.0,0,,1796904770.230832
-B,kalshi,KXALBUMEQUIV-NIT26DEC10-180K,NITROUS: First Week Album Equivalent Units | Above 180K,-21.000000000000004,11.379999999999997,0.0,0.545,1797174000.0,0,,1796930773.290832
+B,kalshi,KXOPENVSPEND-12DEC26-T11P3,"OpenAI share of spend on Dec 12, 2026 (Vercel) | Above 11.3%",14.0,-12.179999999999996,0.0,0.8899999999999999,1797137940.0,0,,1796925762.334361
+B,kalshi,KXBTCD-26DEC1117-T49499.99,"BTC price on Dec 11, 2026 at 5pm EST? | $49,500 or above",0.0,0.0,0.0,0.125,1797026400.0,0,,1796897412.5223634
+B,kalshi,KXBTCMINY-27JAN01-35000.00,"How low will Bitcoin get in 2026? | Below $35,000",0.0,0.2300000000000002,0.0,0.175,1798779600.0,0,,1796912839.820978
+B,kalshi,KXANTHVREQ-12DEC26-T8P8,"Anthropic share of requests on Dec 12, 2026 (Vercel) | Above 8.8%",12.93,-3.8789999999999996,0.0,0.475,1797137940.0,0,,1796918537.012177
+B,kalshi,KXYTVIEWSW-MOR26DEC13-4.5M,"Morgan Wallen: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 4.5M",-4.550000000000002,5.0748999999999995,0.0,0.845,1797346800.0,0,,1796937860.32366
+B,kalshi,KXWTESTMATCH-26DEC090300INDRSA-IND,South Africa vs India | India,-3.8200000000000074,5.0049999999999875,0.0,0.8049999999999999,1797235200.0,0,,1796935497.840467
+B,kalshi,KXBBSINGLE-26DEC26CHO-11T15,"""Choosin' Texas"" · Billboard Hot 100 rank (Dec 26, 2026) | Rank 11 to 15",36.0,-10.939999999999998,0.0,0.085,1797865200.0,0,,1796934188.171579
+B,kalshi,KXETHMINY-27JAN01-1250,"How low will Ethereum get in 2026? | Below $1,250.00",0.0,0.0,0.0,0.36,1798779600.0,0,,1796897412.5223634
+B,kalshi,KXYTVIEWSW-FUT26DEC13-6.5M,"Future: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 6.5M",2.460000000000001,2.0473,0.0,0.7849999999999999,1797346800.0,0,,1796904770.230832
+B,kalshi,KXALBUMEQUIV-NIT26DEC10-180K,NITROUS: First Week Album Equivalent Units | Above 180K,-21.000000000000004,11.379999999999997,0.0,0.49,1797174000.0,0,,1796930773.290832
 A,kalshi,KXNCAAFAWARD-26RIMI-JBAT,Rimington Trophy Winner | Joshua Bates,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
 A,kalshi,KXNCAAFAWARD-26RIMI-MCRA,Rimington Trophy Winner | Matt Craycraft,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
 A,kalshi,KXNCAAFAWARD-26RIMI-RCAR,Rimington Trophy Winner | Ryan Carretta,0.0,0.0,0.0,,1799334000.0,0,,1796897412.5223634
@@ -146,7 +146,7 @@ A,kalshi,KXTOPALBUM-26DEC26-IMT,"#1 on the Billboard 200 chart for the Week of D
 A,kalshi,KXTOPALBUM-26DEC26-ACHR,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | A Christmas Gift For You From Phil Spector",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXTOPALBUM-26DEC26-MER,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | Merry Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXTOPALBUM-26DEC26-STI,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | Stick Season",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
-A,kalshi,KXTOPALBUM-26DEC26-THEA,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Art of Loving",0.0,0.0,0.0,0.6,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXTOPALBUM-26DEC26-THEA,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Art of Loving",0.0,0.0,0.0,0.475,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXTOPALBUM-26DEC26-THEAN,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Andy Williams Christmas Album",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXTOPALBUM-26DEC26-ULTI,"#1 on the Billboard 200 chart for the Week of Dec 26, 2026? | Ultimate Christmas",0.0,0.0,0.0,0.49,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-GRA,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | GRAND THEFT AUTO VI: THE ALBUM",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
@@ -157,73 +157,73 @@ A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-CHR,"#2 on the Billboard 200 chart for
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-DAN,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | DANDELION",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-ACH,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | A Charlie Brown Christmas",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-THEC,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Christmas Song",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
-A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-IMT,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | I'm The Problem",0.0,0.0,0.0,0.115,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-IMT,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | I'm The Problem",0.0,0.0,0.0,0.12,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-ACHR,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | A Christmas Gift For You From Phil Spector",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-MER,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | Merry Christmas",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-STI,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | Stick Season",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
-A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-THEA,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Art of Loving",0.0,0.0,0.0,0.11,1797829140.0,0,,1796897412.5223634
+A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-THEA,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Art of Loving",0.0,0.0,0.0,0.09000000000000001,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-THEAN,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | The Andy Williams Christmas Album",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBILLBOARDRUNNERUPALBUM-26DEC26-ULTI,"#2 on the Billboard 200 chart for the Week of Dec 26, 2026? | Ultimate Christmas",0.0,0.0,0.0,0.17,1797829140.0,0,,1796897412.5223634
 A,kalshi,KXBNB-26DEC1117-B412,"BNB price range on Dec 11, 2026 at 5pm EST? | $410 to 414.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
 A,kalshi,KXBNB-26DEC1117-B417,"BNB price range on Dec 11, 2026 at 5pm EST? | $415 to 419.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
-A,kalshi,KXBNB-26DEC1117-B422,"BNB price range on Dec 11, 2026 at 5pm EST? | $420 to 424.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
-A,kalshi,KXBNB-26DEC1117-B427,"BNB price range on Dec 11, 2026 at 5pm EST? | $425 to 429.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
-A,kalshi,KXBNB-26DEC1117-B432,"BNB price range on Dec 11, 2026 at 5pm EST? | $430 to 434.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
-A,kalshi,KXBNB-26DEC1117-B437,"BNB price range on Dec 11, 2026 at 5pm EST? | $435 to 439.99",0.0,0.0,0.0,0.32,1797026400.0,0,,1796897412.5223634
-A,kalshi,KXBNB-26DEC1117-B442,"BNB price range on Dec 11, 2026 at 5pm EST? | $440 to 444.99",0.0,0.0,0.0,0.395,1797026400.0,0,,1796897412.5223634
-A,kalshi,KXBNB-26DEC1117-B447,"BNB price range on Dec 11, 2026 at 5pm EST? | $445 to 449.99",0.0,0.0,0.0,0.41000000000000003,1797026400.0,0,,1796897412.5223634
-A,kalshi,KXBNB-26DEC1117-B457,"BNB price range on Dec 11, 2026 at 5pm EST? | $455 to 459.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
-A,kalshi,KXBNB-26DEC1117-B462,"BNB price range on Dec 11, 2026 at 5pm EST? | $460 to 464.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B422,"BNB price range on Dec 11, 2026 at 5pm EST? | $420 to 424.99",0.0,0.0,0.0,0.04,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B427,"BNB price range on Dec 11, 2026 at 5pm EST? | $425 to 429.99",0.0,0.0,0.0,0.065,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B432,"BNB price range on Dec 11, 2026 at 5pm EST? | $430 to 434.99",0.0,0.0,0.0,0.1,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B437,"BNB price range on Dec 11, 2026 at 5pm EST? | $435 to 439.99",0.0,0.0,0.0,0.14,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B442,"BNB price range on Dec 11, 2026 at 5pm EST? | $440 to 444.99",0.0,0.0,0.0,0.165,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B447,"BNB price range on Dec 11, 2026 at 5pm EST? | $445 to 449.99",0.0,0.0,0.0,0.15,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B457,"BNB price range on Dec 11, 2026 at 5pm EST? | $455 to 459.99",0.0,0.0,0.0,0.075,1797026400.0,0,,1796897412.5223634
+A,kalshi,KXBNB-26DEC1117-B462,"BNB price range on Dec 11, 2026 at 5pm EST? | $460 to 464.99",0.0,0.0,0.0,0.04,1797026400.0,0,,1796897412.5223634
 A,kalshi,KXBNB-26DEC1117-B467,"BNB price range on Dec 11, 2026 at 5pm EST? | $465 to 469.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
 A,kalshi,KXBNB-26DEC1117-B472,"BNB price range on Dec 11, 2026 at 5pm EST? | $470 to 474.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
 A,kalshi,KXBNB-26DEC1117-B477,"BNB price range on Dec 11, 2026 at 5pm EST? | $475 to 479.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
 A,kalshi,KXBNB-26DEC1117-B377,"BNB price range on Dec 11, 2026 at 5pm EST? | $375 to 379.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
 A,kalshi,KXBNB-26DEC1117-B382,"BNB price range on Dec 11, 2026 at 5pm EST? | $380 to 384.99",0.0,0.0,0.0,,1797026400.0,0,,1796897412.5223634
 B,polymarket,7555239,Illawarra Hawks vs. Tasmania JackJumpers | Illawarra Hawks vs. Tasmania JackJumpers,0.0,1.4499999999999957,0.0,0.565,1797496200.0,1,,1796897797.0
-B,polymarket,7374009,Russia x Ukraine any diplomatic meeting by...? | December 15,37.00000000000001,-18.87,0.0,0.265,1797397140.0,0,,1796928245.0
-B,polymarket,7679429,Kai Cenat finishes Marvel movie marathon by...? | December 11 (11:59 PM ET),-40.056604,26.507169920000003,0.0,0.565,1797051540.0,0,,1796917349.0
-B,polymarket,7696675,W15 Hamilton: Kayo Nishimura vs Ava Beck | W15 Hamilton: Kayo Nishimura vs Ava Beck,1.0,-0.08000000000000185,0.0,0.48,1797463800.0,0,,1796928434.0
+B,polymarket,7374009,Russia x Ukraine any diplomatic meeting by...? | December 15,19.999996000000003,-14.17999896,0.0,0.26,1797397140.0,0,,1796933328.0
+B,polymarket,7679429,Kai Cenat finishes Marvel movie marathon by...? | December 11 (11:59 PM ET),-40.056604,28.357169919999997,0.0,0.61,1797051540.0,0,,1796933487.0
+B,polymarket,7696675,W15 Hamilton: Kayo Nishimura vs Ava Beck | W15 Hamilton: Kayo Nishimura vs Ava Beck,-27.96,14.311199999999998,0.0,0.525,1797463800.0,0,,1796933594.0
 B,polymarket,5727014,Bank of England decision in December? | 25 bps increase,0.0,0.0,0.0,0.8,1797551940.0,0,,1796897525.188908
 B,polymarket,7464183,TIME Person of the Year 2026 | Roy Cooper,0.0,-1.012,0.0,0.0,1798779540.0,1,0.0,1796905840.0
 B,polymarket,7693020,W15 Lima: Ava Rodriguez vs Valentina Garcia Rojas | W15 Lima: Ava Rodriguez vs Valentina Garcia Rojas,0.0,-0.9411764800000002,0.0,1.0,1797444000.0,1,1.0,1796908462.0
-B,polymarket,7670554,CD Oriente Petrolero vs. CDT Real Oruro | CD Oriente Petrolero,-29.032257,17.70967677,0.0,0.595,1797035400.0,0,,1796912981.0
-B,polymarket,6424795,Israel military action against Syria by...? | December 31,48.980000000000004,-23.559399999999997,0.0,0.535,1798779540.0,0,,1796927819.0
-B,polymarket,7509489,Bills vs. Packers | Spread -1.5,-26.032788,10.743115199999998,0.0,0.4,1797211200.0,0,,1796900461.0
-B,polymarket,5727013,Bank of England decision in December? | No change,0.0,0.0,0.0,0.199,1797551940.0,0,,1796897525.188908
-B,polymarket,7515205,Next Vice President of Indonesia? | Sugiono,24.227500000000003,-15.307749999999992,0.0,0.735,1797051540.0,0,,1796929263.0
-B,polymarket,7628588,Women's Test: South Africa Women vs India Women | Draw,-56.0,17.08,0.0,0.19,1797408000.0,0,,1796906251.0
-B,polymarket,3585431,"Tesla and SpaceX merger officially announced by...? | February 28, 2027",129.5,-28.985000000000003,0.0,0.20500000000000002,1803877140.0,0,,1796930616.0
+B,polymarket,7670554,CD Oriente Petrolero vs. CDT Real Oruro | CD Oriente Petrolero,-29.032257,17.70967677,0.0,0.5900000000000001,1797035400.0,0,,1796912981.0
+B,polymarket,6424795,Israel military action against Syria by...? | December 31,48.980000000000004,-23.559399999999997,0.0,0.49,1798779540.0,0,,1796927819.0
+B,polymarket,7509489,Bills vs. Packers | Spread -1.5,-26.032788,10.743115199999998,0.0,0.405,1797211200.0,0,,1796900461.0
+B,polymarket,5727013,Bank of England decision in December? | No change,0.0,0.0,0.0,0.1965,1797551940.0,0,,1796897525.188908
+B,polymarket,7515205,Next Vice President of Indonesia? | Sugiono,24.227500000000006,-13.907749999999991,0.0,0.685,1797051540.0,0,,1796935992.0
+B,polymarket,7628588,Women's Test: South Africa Women vs India Women | Draw,-56.0,17.08,0.0,0.20500000000000002,1797408000.0,0,,1796906251.0
+B,polymarket,3585431,"Tesla and SpaceX merger officially announced by...? | February 28, 2027",129.5,-28.985000000000003,0.0,0.19,1803877140.0,0,,1796930616.0
 B,polymarket,7506832,Will a woman become TIME's 2026 Person of the Year? | Will TIME's Person of the Year for 2026 be a woman?,0.0,-0.48205380200000025,0.0,0.0,1801457940.0,1,0.0,1796905132.0
-B,polymarket,1132794,China Annual Inflation 2026 | 0.1 – 0.5%,-35.0,15.435,0.0,0.5575,1799539200.0,0,,1796917436.0
-B,polymarket,7107375,French presidential odds leader on December 31? | David Lisnard,-10.484785000000002,11.340029764999997,0.0,0.385,1798736400.0,0,,1796931467.0
-B,polymarket,7326926,NVIDIA below pre-Jensen return closing low ($125.53) by...? | December 18,-10.0,5.9,0.0,0.64,1797656340.0,0,,1796925311.0
-B,polymarket,4467397,"Will Jumper launch a token by ___? | December 31, 2026",-61.0,23.000000000000007,0.0,0.43,1798779540.0,0,,1796930153.0
-B,polymarket,7697718,Highest temperature in Helsinki on December 11? | 0°C,-79.0,42.64000000000001,0.0,0.71,1796990400.0,0,,1796904438.0
+B,polymarket,1132794,China Annual Inflation 2026 | 0.1 – 0.5%,2.0,-4.397,0.0,0.47950000000000004,1799539200.0,0,,1796936150.0
+B,polymarket,7107375,French presidential odds leader on December 31? | David Lisnard,-25.494785,18.049499764999997,0.0,0.4325,1798736400.0,0,,1796937525.0
+B,polymarket,7326926,NVIDIA below pre-Jensen return closing low ($125.53) by...? | December 18,-45.0,30.75,0.0,0.81,1797656340.0,0,,1796936279.0
+B,polymarket,4467397,"Will Jumper launch a token by ___? | December 31, 2026",-96.0,38.400000000000006,0.0,0.445,1798779540.0,0,,1796934267.0
+B,polymarket,7697718,Highest temperature in Helsinki on December 11? | 0°C,-79.0,42.64000000000001,0.0,0.61,1796990400.0,0,,1796904438.0
 B,polymarket,7624980,Test Match: Australia vs New Zealand | New Zealand,0.0,0.0,0.0,0.21000000000000002,1797387600.0,0,,1796897525.188908
-B,polymarket,6949127,Gemini Krypton released by...? | December 31,51.774193,-20.7322579,0.0,0.39,1798779540.0,0,,1796933067.0
-B,polymarket,7624979,Test Match: Australia vs New Zealand | Draw,0.0,0.0,0.0,0.51,1797387600.0,0,,1796897525.188908
-B,polymarket,7681547,"Bitcoin above ___ on December 15? | 42,000",0.0,0.0,0.0,0.895,1797354000.0,0,,1796897525.188908
-B,polymarket,7670556,CD Oriente Petrolero vs. CDT Real Oruro | CDT Real Oruro,-19.0,4.94,0.0,0.24,1797035400.0,0,,1796913926.0
-B,polymarket,7107374,French presidential odds leader on December 31? | Marine Le Pen,-28.0,15.341999999999999,0.0,0.5814999999999999,1798736400.0,0,,1796933100.0
-B,polymarket,3731584,NBA: 2026 NBA Cup Winner | Boston Celtics,0.0,0.0,0.0,0.44,1798779540.0,0,,1796897525.188908
-B,polymarket,7697888,Lowest temperature in Hong Kong on December 11? | 16°C,0.0,0.0,0.0,0.43,1796990400.0,0,,1796897525.188908
-B,polymarket,7628589,Women's Test: South Africa Women vs India Women | India Women,0.0,0.0,0.0,0.7949999999999999,1797408000.0,0,,1796897525.188908
-B,polymarket,7694374,"Will Costco (COST) Q1 membership fees be above __? | $1,410M",24.0,-19.68,0.0,0.835,1801457940.0,0,,1796909526.0
-A,polymarket,3365444,NCAA Football: Coach of the Year | Mario Cristobal,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
-A,polymarket,3365446,NCAA Football: Coach of the Year | Steve Sarkisian,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
-A,polymarket,3365448,NCAA Football: Coach of the Year | Lane Kiffin,0.0,0.0,0.0,0.499,1802321940.0,0,,1796897525.188908
-A,polymarket,3365452,NCAA Football: Coach of the Year | Ryan Day,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+B,polymarket,6949127,Gemini Krypton released by...? | December 31,71.774193,-28.332257900000002,0.0,0.36,1798779540.0,0,,1796933372.0
+B,polymarket,7624979,Test Match: Australia vs New Zealand | Draw,0.0,0.0,0.0,0.5,1797387600.0,0,,1796897525.188908
+B,polymarket,7681547,"Bitcoin above ___ on December 15? | 42,000",0.0,0.0,0.0,0.885,1797354000.0,0,,1796897525.188908
+B,polymarket,7670556,CD Oriente Petrolero vs. CDT Real Oruro | CDT Real Oruro,-19.0,4.94,0.0,0.23500000000000001,1797035400.0,0,,1796913926.0
+B,polymarket,7107374,French presidential odds leader on December 31? | Marine Le Pen,-53.0,30.576999999999998,0.0,0.555,1798736400.0,0,,1796934827.0
+B,polymarket,3731584,NBA: 2026 NBA Cup Winner | Boston Celtics,0.0,0.0,0.0,0.445,1798779540.0,0,,1796897525.188908
+B,polymarket,7697888,Lowest temperature in Hong Kong on December 11? | 16°C,0.0,0.0,0.0,0.475,1796990400.0,0,,1796897525.188908
+B,polymarket,7628589,Women's Test: South Africa Women vs India Women | India Women,0.0,0.0,0.0,0.79,1797408000.0,0,,1796897525.188908
+B,polymarket,7694374,"Will Costco (COST) Q1 membership fees be above __? | $1,410M",-2.0,4.240000000000002,0.0,0.835,1801457940.0,0,,1796937303.0
+A,polymarket,3365444,NCAA Football: Coach of the Year | Mario Cristobal,0.0,0.0,0.0,0.5,1802321940.0,0,,1796897525.188908
+A,polymarket,3365446,NCAA Football: Coach of the Year | Steve Sarkisian,0.0,0.0,0.0,0.5,1802321940.0,0,,1796897525.188908
+A,polymarket,3365448,NCAA Football: Coach of the Year | Lane Kiffin,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365452,NCAA Football: Coach of the Year | Ryan Day,0.0,0.0,0.0,0.5,1802321940.0,0,,1796897525.188908
 A,polymarket,3365455,NCAA Football: Coach of the Year | Bill Belichick,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
-A,polymarket,3365458,NCAA Football: Coach of the Year | James Franklin,0.0,0.0,0.0,0.499,1802321940.0,0,,1796897525.188908
-A,polymarket,3365459,NCAA Football: Coach of the Year | Jerry Mack,0.0,0.0,0.0,0.4985,1802321940.0,0,,1796897525.188908
-A,polymarket,3365465,NCAA Football: Coach of the Year | Josh Heupel,0.0,0.0,0.0,0.4985,1802321940.0,0,,1796897525.188908
+A,polymarket,3365458,NCAA Football: Coach of the Year | James Franklin,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365459,NCAA Football: Coach of the Year | Jerry Mack,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365465,NCAA Football: Coach of the Year | Josh Heupel,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
 A,polymarket,3365469,NCAA Football: Coach of the Year | Kalani Sitake,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
 A,polymarket,3365470,NCAA Football: Coach of the Year | Matt Rhule,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
-A,polymarket,3365471,NCAA Football: Coach of the Year | Jim Mora,0.0,0.0,0.0,0.4985,1802321940.0,0,,1796897525.188908
-A,polymarket,3365445,NCAA Football: Coach of the Year | Marcus Freeman,0.0,0.0,0.0,0.4985,1802321940.0,0,,1796897525.188908
-A,polymarket,3365447,NCAA Football: Coach of the Year | Dan Lanning,0.0,0.0,0.0,0.4985,1802321940.0,0,,1796897525.188908
-A,polymarket,3365449,NCAA Football: Coach of the Year | Kirby Smart,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
-A,polymarket,3365450,NCAA Football: Coach of the Year | Matt Campbell,0.0,0.0,0.0,0.4985,1802321940.0,0,,1796897525.188908
+A,polymarket,3365471,NCAA Football: Coach of the Year | Jim Mora,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365445,NCAA Football: Coach of the Year | Marcus Freeman,0.0,0.0,0.0,0.499,1802321940.0,0,,1796897525.188908
+A,polymarket,3365447,NCAA Football: Coach of the Year | Dan Lanning,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
+A,polymarket,3365449,NCAA Football: Coach of the Year | Kirby Smart,0.0,0.0,0.0,0.5,1802321940.0,0,,1796897525.188908
+A,polymarket,3365450,NCAA Football: Coach of the Year | Matt Campbell,0.0,0.0,0.0,0.4995,1802321940.0,0,,1796897525.188908
 A,polymarket,7650490,DP World Tour: Mauritius Open Winner | Adam Blomme,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
 A,polymarket,7650491,DP World Tour: Mauritius Open Winner | Adam Wallin,0.0,0.0,0.0,0.4955,1797224340.0,0,,1796897525.188908
 A,polymarket,7650492,DP World Tour: Mauritius Open Winner | Adrian Otaegui,0.0,0.0,0.0,,1797224340.0,0,,1796897525.188908
@@ -242,18 +242,18 @@ A,polymarket,7650508,DP World Tour: Mauritius Open Winner | Benjamin Kedochim,0.
 A,polymarket,4371059,UEFA Europa League: League Phase Most Clean Sheets (Club) | Olympiacos,0.0,0.0,0.0,0.0635,1803859140.0,0,,1796897525.188908
 A,polymarket,4371061,UEFA Europa League: League Phase Most Clean Sheets (Club) | Real Sociedad,0.0,0.0,0.0,,1803859140.0,0,,1796897525.188908
 A,polymarket,4371069,UEFA Europa League: League Phase Most Clean Sheets (Club) | Dinamo Zagreb,0.0,0.0,0.0,,1803859140.0,0,,1796897525.188908
-A,polymarket,4371046,UEFA Europa League: League Phase Most Clean Sheets (Club) | Bayer Leverkusen,0.0,0.0,0.0,0.448,1803859140.0,0,,1796897525.188908
-A,polymarket,4371051,UEFA Europa League: League Phase Most Clean Sheets (Club) | Juventus,0.0,0.0,0.0,0.4535,1803859140.0,0,,1796897525.188908
-A,polymarket,4371056,UEFA Europa League: League Phase Most Clean Sheets (Club) | AZ,0.0,0.0,0.0,0.446,1803859140.0,0,,1796897525.188908
+A,polymarket,4371046,UEFA Europa League: League Phase Most Clean Sheets (Club) | Bayer Leverkusen,0.0,0.0,0.0,0.503,1803859140.0,0,,1796897525.188908
+A,polymarket,4371051,UEFA Europa League: League Phase Most Clean Sheets (Club) | Juventus,0.0,0.0,0.0,0.5,1803859140.0,0,,1796897525.188908
+A,polymarket,4371056,UEFA Europa League: League Phase Most Clean Sheets (Club) | AZ,0.0,0.0,0.0,0.4995,1803859140.0,0,,1796897525.188908
 A,polymarket,4371063,UEFA Europa League: League Phase Most Clean Sheets (Club) | Marseille,0.0,0.0,0.0,0.459,1803859140.0,0,,1796897525.188908
-A,polymarket,4371066,UEFA Europa League: League Phase Most Clean Sheets (Club) | Ferencvaros,0.0,0.0,0.0,0.4315,1803859140.0,0,,1796897525.188908
-A,polymarket,4371067,UEFA Europa League: League Phase Most Clean Sheets (Club) | Viktoria Plzen,0.0,0.0,0.0,0.4405,1803859140.0,0,,1796897525.188908
+A,polymarket,4371066,UEFA Europa League: League Phase Most Clean Sheets (Club) | Ferencvaros,0.0,0.0,0.0,0.5005,1803859140.0,0,,1796897525.188908
+A,polymarket,4371067,UEFA Europa League: League Phase Most Clean Sheets (Club) | Viktoria Plzen,0.0,0.0,0.0,0.4995,1803859140.0,0,,1796897525.188908
 A,polymarket,4371075,UEFA Europa League: League Phase Most Clean Sheets (Club) | Sturm Graz,0.0,0.0,0.0,0.4685,1803859140.0,0,,1796897525.188908
-A,polymarket,4371087,UEFA Europa League: League Phase Most Clean Sheets (Club) | Hapoel Be'er Sheva,0.0,0.0,0.0,0.454,1803859140.0,0,,1796897525.188908
-A,polymarket,4371074,UEFA Europa League: League Phase Most Clean Sheets (Club) | Anderlecht,0.0,0.0,0.0,0.4535,1803859140.0,0,,1796897525.188908
-A,polymarket,4371078,UEFA Europa League: League Phase Most Clean Sheets (Club) | Bournemouth,0.0,0.0,0.0,0.476,1803859140.0,0,,1796897525.188908
-A,polymarket,4371070,UEFA Europa League: League Phase Most Clean Sheets (Club) | Red Bull Salzburg,0.0,0.0,0.0,0.463,1803859140.0,0,,1796897525.188908
-A,polymarket,4371084,UEFA Europa League: League Phase Most Clean Sheets (Club) | TSG Hoffenheim,0.0,0.0,0.0,0.4635,1803859140.0,0,,1796897525.188908
+A,polymarket,4371087,UEFA Europa League: League Phase Most Clean Sheets (Club) | Hapoel Be'er Sheva,0.0,0.0,0.0,0.4995,1803859140.0,0,,1796897525.188908
+A,polymarket,4371074,UEFA Europa League: League Phase Most Clean Sheets (Club) | Anderlecht,0.0,0.0,0.0,0.5015,1803859140.0,0,,1796897525.188908
+A,polymarket,4371078,UEFA Europa League: League Phase Most Clean Sheets (Club) | Bournemouth,0.0,0.0,0.0,0.534,1803859140.0,0,,1796897525.188908
+A,polymarket,4371070,UEFA Europa League: League Phase Most Clean Sheets (Club) | Red Bull Salzburg,0.0,0.0,0.0,0.47200000000000003,1803859140.0,0,,1796897525.188908
+A,polymarket,4371084,UEFA Europa League: League Phase Most Clean Sheets (Club) | TSG Hoffenheim,0.0,0.0,0.0,0.4885,1803859140.0,0,,1796897525.188908
 A,polymarket,7660270,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | MOUZ,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
 A,polymarket,7660271,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Spirit,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
 A,polymarket,7660272,Who Will Be #1 in the HLTV World Ranking After the PGL Major Singapore 2026? | Vitality,0.0,0.0,0.0,,1797397140.0,0,,1796897525.188908
@@ -285,61 +285,61 @@ A,polymarket,7714941,Bills vs. Packers - First Touchdown Scorer | Skyler Bell,0.
 A,polymarket,7714945,Bills vs. Packers - First Touchdown Scorer | Tyrell Shavers,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
 A,polymarket,7714947,Bills vs. Packers - First Touchdown Scorer | Other,0.0,0.0,0.0,,1797211200.0,0,,1796897525.188908
 A,polymarket,4371005,UEFA Europa League: League Phase Largest Goal Differential | OFI,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
-A,polymarket,4370989,UEFA Europa League: League Phase Largest Goal Differential | Rennes,0.0,0.0,0.0,0.4985,1803859140.0,0,,1796897525.188908
+A,polymarket,4370989,UEFA Europa League: League Phase Largest Goal Differential | Rennes,0.0,0.0,0.0,0.498,1803859140.0,0,,1796897525.188908
 A,polymarket,4371006,UEFA Europa League: League Phase Largest Goal Differential | Lillestrom,0.0,0.0,0.0,0.498,1803859140.0,0,,1796897525.188908
 A,polymarket,4371002,UEFA Europa League: League Phase Largest Goal Differential | Torreense,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
-A,polymarket,4370987,UEFA Europa League: League Phase Largest Goal Differential | Celtic,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
-A,polymarket,4370973,UEFA Europa League: League Phase Largest Goal Differential | Bayer Leverkusen,0.0,0.0,0.0,0.4995,1803859140.0,0,,1796897525.188908
-A,polymarket,4371001,UEFA Europa League: League Phase Largest Goal Differential | Besiktas,0.0,0.0,0.0,0.486,1803859140.0,0,,1796897525.188908
+A,polymarket,4370987,UEFA Europa League: League Phase Largest Goal Differential | Celtic,0.0,0.0,0.0,0.4985,1803859140.0,0,,1796897525.188908
+A,polymarket,4370973,UEFA Europa League: League Phase Largest Goal Differential | Bayer Leverkusen,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
+A,polymarket,4371001,UEFA Europa League: League Phase Largest Goal Differential | Besiktas,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
 A,polymarket,4370980,UEFA Europa League: League Phase Largest Goal Differential | Real Sociedad,0.0,0.0,0.0,0.498,1803859140.0,0,,1796897525.188908
-A,polymarket,4370990,UEFA Europa League: League Phase Largest Goal Differential | Anderlecht,0.0,0.0,0.0,0.4925,1803859140.0,0,,1796897525.188908
-A,polymarket,4370977,UEFA Europa League: League Phase Largest Goal Differential | Lyon,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
-A,polymarket,4371007,UEFA Europa League: League Phase Largest Goal Differential | Levski Sofia,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
-A,polymarket,4370994,UEFA Europa League: League Phase Largest Goal Differential | Bournemouth,0.0,0.0,0.0,0.514,1803859140.0,0,,1796897525.188908
+A,polymarket,4370990,UEFA Europa League: League Phase Largest Goal Differential | Anderlecht,0.0,0.0,0.0,0.4995,1803859140.0,0,,1796897525.188908
+A,polymarket,4370977,UEFA Europa League: League Phase Largest Goal Differential | Lyon,0.0,0.0,0.0,0.498,1803859140.0,0,,1796897525.188908
+A,polymarket,4371007,UEFA Europa League: League Phase Largest Goal Differential | Levski Sofia,0.0,0.0,0.0,0.4985,1803859140.0,0,,1796897525.188908
+A,polymarket,4370994,UEFA Europa League: League Phase Largest Goal Differential | Bournemouth,0.0,0.0,0.0,0.5145,1803859140.0,0,,1796897525.188908
 A,polymarket,4370978,UEFA Europa League: League Phase Largest Goal Differential | AZ,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
 A,polymarket,4370992,UEFA Europa League: League Phase Largest Goal Differential | Lech Poznan,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
-A,polymarket,4370997,UEFA Europa League: League Phase Largest Goal Differential | Jagiellonia Bialystok,0.0,0.0,0.0,0.4635,1803859140.0,0,,1796897525.188908
+A,polymarket,4370997,UEFA Europa League: League Phase Largest Goal Differential | Jagiellonia Bialystok,0.0,0.0,0.0,0.499,1803859140.0,0,,1796897525.188908
 A,polymarket,4226424,Pro Football: 2026-27 Scrimmage Yards Leader | Bijan Robinson,0.0,0.0,0.0,0.4945,1799798340.0,0,,1796897525.188908
-A,polymarket,4226443,Pro Football: 2026-27 Scrimmage Yards Leader | Davante Adams,0.0,0.0,0.0,0.495,1799798340.0,0,,1796897525.188908
-A,polymarket,4226460,Pro Football: 2026-27 Scrimmage Yards Leader | Ja'Marr Chase,0.0,0.0,0.0,0.495,1799798340.0,0,,1796897525.188908
-A,polymarket,4226488,Pro Football: 2026-27 Scrimmage Yards Leader | Travis Etienne Jr.,0.0,0.0,0.0,0.495,1799798340.0,0,,1796897525.188908
+A,polymarket,4226443,Pro Football: 2026-27 Scrimmage Yards Leader | Davante Adams,0.0,0.0,0.0,0.4945,1799798340.0,0,,1796897525.188908
+A,polymarket,4226460,Pro Football: 2026-27 Scrimmage Yards Leader | Ja'Marr Chase,0.0,0.0,0.0,0.4945,1799798340.0,0,,1796897525.188908
+A,polymarket,4226488,Pro Football: 2026-27 Scrimmage Yards Leader | Travis Etienne Jr.,0.0,0.0,0.0,0.4945,1799798340.0,0,,1796897525.188908
 A,polymarket,4226465,Pro Football: 2026-27 Scrimmage Yards Leader | Jaylen Warren,0.0,0.0,0.0,0.494,1799798340.0,0,,1796897525.188908
 A,polymarket,4226479,Pro Football: 2026-27 Scrimmage Yards Leader | Jaxon Smith-Njigba,0.0,0.0,0.0,0.4925,1799798340.0,0,,1796897525.188908
 A,polymarket,4226454,Pro Football: 2026-27 Scrimmage Yards Leader | CeeDee Lamb,0.0,0.0,0.0,0.4905,1799798340.0,0,,1796897525.188908
-A,polymarket,4226421,Pro Football: 2026-27 Scrimmage Yards Leader | James Cook III,0.0,0.0,0.0,0.466,1799798340.0,0,,1796897525.188908
-A,polymarket,4226423,Pro Football: 2026-27 Scrimmage Yards Leader | Jahmyr Gibbs,0.0,0.0,0.0,0.468,1799798340.0,0,,1796897525.188908
-A,polymarket,4226483,Pro Football: 2026-27 Scrimmage Yards Leader | Kenneth Walker III,0.0,0.0,0.0,0.46900000000000003,1799798340.0,0,,1796897525.188908
-A,polymarket,4226429,Pro Football: 2026-27 Scrimmage Yards Leader | Blake Corum,0.0,0.0,0.0,0.4595,1799798340.0,0,,1796897525.188908
-A,polymarket,4226464,Pro Football: 2026-27 Scrimmage Yards Leader | George Pickens,0.0,0.0,0.0,0.46,1799798340.0,0,,1796897525.188908
-A,polymarket,4226475,Pro Football: 2026-27 Scrimmage Yards Leader | Drake London,0.0,0.0,0.0,0.46,1799798340.0,0,,1796897525.188908
+A,polymarket,4226421,Pro Football: 2026-27 Scrimmage Yards Leader | James Cook III,0.0,0.0,0.0,0.467,1799798340.0,0,,1796897525.188908
+A,polymarket,4226423,Pro Football: 2026-27 Scrimmage Yards Leader | Jahmyr Gibbs,0.0,0.0,0.0,0.4685,1799798340.0,0,,1796897525.188908
+A,polymarket,4226483,Pro Football: 2026-27 Scrimmage Yards Leader | Kenneth Walker III,0.0,0.0,0.0,0.468,1799798340.0,0,,1796897525.188908
+A,polymarket,4226429,Pro Football: 2026-27 Scrimmage Yards Leader | Blake Corum,0.0,0.0,0.0,0.46,1799798340.0,0,,1796897525.188908
+A,polymarket,4226464,Pro Football: 2026-27 Scrimmage Yards Leader | George Pickens,0.0,0.0,0.0,0.459,1799798340.0,0,,1796897525.188908
+A,polymarket,4226475,Pro Football: 2026-27 Scrimmage Yards Leader | Drake London,0.0,0.0,0.0,0.458,1799798340.0,0,,1796897525.188908
 A,polymarket,4226489,Pro Football: 2026-27 Scrimmage Yards Leader | Zay Flowers,0.0,0.0,0.0,0.46,1799798340.0,0,,1796897525.188908
-A,polymarket,4226420,Pro Football: 2026-27 Scrimmage Yards Leader | Christian McCaffrey,0.0,0.0,0.0,0.46,1799798340.0,0,,1796897525.188908
-A,polymarket,4371712,UEFA Conference League: League Phase Most Goals (Club) | Egnatia,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
-A,polymarket,4371688,UEFA Conference League: League Phase Most Goals (Club) | Brighton & Hove Albion,0.0,0.0,0.0,0.533,1801439940.0,0,,1796897525.188908
-A,polymarket,4371711,UEFA Conference League: League Phase Most Goals (Club) | Iberia 1999,0.0,0.0,0.0,0.4995,1801439940.0,0,,1796897525.188908
-A,polymarket,4371708,UEFA Conference League: League Phase Most Goals (Club) | CSKA Sofia,0.0,0.0,0.0,0.4995,1801439940.0,0,,1796897525.188908
-A,polymarket,4371685,UEFA Conference League: League Phase Most Goals (Club) | Gent,0.0,0.0,0.0,0.479,1801439940.0,0,,1796897525.188908
+A,polymarket,4226420,Pro Football: 2026-27 Scrimmage Yards Leader | Christian McCaffrey,0.0,0.0,0.0,0.4605,1799798340.0,0,,1796897525.188908
+A,polymarket,4371712,UEFA Conference League: League Phase Most Goals (Club) | Egnatia,0.0,0.0,0.0,0.4995,1801439940.0,0,,1796897525.188908
+A,polymarket,4371688,UEFA Conference League: League Phase Most Goals (Club) | Brighton & Hove Albion,0.0,0.0,0.0,0.5335,1801439940.0,0,,1796897525.188908
+A,polymarket,4371711,UEFA Conference League: League Phase Most Goals (Club) | Iberia 1999,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371708,UEFA Conference League: League Phase Most Goals (Club) | CSKA Sofia,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371685,UEFA Conference League: League Phase Most Goals (Club) | Gent,0.0,0.0,0.0,0.4775,1801439940.0,0,,1796897525.188908
 A,polymarket,4371677,UEFA Conference League: League Phase Most Goals (Club) | Atalanta,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
-A,polymarket,4371710,UEFA Conference League: League Phase Most Goals (Club) | Mjallby AIF,0.0,0.0,0.0,0.4995,1801439940.0,0,,1796897525.188908
-A,polymarket,4371678,UEFA Conference League: League Phase Most Goals (Club) | SC Freiburg,0.0,0.0,0.0,0.4995,1801439940.0,0,,1796897525.188908
-A,polymarket,4371691,UEFA Conference League: League Phase Most Goals (Club) | KuPS Kuopio,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
-A,polymarket,4371699,UEFA Conference League: League Phase Most Goals (Club) | Trabzonspor,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
-A,polymarket,4371709,UEFA Conference League: League Phase Most Goals (Club) | Kauno Zalgiris,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371710,UEFA Conference League: League Phase Most Goals (Club) | Mjallby AIF,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371678,UEFA Conference League: League Phase Most Goals (Club) | SC Freiburg,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371691,UEFA Conference League: League Phase Most Goals (Club) | KuPS Kuopio,0.0,0.0,0.0,0.498,1801439940.0,0,,1796897525.188908
+A,polymarket,4371699,UEFA Conference League: League Phase Most Goals (Club) | Trabzonspor,0.0,0.0,0.0,0.498,1801439940.0,0,,1796897525.188908
+A,polymarket,4371709,UEFA Conference League: League Phase Most Goals (Club) | Kauno Zalgiris,0.0,0.0,0.0,0.498,1801439940.0,0,,1796897525.188908
 A,polymarket,4371707,UEFA Conference League: League Phase Most Goals (Club) | Thun,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
-A,polymarket,4371692,UEFA Conference League: League Phase Most Goals (Club) | Twente,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
-A,polymarket,4371702,UEFA Conference League: League Phase Most Goals (Club) | Hajduk Split,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371692,UEFA Conference League: League Phase Most Goals (Club) | Twente,0.0,0.0,0.0,0.4985,1801439940.0,0,,1796897525.188908
+A,polymarket,4371702,UEFA Conference League: League Phase Most Goals (Club) | Hajduk Split,0.0,0.0,0.0,0.4985,1801439940.0,0,,1796897525.188908
 A,polymarket,4371693,UEFA Conference League: League Phase Most Goals (Club) | Lincoln Red Imps,0.0,0.0,0.0,0.4995,1801439940.0,0,,1796897525.188908
-A,polymarket,4371627,UEFA Conference League: League Phase Largest Goal Differential | Monaco,0.0,0.0,0.0,0.48500000000000004,1801439940.0,0,,1796897525.188908
-A,polymarket,4371642,UEFA Conference League: League Phase Largest Goal Differential | Borac Banja Luka,0.0,0.0,0.0,0.484,1801439940.0,0,,1796897525.188908
-A,polymarket,4371628,UEFA Conference League: League Phase Largest Goal Differential | Ajax,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
-A,polymarket,4371630,UEFA Conference League: League Phase Largest Goal Differential | Copenhagen,0.0,0.0,0.0,0.459,1801439940.0,0,,1796897525.188908
-A,polymarket,4371636,UEFA Conference League: League Phase Largest Goal Differential | Brighton & Hove Albion,0.0,0.0,0.0,0.4985,1801439940.0,0,,1796897525.188908
-A,polymarket,4371633,UEFA Conference League: League Phase Largest Goal Differential | Gent,0.0,0.0,0.0,0.471,1801439940.0,0,,1796897525.188908
-A,polymarket,4371640,UEFA Conference League: League Phase Largest Goal Differential | Twente,0.0,0.0,0.0,0.4985,1801439940.0,0,,1796897525.188908
-A,polymarket,4371641,UEFA Conference League: League Phase Largest Goal Differential | Lincoln Red Imps,0.0,0.0,0.0,0.4985,1801439940.0,0,,1796897525.188908
-A,polymarket,4371649,UEFA Conference League: League Phase Largest Goal Differential | Riga,0.0,0.0,0.0,0.4985,1801439940.0,0,,1796897525.188908
-A,polymarket,4371651,UEFA Conference League: League Phase Largest Goal Differential | Jablonec,0.0,0.0,0.0,0.4985,1801439940.0,0,,1796897525.188908
-A,polymarket,4371659,UEFA Conference League: League Phase Largest Goal Differential | Iberia 1999,0.0,0.0,0.0,0.4805,1801439940.0,0,,1796897525.188908
+A,polymarket,4371627,UEFA Conference League: League Phase Largest Goal Differential | Monaco,0.0,0.0,0.0,0.48400000000000004,1801439940.0,0,,1796897525.188908
+A,polymarket,4371642,UEFA Conference League: League Phase Largest Goal Differential | Borac Banja Luka,0.0,0.0,0.0,0.4665,1801439940.0,0,,1796897525.188908
+A,polymarket,4371628,UEFA Conference League: League Phase Largest Goal Differential | Ajax,0.0,0.0,0.0,0.4645,1801439940.0,0,,1796897525.188908
+A,polymarket,4371630,UEFA Conference League: League Phase Largest Goal Differential | Copenhagen,0.0,0.0,0.0,0.4575,1801439940.0,0,,1796897525.188908
+A,polymarket,4371636,UEFA Conference League: League Phase Largest Goal Differential | Brighton & Hove Albion,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371633,UEFA Conference League: League Phase Largest Goal Differential | Gent,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371640,UEFA Conference League: League Phase Largest Goal Differential | Twente,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371641,UEFA Conference League: League Phase Largest Goal Differential | Lincoln Red Imps,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371649,UEFA Conference League: League Phase Largest Goal Differential | Riga,0.0,0.0,0.0,0.499,1801439940.0,0,,1796897525.188908
+A,polymarket,4371651,UEFA Conference League: League Phase Largest Goal Differential | Jablonec,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
+A,polymarket,4371659,UEFA Conference League: League Phase Largest Goal Differential | Iberia 1999,0.0,0.0,0.0,0.4635,1801439940.0,0,,1796897525.188908
 A,polymarket,4371629,UEFA Conference League: League Phase Largest Goal Differential | Braga,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
 A,polymarket,4371631,UEFA Conference League: League Phase Largest Goal Differential | Midtjylland,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
 A,polymarket,4371632,UEFA Conference League: League Phase Largest Goal Differential | Red Star Belgrade,0.0,0.0,0.0,,1801439940.0,0,,1796897525.188908
@@ -360,18 +360,18 @@ A,polymarket,4749791,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledo
 A,polymarket,4749792,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 3 - 3 Stevenage FC,0.0,0.0,0.0,0.405,1800992700.0,0,,1796897525.188908
 A,polymarket,4749777,AFC Wimbledon vs. Stevenage FC - Exact Score | AFC Wimbledon 0 - 0 Stevenage FC,0.0,0.0,0.0,,1800992700.0,0,,1796897525.188908
 B,kalshi,KXFEATURE-26GTA6SCORE-WEE,Grand Theft Auto VI: The Original Score · Features | The Weeknd,0.0,1.200000000000001,0.0,0.985,1798693140.0,0,,1796897887.232011
-B,kalshi,KXROLEINPRODUCTIONDOOMSDAY-HAL,Avengers: Doomsday Cast | Halle Berry as Storm?,-8.099999999999994,8.358600000000001,0.0,0.655,1798865940.0,0,,1796928356.431057
-B,kalshi,KXOPENVSPEND-12DEC26-T12P9,"OpenAI share of spend on Dec 12, 2026 (Vercel) | Above 12.9%",0.0,0.0,0.0,0.6499999999999999,1797137940.0,0,,1796897776.1768594
-B,kalshi,KXNCAAFAWARD-26DOAK-NSHE,Doak Walker Award Winner | Nate Sheppard,71.0,-33.25,0.0,0.53,1798729200.0,0,,1796931090.230148
+B,kalshi,KXROLEINPRODUCTIONDOOMSDAY-HAL,Avengers: Doomsday Cast | Halle Berry as Storm?,-8.099999999999994,8.358600000000001,0.0,0.66,1798865940.0,0,,1796928356.431057
+B,kalshi,KXOPENVSPEND-12DEC26-T12P9,"OpenAI share of spend on Dec 12, 2026 (Vercel) | Above 12.9%",0.0,0.0,0.0,0.685,1797137940.0,0,,1796897776.1768594
+B,kalshi,KXNCAAFAWARD-26DOAK-NSHE,Doak Walker Award Winner | Nate Sheppard,71.0,-30.849999999999994,0.0,0.45999999999999996,1798729200.0,0,,1796936829.883372
 B,kalshi,KXRT-CHI-50,Children of Blood and Bone · Rotten Tomatoes score | Above 50,0.0,0.0,0.0,0.69,1800284400.0,0,,1796897776.1768594
 B,kalshi,KXMIAHOME-30NOV26-GT662500,"Miami, FL home values in November | Above $662,500",0.0,0.0,0.0,0.725,1797519600.0,0,,1796897776.1768594
 B,kalshi,KXEARNINGSMENTIONWFC-27JAN14-INFL,What will Wells Fargo say during their next earnings call? | Inflation,0.0,0.0,0.0,0.755,1799960400.0,0,,1796897776.1768594
 B,kalshi,KXTIMECEO-2026-DAMO,Time’s CEO of the Year for 2026 | Dario Amodei,0.0,1.5399999999999996,0.0,0.015,1798815600.0,0,,1796904465.59473
-B,kalshi,KXCPI-26DEC-T0.0,CPI in December | Above 0.0%,52.21000000000001,-28.393399999999993,0.89,0.315,1799846940.0,0,,1796928061.784972
-B,kalshi,KXBOXING-26DEC12SOUSAGONZAL-SOUSA,Hebert Conceicao Sousa vs Isaias Lucero Gonzalez | Hebert Conceicao Sousa,0.0,0.0,0.0,0.665,1797138000.0,0,,1796897776.1768594
-B,kalshi,KXHONEYDEUCE-01JAN27-A650000,"Number of Honey Deuces sold at the US Open | Above 650,000 units",10.0,-6.0,0.0,0.595,1798779540.0,0,,1796911573.553607
-B,kalshi,KXDIESELW-26DEC14-T5.24,Diesel prices this week | Above $5.24,-30.0,19.14,0.0,0.665,1797224340.0,0,,1796918516.925744
-B,kalshi,KXTRUMPMEETING-27JAN01-GEIS,Who will Donald Trump meet in 2026? | Gadi Eisenkot,0.0,0.0,0.0,0.535,1798815540.0,0,,1796897776.1768594
+B,kalshi,KXCPI-26DEC-T0.0,CPI in December | Above 0.0%,52.21000000000001,-28.393399999999993,0.89,0.29000000000000004,1799846940.0,0,,1796928061.784972
+B,kalshi,KXBOXING-26DEC12SOUSAGONZAL-SOUSA,Hebert Conceicao Sousa vs Isaias Lucero Gonzalez | Hebert Conceicao Sousa,0.0,0.0,0.0,0.7050000000000001,1797138000.0,0,,1796897776.1768594
+B,kalshi,KXHONEYDEUCE-01JAN27-A650000,"Number of Honey Deuces sold at the US Open | Above 650,000 units",10.0,-6.0,0.0,0.585,1798779540.0,0,,1796911573.553607
+B,kalshi,KXDIESELW-26DEC14-T5.24,Diesel prices this week | Above $5.24,-30.0,19.14,0.0,0.685,1797224340.0,0,,1796918516.925744
+B,kalshi,KXTRUMPMEETING-27JAN01-GEIS,Who will Donald Trump meet in 2026? | Gadi Eisenkot,0.0,0.0,0.0,0.45999999999999996,1798815540.0,0,,1796897776.1768594
 A,kalshi,KXNCAAMBAPRANK-27W9R1-HOU,College Basketball (M): #1 Ranked Team on Dec 28 AP Poll | Houston,0.0,0.0,0.0,0.6799999999999999,1801407600.0,0,,1796897776.1768594
 A,kalshi,KXNCAAMBAPRANK-27W9R1-MSU,College Basketball (M): #1 Ranked Team on Dec 28 AP Poll | Michigan St.,0.0,0.0,0.0,0.060000000000000005,1801407600.0,0,,1796897776.1768594
 A,kalshi,KXNCAAMBAPRANK-27W9R1-KU,College Basketball (M): #1 Ranked Team on Dec 28 AP Poll | Kansas,0.0,0.0,0.0,0.08,1801407600.0,0,,1796897776.1768594
@@ -413,11 +413,11 @@ A,kalshi,KXJOINCLUB-27FEB03BFERNANDES-BAR,Bruno Fernandes: Next Club | Barcelona
 A,kalshi,KXJOINCLUB-27FEB03BFERNANDES-PSG,Bruno Fernandes: Next Club | Paris Saint-Germain,0.0,0.0,0.0,0.030000000000000002,1801666800.0,0,,1796897776.1768594
 A,kalshi,KXJOINCLUB-27FEB03BFERNANDES-JUV,Bruno Fernandes: Next Club | Juventus,0.0,0.0,0.0,0.030000000000000002,1801666800.0,0,,1796897776.1768594
 A,kalshi,KXJOINCLUB-27FEB03BFERNANDES-INT,Bruno Fernandes: Next Club | Inter Milan,0.0,0.0,0.0,0.030000000000000002,1801666800.0,0,,1796897776.1768594
-A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E2.9,Core CPI YoY in December (exact value) | Exactly 2.9%,-7.0,2.24,0.0,0.33999999999999997,1799846940.0,0,,1796925759.827363
-A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E2.8,Core CPI YoY in December (exact value) | Exactly 2.8%,-7.0,1.75,0.0,0.265,1799846940.0,0,,1796926500.125796
+A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E2.9,Core CPI YoY in December (exact value) | Exactly 2.9%,-7.0,2.24,0.0,0.385,1799846940.0,0,,1796925759.827363
+A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E2.8,Core CPI YoY in December (exact value) | Exactly 2.8%,-7.0,1.75,0.0,0.275,1799846940.0,0,,1796926500.125796
 A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E3.0,Core CPI YoY in December (exact value) | Exactly 3.0%,0.0,0.0,0.0,0.14500000000000002,1799846940.0,0,,1796897776.1768594
-A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E2.7,Core CPI YoY in December (exact value) | Exactly 2.7%,0.0,0.0,0.0,0.115,1799846940.0,0,,1796897776.1768594
-A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E3.1,Core CPI YoY in December (exact value) | Exactly 3.1%,0.0,0.0,0.0,0.07500000000000001,1799846940.0,0,,1796897776.1768594
+A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E2.7,Core CPI YoY in December (exact value) | Exactly 2.7%,0.0,0.0,0.0,0.1,1799846940.0,0,,1796897776.1768594
+A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E3.1,Core CPI YoY in December (exact value) | Exactly 3.1%,0.0,0.0,0.0,0.045000000000000005,1799846940.0,0,,1796897776.1768594
 A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E2.5,Core CPI YoY in December (exact value) | Exactly 2.5%,0.0,0.0,0.0,0.06,1799846940.0,0,,1796897776.1768594
 A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E2.6,Core CPI YoY in December (exact value) | Exactly 2.6%,0.0,0.0,0.0,0.06,1799846940.0,0,,1796897776.1768594
 A,kalshi,KXECONSTATCORECPIYOY-27JAN13-E3.2,Core CPI YoY in December (exact value) | Exactly 3.2%,0.0,0.0,0.0,0.049999999999999996,1799846940.0,0,,1796897776.1768594
@@ -482,67 +482,67 @@ A,kalshi,KXNCAAFAPRANK-27FINALR1-IND,College Football: #1 Ranked Team on Final A
 A,kalshi,KXNCAAFAPRANK-27FINALR1-TENN,College Football: #1 Ranked Team on Final AP Poll | Tennessee,0.0,0.0,0.0,0.065,1801062000.0,0,,1796897776.1768594
 B,polymarket,5262639,TIME Person of the Year 2026 | Alexandria Ocasio-Cortez,0.0,-1.4300000000000002,0.0,0.0,1798779540.0,1,0.0,1796900763.0
 B,polymarket,6976755,Will a single person become TIME's 2026 Person of the Year? | Will a single person become TIME's 2026 Person of the Year?,0.0,2.799999999999998,0.0,1.0,1801457940.0,1,1.0,1796901390.0
-B,polymarket,1132795,China Annual Inflation 2026 | 0.6 – 1.0%,3.0,-6.6,0.0,0.415,1799539200.0,0,,1796924193.0
-B,polymarket,7515206,Next Vice President of Indonesia? | Andi Amran Sulaiman,1.7600000000000051,0.5332000000000008,0.0,0.24,1797051540.0,0,,1796929263.0
+B,polymarket,1132795,China Annual Inflation 2026 | 0.6 – 1.0%,3.0,-6.6,0.0,0.495,1799539200.0,0,,1796924193.0
+B,polymarket,7515206,Next Vice President of Indonesia? | Andi Amran Sulaiman,-25.239999999999995,7.5532,0.0,0.32,1797051540.0,0,,1796937177.0
 B,polymarket,7703333,W15 Antalya: Diana-Ioana Simionescu vs Shiho Tsujioka | W15 Antalya: Diana-Ioana Simionescu vs Shiho Tsujioka,0.0,-16.65,0.0,1.0,1797490800.0,1,1.0,1796898082.0
-B,polymarket,7681550,"Bitcoin above ___ on December 15? | 44,000",24.0,-19.44,0.0,0.795,1797354000.0,0,,1796907753.0
+B,polymarket,7681550,"Bitcoin above ___ on December 15? | 44,000",24.0,-19.44,0.0,0.78,1797354000.0,0,,1796907753.0
 B,polymarket,7694376,"Will Costco (COST) Q1 membership fees be above __? | $1,420M",0.0,0.0,0.0,0.52,1801457940.0,0,,1796897932.9228103
 B,polymarket,7277638,B200 average rental price in December 2026? | Above $8.40,0.0,0.0,0.0,0.78,1798779540.0,0,,1796897932.9228103
-B,polymarket,7491740,"""Avengers: Doomsday"" Opening Weekend Box Office (Higher Brackets) | 445m-460m",4.670000000000002,1.3093,0.0,0.29000000000000004,1797768000.0,0,,1796931075.0
+B,polymarket,7491740,"""Avengers: Doomsday"" Opening Weekend Box Office (Higher Brackets) | 445m-460m",4.670000000000002,1.869299999999999,0.0,0.22999999999999998,1797768000.0,0,,1796934333.0
 A,polymarket,7679989,#2 AI Lab end of February? (Style Control On) | Anthropic,0.0,0.0,0.0,0.255,1803877140.0,0,,1796897932.9228103
 A,polymarket,7679993,#2 AI Lab end of February? (Style Control On) | Meta,-6.0,2.34,0.0,0.4,1803877140.0,0,,1796903062.0
 A,polymarket,7679996,#2 AI Lab end of February? (Style Control On) | Google,0.0,0.0,0.0,0.21500000000000002,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680000,#2 AI Lab end of February? (Style Control On) | OpenAI,0.0,0.0,0.0,0.0395,1803877140.0,0,,1796897932.9228103
 A,polymarket,7679998,#2 AI Lab end of February? (Style Control On) | Moonshot,0.0,0.0,0.0,0.0505,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680007,#2 AI Lab end of February? (Style Control On) | DeepSeek,0.0,0.0,0.0,0.055,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680007,#2 AI Lab end of February? (Style Control On) | DeepSeek,0.0,0.0,0.0,0.051500000000000004,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680002,#2 AI Lab end of February? (Style Control On) | Alibaba,0.0,0.0,0.0,0.048,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680009,#2 AI Lab end of February? (Style Control On) | ByteDance,0.0,0.0,0.0,0.044000000000000004,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680010,#2 AI Lab end of February? (Style Control On) | MiniMax,0.0,0.0,0.0,0.043000000000000003,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680006,#2 AI Lab end of February? (Style Control On) | Xiaomi,0.0,0.0,0.0,0.0415,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680006,#2 AI Lab end of February? (Style Control On) | Xiaomi,0.0,0.0,0.0,0.0445,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680022,#2 AI Lab end of February? (Style Control On) | Tencent,0.0,0.0,0.0,0.04,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680025,#2 AI Lab end of February? (Style Control On) | Microsoft,0.0,0.0,0.0,0.045,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680003,#2 AI Lab end of February? (Style Control On) | SpaceXAI,0.0,0.0,0.0,0.036500000000000005,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680025,#2 AI Lab end of February? (Style Control On) | Microsoft,0.0,0.0,0.0,0.043500000000000004,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680003,#2 AI Lab end of February? (Style Control On) | SpaceXAI,0.0,0.0,0.0,0.035500000000000004,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680024,#2 AI Lab end of February? (Style Control On) | StepFun,0.0,0.0,0.0,0.0345,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680017,#2 AI Lab end of February? (Style Control On) | Mistral,0.0,0.0,0.0,0.030500000000000003,1803877140.0,0,,1796897932.9228103
 A,polymarket,7679887,Which company has the best Text Arena Math AI model end of February? | Google,0.0,0.0,0.0,0.605,1803877140.0,0,,1796897932.9228103
 A,polymarket,7679884,Which company has the best Text Arena Math AI model end of February? | Anthropic,-3.0,0.81,0.0,0.275,1803877140.0,0,,1796900872.0
-A,polymarket,7679909,Which company has the best Text Arena Math AI model end of February? | MiniMax,0.0,0.0,0.0,0.031,1803877140.0,0,,1796897932.9228103
-A,polymarket,7679897,Which company has the best Text Arena Math AI model end of February? | Z.ai,0.0,0.0,0.0,0.037000000000000005,1803877140.0,0,,1796897932.9228103
-A,polymarket,7679917,Which company has the best Text Arena Math AI model end of February? | StepFun,0.0,0.0,0.0,0.035,1803877140.0,0,,1796897932.9228103
-A,polymarket,7679903,Which company has the best Text Arena Math AI model end of February? | Meta,0.0,0.0,0.0,0.036,1803877140.0,0,,1796897932.9228103
-A,polymarket,7679901,Which company has the best Text Arena Math AI model end of February? | Moonshot,0.0,0.0,0.0,0.033,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679909,Which company has the best Text Arena Math AI model end of February? | MiniMax,0.0,0.0,0.0,0.024,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679897,Which company has the best Text Arena Math AI model end of February? | Z.ai,0.0,0.0,0.0,0.0345,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679917,Which company has the best Text Arena Math AI model end of February? | StepFun,0.0,0.0,0.0,0.0325,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679903,Which company has the best Text Arena Math AI model end of February? | Meta,0.0,0.0,0.0,0.035,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679901,Which company has the best Text Arena Math AI model end of February? | Moonshot,0.0,0.0,0.0,0.030500000000000003,1803877140.0,0,,1796897932.9228103
 A,polymarket,7679919,Which company has the best Text Arena Math AI model end of February? | Microsoft,0.0,0.0,0.0,0.0165,1803877140.0,0,,1796897932.9228103
-A,polymarket,7679922,Which company has the best Text Arena Math AI model end of February? | Thinking Machines,0.0,0.0,0.0,0.036000000000000004,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679922,Which company has the best Text Arena Math AI model end of February? | Thinking Machines,0.0,0.0,0.0,0.0325,1803877140.0,0,,1796897932.9228103
 A,polymarket,7679911,Which company has the best Text Arena Math AI model end of February? | Amazon,0.0,0.0,0.0,0.021500000000000002,1803877140.0,0,,1796897932.9228103
-A,polymarket,7679907,Which company has the best Text Arena Math AI model end of February? | DeepSeek,0.0,0.0,0.0,0.024,1803877140.0,0,,1796897932.9228103
-A,polymarket,7679889,Which company has the best Text Arena Math AI model end of February? | SpaceXAI,0.0,0.0,0.0,0.028999999999999998,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679907,Which company has the best Text Arena Math AI model end of February? | DeepSeek,0.0,0.0,0.0,0.0365,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679889,Which company has the best Text Arena Math AI model end of February? | SpaceXAI,0.0,0.0,0.0,0.03,1803877140.0,0,,1796897932.9228103
 A,polymarket,7679895,Which company has the best Text Arena Math AI model end of February? | Baidu,0.0,0.0,0.0,0.027000000000000003,1803877140.0,0,,1796897932.9228103
-A,polymarket,7679891,Which company has the best Text Arena Math AI model end of February? | Alibaba,0.0,0.0,0.0,0.0315,1803877140.0,0,,1796897932.9228103
+A,polymarket,7679891,Which company has the best Text Arena Math AI model end of February? | Alibaba,0.0,0.0,0.0,0.0345,1803877140.0,0,,1796897932.9228103
 A,polymarket,7679912,Which company has the best Text Arena Math AI model end of February? | ByteDance,0.0,0.0,0.0,0.0255,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680008,#3 AI Lab end of February? (Style Control On) | Anthropic,-9.0,3.3299999999999996,0.0,0.23,1803877140.0,0,,1796909106.0
+A,polymarket,7680008,#3 AI Lab end of February? (Style Control On) | Anthropic,-9.0,3.3299999999999996,0.0,0.225,1803877140.0,0,,1796909106.0
 A,polymarket,7680011,#3 AI Lab end of February? (Style Control On) | Meta,-3.0,0.63,0.0,0.29000000000000004,1803877140.0,0,,1796909832.0
-A,polymarket,7680026,#3 AI Lab end of February? (Style Control On) | Baidu,0.0,0.0,0.0,0.0545,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680021,#3 AI Lab end of February? (Style Control On) | SpaceXAI,0.0,0.0,0.0,0.039,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680026,#3 AI Lab end of February? (Style Control On) | Baidu,0.0,0.0,0.0,0.067,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680021,#3 AI Lab end of February? (Style Control On) | SpaceXAI,0.0,0.0,0.0,0.040999999999999995,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680038,#3 AI Lab end of February? (Style Control On) | Amazon,0.0,0.0,0.0,0.040999999999999995,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680033,#3 AI Lab end of February? (Style Control On) | Meituan,0.0,0.0,0.0,0.0695,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680016,#3 AI Lab end of February? (Style Control On) | OpenAI,0.0,0.0,0.0,0.095,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680023,#3 AI Lab end of February? (Style Control On) | Z.ai,0.0,0.0,0.0,0.0645,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680023,#3 AI Lab end of February? (Style Control On) | Z.ai,0.0,0.0,0.0,0.0685,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680030,#3 AI Lab end of February? (Style Control On) | ByteDance,0.0,0.0,0.0,0.0545,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680015,#3 AI Lab end of February? (Style Control On) | Moonshot,0.0,0.0,0.0,0.041499999999999995,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680040,#3 AI Lab end of February? (Style Control On) | Nvidia,0.0,0.0,0.0,0.0665,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680040,#3 AI Lab end of February? (Style Control On) | Nvidia,0.0,0.0,0.0,0.181,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680029,#3 AI Lab end of February? (Style Control On) | DeepSeek,0.0,0.0,0.0,0.044,1803877140.0,0,,1796897932.9228103
 A,polymarket,7680018,#3 AI Lab end of February? (Style Control On) | Alibaba,-3.0,0.21000000000000002,0.0,0.18,1803877140.0,0,,1796921105.0
-A,polymarket,7680044,#3 AI Lab end of February? (Style Control On) | StepFun,0.0,0.0,0.0,0.0375,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680046,#3 AI Lab end of February? (Style Control On) | Microsoft,0.0,0.0,0.0,0.037,1803877140.0,0,,1796897932.9228103
-A,polymarket,7680116,Best AI Lab on February 15? | Google,-3.0,1.44,0.0,0.6000000000000001,1802753940.0,0,,1796909193.0
+A,polymarket,7680044,#3 AI Lab end of February? (Style Control On) | StepFun,0.0,0.0,0.0,0.038,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680046,#3 AI Lab end of February? (Style Control On) | Microsoft,0.0,0.0,0.0,0.036,1803877140.0,0,,1796897932.9228103
+A,polymarket,7680116,Best AI Lab on February 15? | Google,-3.0,1.44,0.0,0.595,1802753940.0,0,,1796909193.0
 A,polymarket,7680112,Best AI Lab on February 15? | Anthropic,0.0,0.0,0.0,0.25,1802753940.0,0,,1796897932.9228103
-A,polymarket,7680136,Best AI Lab on February 15? | ByteDance,0.0,0.0,0.0,0.067,1802753940.0,0,,1796897932.9228103
+A,polymarket,7680136,Best AI Lab on February 15? | ByteDance,0.0,0.0,0.0,0.0675,1802753940.0,0,,1796897932.9228103
 A,polymarket,7680148,Best AI Lab on February 15? | Tencent,0.0,0.0,0.0,0.0695,1802753940.0,0,,1796897932.9228103
 A,polymarket,7680114,Best AI Lab on February 15? | Meta,0.0,0.0,0.0,0.050499999999999996,1802753940.0,0,,1796897932.9228103
 A,polymarket,7680142,Best AI Lab on February 15? | MiniMax,0.0,0.0,0.0,0.0655,1802753940.0,0,,1796897932.9228103
-A,polymarket,7680133,Best AI Lab on February 15? | DeepSeek,0.0,0.0,0.0,0.0375,1802753940.0,0,,1796897932.9228103
-A,polymarket,7680124,Best AI Lab on February 15? | Baidu,0.0,0.0,0.0,0.046,1802753940.0,0,,1796897932.9228103
-A,polymarket,7680118,Best AI Lab on February 15? | Alibaba,0.0,0.0,0.0,0.055,1802753940.0,0,,1796897932.9228103
+A,polymarket,7680133,Best AI Lab on February 15? | DeepSeek,0.0,0.0,0.0,0.0385,1802753940.0,0,,1796897932.9228103
+A,polymarket,7680124,Best AI Lab on February 15? | Baidu,0.0,0.0,0.0,0.047,1802753940.0,0,,1796897932.9228103
+A,polymarket,7680118,Best AI Lab on February 15? | Alibaba,0.0,0.0,0.0,0.054,1802753940.0,0,,1796897932.9228103
 A,polymarket,7680150,Best AI Lab on February 15? | StepFun,0.0,0.0,0.0,0.036500000000000005,1802753940.0,0,,1796897932.9228103
 A,polymarket,7680134,Best AI Lab on February 15? | Amazon,0.0,0.0,0.0,0.035,1802753940.0,0,,1796897932.9228103
 A,polymarket,7680131,Best AI Lab on February 15? | SpaceXAI,0.0,0.0,0.0,0.0545,1802753940.0,0,,1796897932.9228103
@@ -550,20 +550,20 @@ A,polymarket,7680146,Best AI Lab on February 15? | Meituan,0.0,0.0,0.0,0.0315,18
 A,polymarket,7680140,Best AI Lab on February 15? | Thinking Machines,0.0,0.0,0.0,0.07050000000000001,1802753940.0,0,,1796897932.9228103
 A,polymarket,7680128,Best AI Lab on February 15? | Xiaomi,0.0,0.0,0.0,0.03,1802753940.0,0,,1796897932.9228103
 A,polymarket,7535870,How many votes will Ilse Aigner get for President of Germany? | 820-839,0.0,0.0,0.0,0.25,1801371540.0,0,,1796897932.9228103
-A,polymarket,7535867,How many votes will Ilse Aigner get for President of Germany? | 760-779,0.0,0.0,0.0,0.21899999999999997,1801371540.0,0,,1796897932.9228103
+A,polymarket,7535867,How many votes will Ilse Aigner get for President of Germany? | 760-779,0.0,0.0,0.0,0.21849999999999997,1801371540.0,0,,1796897932.9228103
 A,polymarket,7535868,How many votes will Ilse Aigner get for President of Germany? | 780-799,0.0,0.0,0.0,0.175,1801371540.0,0,,1796897932.9228103
-A,polymarket,7535869,How many votes will Ilse Aigner get for President of Germany? | 800-819,0.0,0.0,0.0,0.195,1801371540.0,0,,1796897932.9228103
+A,polymarket,7535869,How many votes will Ilse Aigner get for President of Germany? | 800-819,0.0,0.0,0.0,0.175,1801371540.0,0,,1796897932.9228103
 A,polymarket,7535871,How many votes will Ilse Aigner get for President of Germany? | 840-859,0.0,0.0,0.0,0.1365,1801371540.0,0,,1796897932.9228103
-A,polymarket,7535872,How many votes will Ilse Aigner get for President of Germany? | 860 or more,0.0,0.0,0.0,0.092,1801371540.0,0,,1796897932.9228103
+A,polymarket,7535872,How many votes will Ilse Aigner get for President of Germany? | 860 or more,0.0,0.0,0.0,0.0925,1801371540.0,0,,1796897932.9228103
 A,polymarket,7535864,How many votes will Ilse Aigner get for President of Germany? | 700-719,0.0,0.0,0.0,0.075,1801371540.0,0,,1796897932.9228103
-A,polymarket,7535866,How many votes will Ilse Aigner get for President of Germany? | 740-759,0.0,0.0,0.0,0.07,1801371540.0,0,,1796897932.9228103
-A,polymarket,7535865,How many votes will Ilse Aigner get for President of Germany? | 720-739,0.0,0.0,0.0,0.050499999999999996,1801371540.0,0,,1796897932.9228103
+A,polymarket,7535866,How many votes will Ilse Aigner get for President of Germany? | 740-759,0.0,0.0,0.0,0.07050000000000001,1801371540.0,0,,1796897932.9228103
+A,polymarket,7535865,How many votes will Ilse Aigner get for President of Germany? | 720-739,0.0,0.0,0.0,0.0475,1801371540.0,0,,1796897932.9228103
 A,polymarket,7535863,How many votes will Ilse Aigner get for President of Germany? | 699 or fewer,0.0,0.0,0.0,0.065,1801371540.0,0,,1796897932.9228103
 A,polymarket,7565335,2027 PDC World Darts Championship Winner | Luke Littler,0.0,0.0,0.0,0.445,1799038740.0,0,,1796897932.9228103
 A,polymarket,7565338,2027 PDC World Darts Championship Winner | Luke Humphries,0.0,0.0,0.0,0.14500000000000002,1799038740.0,0,,1796897932.9228103
 A,polymarket,7565337,2027 PDC World Darts Championship Winner | Gerwyn Price,0.0,0.0,0.0,0.12000000000000001,1799038740.0,0,,1796897932.9228103
 A,polymarket,7565336,2027 PDC World Darts Championship Winner | Gian van Veen,0.0,0.0,0.0,0.08,1799038740.0,0,,1796897932.9228103
-A,polymarket,7565365,2027 PDC World Darts Championship Winner | Wessel Nijman,0.0,0.0,0.0,0.059500000000000004,1799038740.0,0,,1796897932.9228103
+A,polymarket,7565365,2027 PDC World Darts Championship Winner | Wessel Nijman,0.0,0.0,0.0,0.060000000000000005,1799038740.0,0,,1796897932.9228103
 A,polymarket,7565356,2027 PDC World Darts Championship Winner | Nathan Aspinall,0.0,0.0,0.0,0.049999999999999996,1799038740.0,0,,1796897932.9228103
 A,polymarket,7565374,2027 PDC World Darts Championship Winner | Kevin Doets,0.0,0.0,0.0,0.055,1799038740.0,0,,1796897932.9228103
 A,polymarket,7565353,2027 PDC World Darts Championship Winner | Ross Smith,0.0,0.0,0.0,0.0465,1799038740.0,0,,1796897932.9228103
@@ -575,39 +575,39 @@ A,polymarket,7565366,2027 PDC World Darts Championship Winner | Martin Schindler
 A,polymarket,7565376,2027 PDC World Darts Championship Winner | Luke Woodhouse,0.0,0.0,0.0,0.0265,1799038740.0,0,,1796897932.9228103
 A,polymarket,7565381,2027 PDC World Darts Championship Winner | Rob Cross,0.0,0.0,0.0,0.025,1799038740.0,0,,1796897932.9228103
 A,polymarket,7717948,Lowest temperature in Shanghai on December 12? | 9°C,0.0,0.0,0.0,0.405,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717947,Lowest temperature in Shanghai on December 12? | 8°C,0.0,0.0,0.0,0.235,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717949,Lowest temperature in Shanghai on December 12? | 10°C,0.0,0.0,0.0,0.255,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717947,Lowest temperature in Shanghai on December 12? | 8°C,0.0,0.0,0.0,0.245,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717949,Lowest temperature in Shanghai on December 12? | 10°C,0.0,0.0,0.0,0.22999999999999998,1797076800.0,0,,1796897932.9228103
 A,polymarket,7717946,Lowest temperature in Shanghai on December 12? | 7°C,0.0,0.0,0.0,0.06,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717950,Lowest temperature in Shanghai on December 12? | 11°C,0.0,0.0,0.0,0.053,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717943,Lowest temperature in Shanghai on December 12? | 4°C or below,0.0,0.0,0.0,0.0275,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717945,Lowest temperature in Shanghai on December 12? | 6°C,0.0,0.0,0.0,0.0335,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717952,Lowest temperature in Shanghai on December 12? | 13°C,0.0,0.0,0.0,0.0135,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717951,Lowest temperature in Shanghai on December 12? | 12°C,0.0,0.0,0.0,0.031,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717944,Lowest temperature in Shanghai on December 12? | 5°C,0.0,0.0,0.0,0.0285,1797076800.0,0,,1796897932.9228103
-A,polymarket,7717953,Lowest temperature in Shanghai on December 12? | 14°C or higher,0.0,0.0,0.0,0.018000000000000002,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717950,Lowest temperature in Shanghai on December 12? | 11°C,0.0,0.0,0.0,0.0535,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717943,Lowest temperature in Shanghai on December 12? | 4°C or below,0.0,0.0,0.0,0.0205,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717945,Lowest temperature in Shanghai on December 12? | 6°C,0.0,0.0,0.0,0.025,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717952,Lowest temperature in Shanghai on December 12? | 13°C,0.0,0.0,0.0,0.038,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717951,Lowest temperature in Shanghai on December 12? | 12°C,0.0,0.0,0.0,0.0325,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717944,Lowest temperature in Shanghai on December 12? | 5°C,0.0,0.0,0.0,0.009000000000000001,1797076800.0,0,,1796897932.9228103
+A,polymarket,7717953,Lowest temperature in Shanghai on December 12? | 14°C or higher,0.0,0.0,0.0,0.015000000000000001,1797076800.0,0,,1796897932.9228103
 A,polymarket,7346304,Which company has the best AI model on LiveBench (Coding) end of January? | OpenAI,0.0,0.0,0.0,0.345,1801457940.0,0,,1796897932.9228103
-A,polymarket,7346301,Which company has the best AI model on LiveBench (Coding) end of January? | Google,0.0,0.0,0.0,0.31,1801457940.0,0,,1796897932.9228103
+A,polymarket,7346301,Which company has the best AI model on LiveBench (Coding) end of January? | Google,0.0,0.0,0.0,0.315,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346295,Which company has the best AI model on LiveBench (Coding) end of January? | Anthropic,0.0,0.0,0.0,0.25,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346316,Which company has the best AI model on LiveBench (Coding) end of January? | SpaceXAI,0.0,0.0,0.0,0.052500000000000005,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346384,Which company has the best AI model on LiveBench (Coding) end of January? | StepFun,0.0,0.0,0.0,0.049999999999999996,1801457940.0,0,,1796897932.9228103
-A,polymarket,7346395,Which company has the best AI model on LiveBench (Coding) end of January? | Microsoft,0.0,0.0,0.0,0.095,1801457940.0,0,,1796897932.9228103
+A,polymarket,7346395,Which company has the best AI model on LiveBench (Coding) end of January? | Microsoft,0.0,0.0,0.0,0.0815,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346315,Which company has the best AI model on LiveBench (Coding) end of January? | Xiaomi,0.0,0.0,0.0,0.039,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346302,Which company has the best AI model on LiveBench (Coding) end of January? | Alibaba,0.0,0.0,0.0,0.036000000000000004,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346320,Which company has the best AI model on LiveBench (Coding) end of January? | Nvidia,0.0,0.0,0.0,0.018500000000000003,1801457940.0,0,,1796897932.9228103
-A,polymarket,7346360,Which company has the best AI model on LiveBench (Coding) end of January? | Meituan,0.0,0.0,0.0,0.02,1801457940.0,0,,1796897932.9228103
+A,polymarket,7346360,Which company has the best AI model on LiveBench (Coding) end of January? | Meituan,0.0,0.0,0.0,0.021500000000000002,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346305,Which company has the best AI model on LiveBench (Coding) end of January? | Baidu,0.0,0.0,0.0,0.02,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346325,Which company has the best AI model on LiveBench (Coding) end of January? | Thinky,0.0,0.0,0.0,0.0135,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346303,Which company has the best AI model on LiveBench (Coding) end of January? | Moonshot,0.0,0.0,0.0,0.0095,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346317,Which company has the best AI model on LiveBench (Coding) end of January? | DeepSeek,0.0,0.0,0.0,0.0075,1801457940.0,0,,1796897932.9228103
 A,polymarket,7346319,Which company has the best AI model on LiveBench (Coding) end of January? | ByteDance,0.0,0.0,0.0,0.007,1801457940.0,0,,1796897932.9228103
-A,polymarket,7694345,What will be the top US Netflix show this week? (December 15) | The Murder of JonBenét Ramsey: Limited Series,-5.007868,2.7543274,0.0,0.59,1797397140.0,0,,1796900056.0
-A,polymarket,7694343,What will be the top US Netflix show this week? (December 15) | Trinity: Season 1,-6.0,2.2199999999999998,0.0,0.315,1797397140.0,0,,1796898558.0
+A,polymarket,7694345,What will be the top US Netflix show this week? (December 15) | The Murder of JonBenét Ramsey: Limited Series,-5.007868,2.7543274,0.0,0.565,1797397140.0,0,,1796900056.0
+A,polymarket,7694343,What will be the top US Netflix show this week? (December 15) | Trinity: Season 1,-6.0,2.2199999999999998,0.0,0.365,1797397140.0,0,,1796898558.0
 A,polymarket,7694351,What will be the top US Netflix show this week? (December 15) | Outdoor Boys: Season 1,0.0,0.0,0.0,0.033,1797397140.0,0,,1796897932.9228103
-A,polymarket,7694347,What will be the top US Netflix show this week? (December 15) | Pride and Prejudice: Limited Series,0.0,0.0,0.0,0.031,1797397140.0,0,,1796897932.9228103
-A,polymarket,7694346,What will be the top US Netflix show this week? (December 15) | Tyson Fury vs. Anthony Joshua,0.0,0.0,0.0,0.037,1797397140.0,0,,1796897932.9228103
-A,polymarket,7694349,What will be the top US Netflix show this week? (December 15) | The Hunting Wives: Season 1,0.0,0.0,0.0,0.0175,1797397140.0,0,,1796897932.9228103
-A,polymarket,7694344,What will be the top US Netflix show this week? (December 15) | Collect & Praise: Season 1,0.0,0.0,0.0,0.0175,1797397140.0,0,,1796897932.9228103
-A,polymarket,7694350,What will be the top US Netflix show this week? (December 15) | Salish's 12 Games of Christmas: Season 1,0.0,0.0,0.0,0.0175,1797397140.0,0,,1796897932.9228103
+A,polymarket,7694347,What will be the top US Netflix show this week? (December 15) | Pride and Prejudice: Limited Series,0.0,0.0,0.0,0.0285,1797397140.0,0,,1796897932.9228103
+A,polymarket,7694346,What will be the top US Netflix show this week? (December 15) | Tyson Fury vs. Anthony Joshua,0.0,0.0,0.0,0.0365,1797397140.0,0,,1796897932.9228103
+A,polymarket,7694349,What will be the top US Netflix show this week? (December 15) | The Hunting Wives: Season 1,0.0,0.0,0.0,0.035500000000000004,1797397140.0,0,,1796897932.9228103
+A,polymarket,7694344,What will be the top US Netflix show this week? (December 15) | Collect & Praise: Season 1,0.0,0.0,0.0,0.017,1797397140.0,0,,1796897932.9228103
+A,polymarket,7694350,What will be the top US Netflix show this week? (December 15) | Salish's 12 Games of Christmas: Season 1,0.0,0.0,0.0,0.017,1797397140.0,0,,1796897932.9228103
 A,polymarket,7694342,What will be the top US Netflix show this week? (December 15) | The Hunting Wives: Season 2,0.0,0.0,0.0,0.0335,1797397140.0,0,,1796897932.9228103
 A,polymarket,7652518,#3 AI lab by OpenRouter market share week of December 7? | Google,0.0,0.0,0.0,0.94,1797354000.0,0,,1796897932.9228103
 A,polymarket,7652520,#3 AI lab by OpenRouter market share week of December 7? | Anthropic,0.0,0.0,0.0,0.0455,1797354000.0,0,,1796897932.9228103
@@ -621,151 +621,151 @@ A,polymarket,7652525,#3 AI lab by OpenRouter market share week of December 7? | 
 A,polymarket,7652527,#3 AI lab by OpenRouter market share week of December 7? | Meta,0.0,0.0,0.0,0.011,1797354000.0,0,,1796897932.9228103
 A,polymarket,7652531,#3 AI lab by OpenRouter market share week of December 7? | xAI,0.0,0.0,0.0,0.011,1797354000.0,0,,1796897932.9228103
 A,polymarket,7652515,#3 AI lab by OpenRouter market share week of December 7? | Nvidia,0.0,0.0,0.0,0.0055,1797354000.0,0,,1796897932.9228103
-B,kalshi,KXROLEINPRODUCTIONDOOMSDAY-GWY,Avengers: Doomsday Cast | Gwyneth Paltrow as Pepper Potts?,50.0,-37.89999999999999,0.0,0.735,1798865940.0,0,,1796924536.033047
-B,kalshi,KXDIESELMON-26DEC31-T4.90,Diesel prices in Dec 2026 | Above $4.90,-56.32,26.8568,0.0,0.475,1798693140.0,0,,1796930617.6191
+B,kalshi,KXROLEINPRODUCTIONDOOMSDAY-GWY,Avengers: Doomsday Cast | Gwyneth Paltrow as Pepper Potts?,33.199999999999996,-24.993999999999993,0.0,0.745,1798865940.0,0,,1796933918.035626
+B,kalshi,KXDIESELMON-26DEC31-T4.90,Diesel prices in Dec 2026 | Above $4.90,-63.55,30.3472,0.0,0.475,1798693140.0,0,,1796934147.361488
 B,kalshi,KXNFL1HFT-26DEC13CHIMIA-CHICHI,Chicago vs Miami: 1st Half / Fulltime Result | Chicago 1H / Chicago game,0.0,0.0,0.0,0.71,1797195600.0,0,,1796901788.2221034
 B,kalshi,KXHEISMANEXACTFINISH-262ND-DDAM,Who will finish 2nd in the Heisman Trophy voting? | Devon Dampier,0.0,0.0,0.0,0.8999999999999999,1797120000.0,0,,1796901788.2221034
 B,kalshi,KXTIME-26-TRO,Time's Person of the Year for 2026 | Troy Jackson,0.0,0.20999999999999974,0.0,0.085,1798779540.0,1,,1796904075.716089
-B,kalshi,KXRTCOMPARE-DUNVSAVE26DEC21-DUN,Dune vs Avengers: Highest Rotten Tomatoes Score | Dune: Part Three,29.79,-8.298800000000004,0.0,0.33999999999999997,1797865200.0,0,,1796930384.036067
+B,kalshi,KXRTCOMPARE-DUNVSAVE26DEC21-DUN,Dune vs Avengers: Highest Rotten Tomatoes Score | Dune: Part Three,-1.2100000000000009,3.171199999999997,0.0,0.435,1797865200.0,0,,1796933803.279524
 B,polymarket,7399427,TIME Person of the Year 2026 | Scott Colom,0.0,-3.3360000000000003,0.0,0.0,1798779540.0,1,0.0,1796903238.0
-B,polymarket,7505406,TIME CEO of the Year 2026 | Dario Amodei,0.0,0.4400000000000001,0.0,0.0165,1801457940.0,0,,1796903101.0
+B,polymarket,7505406,TIME CEO of the Year 2026 | Dario Amodei,0.0,0.4400000000000001,0.0,0.043,1801457940.0,0,,1796903101.0
 B,polymarket,7488574,"US-Iran effective ceasefire continues through...? | December 15, 2026",28.0,-19.0,0.0,0.69,1797366540.0,0,,1796915393.0
-B,polymarket,7573565,Peak daily ship traffic through the Strait of Hormuz week of December 7? | 7+,-39.0,19.11,0.0,0.61,1797224340.0,0,,1796903595.0
-B,polymarket,7697717,Highest temperature in Helsinki on December 11? | -1°C,36.0,-14.4,0.0,0.29000000000000004,1796990400.0,0,,1796907438.0
-B,polymarket,7638291,"Bitcoin above ___ on December 13? | 44,000",0.0,0.0,0.0,0.8835,1797181200.0,0,,1796901933.5318897
-B,polymarket,7491744,"""Avengers: Doomsday"" Opening Weekend Box Office (Higher Brackets) | 505m+",-16.455028,5.348254258,0.0,0.1405,1797768000.0,0,,1796919398.0
+B,polymarket,7573565,Peak daily ship traffic through the Strait of Hormuz week of December 7? | 7+,-39.0,19.11,0.0,0.62,1797224340.0,0,,1796903595.0
+B,polymarket,7697717,Highest temperature in Helsinki on December 11? | -1°C,36.0,-14.4,0.0,0.375,1796990400.0,0,,1796907438.0
+B,polymarket,7638291,"Bitcoin above ___ on December 13? | 44,000",0.0,0.0,0.0,0.8765000000000001,1797181200.0,0,,1796901933.5318897
+B,polymarket,7491744,"""Avengers: Doomsday"" Opening Weekend Box Office (Higher Brackets) | 505m+",-16.455028,5.348254258,0.0,0.14,1797768000.0,0,,1796919398.0
 A,polymarket,7518604,Next Muse Spark Model (1.4+) released on...? | No release by December 31,0.0,0.0,0.0,0.715,1798779540.0,0,,1796901933.5318897
-A,polymarket,7518595,Next Muse Spark Model (1.4+) released on...? | December 23,0.0,0.0,0.0,0.0685,1798088340.0,0,,1796901933.5318897
-A,polymarket,7518601,Next Muse Spark Model (1.4+) released on...? | December 29,0.0,0.0,0.0,0.055,1798606740.0,0,,1796901933.5318897
-A,polymarket,7518587,Next Muse Spark Model (1.4+) released on...? | December 15,0.0,0.0,0.0,0.062,1797397140.0,0,,1796901933.5318897
-A,polymarket,7518591,Next Muse Spark Model (1.4+) released on...? | December 19,0.0,0.0,0.0,0.0415,1797742740.0,0,,1796901933.5318897
-A,polymarket,7518582,Next Muse Spark Model (1.4+) released on...? | December 10,0.0,0.0,0.0,0.0465,1796965140.0,0,,1796901933.5318897
-A,polymarket,7518588,Next Muse Spark Model (1.4+) released on...? | December 16,0.0,0.0,0.0,0.057,1797483540.0,0,,1796901933.5318897
-A,polymarket,7518603,Next Muse Spark Model (1.4+) released on...? | December 31,0.0,0.0,0.0,0.047,1798779540.0,0,,1796901933.5318897
+A,polymarket,7518595,Next Muse Spark Model (1.4+) released on...? | December 23,0.0,0.0,0.0,0.06,1798088340.0,0,,1796901933.5318897
+A,polymarket,7518601,Next Muse Spark Model (1.4+) released on...? | December 29,0.0,0.0,0.0,0.0695,1798606740.0,0,,1796901933.5318897
+A,polymarket,7518587,Next Muse Spark Model (1.4+) released on...? | December 15,0.0,0.0,0.0,0.047,1797397140.0,0,,1796901933.5318897
+A,polymarket,7518591,Next Muse Spark Model (1.4+) released on...? | December 19,0.0,0.0,0.0,0.0395,1797742740.0,0,,1796901933.5318897
+A,polymarket,7518582,Next Muse Spark Model (1.4+) released on...? | December 10,0.0,0.0,0.0,0.046,1796965140.0,0,,1796901933.5318897
+A,polymarket,7518588,Next Muse Spark Model (1.4+) released on...? | December 16,0.0,0.0,0.0,0.042499999999999996,1797483540.0,0,,1796901933.5318897
+A,polymarket,7518603,Next Muse Spark Model (1.4+) released on...? | December 31,0.0,0.0,0.0,0.045500000000000006,1798779540.0,0,,1796901933.5318897
 A,polymarket,7518599,Next Muse Spark Model (1.4+) released on...? | December 27,0.0,0.0,0.0,0.0465,1798433940.0,0,,1796901933.5318897
-A,polymarket,7518602,Next Muse Spark Model (1.4+) released on...? | December 30,0.0,0.0,0.0,0.0465,1798693140.0,0,,1796901933.5318897
-A,polymarket,7518583,Next Muse Spark Model (1.4+) released on...? | December 11,0.0,0.0,0.0,0.0485,1797051540.0,0,,1796901933.5318897
-A,polymarket,7518584,Next Muse Spark Model (1.4+) released on...? | December 12,0.0,0.0,0.0,0.049,1797137940.0,0,,1796901933.5318897
-A,polymarket,7518593,Next Muse Spark Model (1.4+) released on...? | December 21,0.0,0.0,0.0,0.0325,1797915540.0,0,,1796901933.5318897
+A,polymarket,7518602,Next Muse Spark Model (1.4+) released on...? | December 30,0.0,0.0,0.0,0.047,1798693140.0,0,,1796901933.5318897
+A,polymarket,7518583,Next Muse Spark Model (1.4+) released on...? | December 11,0.0,0.0,0.0,0.0445,1797051540.0,0,,1796901933.5318897
+A,polymarket,7518584,Next Muse Spark Model (1.4+) released on...? | December 12,0.0,0.0,0.0,0.0445,1797137940.0,0,,1796901933.5318897
+A,polymarket,7518593,Next Muse Spark Model (1.4+) released on...? | December 21,0.0,0.0,0.0,0.0315,1797915540.0,0,,1796901933.5318897
 A,polymarket,7518598,Next Muse Spark Model (1.4+) released on...? | December 26,0.0,0.0,0.0,0.0205,1798347540.0,0,,1796901933.5318897
-A,polymarket,7518586,Next Muse Spark Model (1.4+) released on...? | December 14,0.0,0.0,0.0,0.012,1797310740.0,0,,1796901933.5318897
+A,polymarket,7518586,Next Muse Spark Model (1.4+) released on...? | December 14,0.0,0.0,0.0,0.0115,1797310740.0,0,,1796901933.5318897
 A,polymarket,7680020,#2 AI Lab end of February? (Style Control On) | Nvidia,0.0,0.0,0.0,0.025500000000000002,1803877140.0,0,,1796901933.5318897
-A,polymarket,7680028,#3 AI Lab end of February? (Style Control On) | Xiaomi,0.0,0.0,0.0,0.0675,1803877140.0,0,,1796901933.5318897
-A,polymarket,7680042,#3 AI Lab end of February? (Style Control On) | Tencent,0.0,0.0,0.0,0.152,1803877140.0,0,,1796901933.5318897
-A,polymarket,7680036,#3 AI Lab end of February? (Style Control On) | Mistral,0.0,0.0,0.0,0.064,1803877140.0,0,,1796901933.5318897
+A,polymarket,7680028,#3 AI Lab end of February? (Style Control On) | Xiaomi,0.0,0.0,0.0,0.0685,1803877140.0,0,,1796901933.5318897
+A,polymarket,7680042,#3 AI Lab end of February? (Style Control On) | Tencent,0.0,0.0,0.0,0.1515,1803877140.0,0,,1796901933.5318897
+A,polymarket,7680036,#3 AI Lab end of February? (Style Control On) | Mistral,0.0,0.0,0.0,0.147,1803877140.0,0,,1796901933.5318897
 A,polymarket,7679960,Which company has #1 AI model end of February? (Style Control On) | Google,0.0,0.0,0.0,0.605,1803877140.0,0,,1796901933.5318897
 A,polymarket,7679957,Which company has #1 AI model end of February? (Style Control On) | Anthropic,0.0,0.0,0.0,0.27,1803877140.0,0,,1796901933.5318897
 A,polymarket,7679978,Which company has #1 AI model end of February? (Style Control On) | ByteDance,0.0,0.0,0.0,0.062,1803877140.0,0,,1796901933.5318897
 A,polymarket,7679982,Which company has #1 AI model end of February? (Style Control On) | Thinking Machines,0.0,0.0,0.0,0.0585,1803877140.0,0,,1796901933.5318897
-A,polymarket,7679963,Which company has #1 AI model end of February? (Style Control On) | OpenAI,0.0,0.0,0.0,0.084,1803877140.0,0,,1796901933.5318897
-A,polymarket,7679971,Which company has #1 AI model end of February? (Style Control On) | Z.ai,0.0,0.0,0.0,0.061,1803877140.0,0,,1796901933.5318897
-A,polymarket,7679959,Which company has #1 AI model end of February? (Style Control On) | Meta,0.0,0.0,0.0,0.0565,1803877140.0,0,,1796901933.5318897
-A,polymarket,7679961,Which company has #1 AI model end of February? (Style Control On) | Moonshot,0.0,0.0,0.0,0.050499999999999996,1803877140.0,0,,1796901933.5318897
-A,polymarket,7679969,Which company has #1 AI model end of February? (Style Control On) | SpaceXAI,0.0,0.0,0.0,0.07,1803877140.0,0,,1796901933.5318897
-A,polymarket,7679977,Which company has #1 AI model end of February? (Style Control On) | DeepSeek,0.0,0.0,0.0,0.0675,1803877140.0,0,,1796901933.5318897
+A,polymarket,7679963,Which company has #1 AI model end of February? (Style Control On) | OpenAI,0.0,0.0,0.0,0.081,1803877140.0,0,,1796901933.5318897
+A,polymarket,7679971,Which company has #1 AI model end of February? (Style Control On) | Z.ai,0.0,0.0,0.0,0.059000000000000004,1803877140.0,0,,1796901933.5318897
+A,polymarket,7679959,Which company has #1 AI model end of February? (Style Control On) | Meta,0.0,0.0,0.0,0.0555,1803877140.0,0,,1796901933.5318897
+A,polymarket,7679961,Which company has #1 AI model end of February? (Style Control On) | Moonshot,0.0,0.0,0.0,0.052,1803877140.0,0,,1796901933.5318897
+A,polymarket,7679969,Which company has #1 AI model end of February? (Style Control On) | SpaceXAI,0.0,0.0,0.0,0.07250000000000001,1803877140.0,0,,1796901933.5318897
+A,polymarket,7679977,Which company has #1 AI model end of February? (Style Control On) | DeepSeek,0.0,0.0,0.0,0.061,1803877140.0,0,,1796901933.5318897
 A,polymarket,7679999,Which company has #1 AI model end of February? (Style Control On) | Microsoft,0.0,0.0,0.0,0.0685,1803877140.0,0,,1796901933.5318897
-A,polymarket,7679991,Which company has #1 AI model end of February? (Style Control On) | Nvidia,0.0,0.0,0.0,0.055,1803877140.0,0,,1796901933.5318897
+A,polymarket,7679991,Which company has #1 AI model end of February? (Style Control On) | Nvidia,0.0,0.0,0.0,0.050499999999999996,1803877140.0,0,,1796901933.5318897
 A,polymarket,7679994,Which company has #1 AI model end of February? (Style Control On) | Tencent,0.0,0.0,0.0,0.072,1803877140.0,0,,1796901933.5318897
-A,polymarket,7679983,Which company has #1 AI model end of February? (Style Control On) | Meituan,0.0,0.0,0.0,0.049999999999999996,1803877140.0,0,,1796901933.5318897
+A,polymarket,7679983,Which company has #1 AI model end of February? (Style Control On) | Meituan,0.0,0.0,0.0,0.0445,1803877140.0,0,,1796901933.5318897
 A,polymarket,7679973,Which company has #1 AI model end of February? (Style Control On) | Baidu,0.0,0.0,0.0,0.0235,1803877140.0,0,,1796901933.5318897
-A,polymarket,7680165,Which company has the best AI model on LiveBench (Coding) end of February? | OpenAI,0.0,0.0,0.0,0.375,1803877140.0,0,,1796901933.5318897
+A,polymarket,7680165,Which company has the best AI model on LiveBench (Coding) end of February? | OpenAI,0.0,0.0,0.0,0.365,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680158,Which company has the best AI model on LiveBench (Coding) end of February? | Anthropic,0.0,0.0,0.0,0.255,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680162,Which company has the best AI model on LiveBench (Coding) end of February? | Google,0.0,0.0,0.0,0.245,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680168,Which company has the best AI model on LiveBench (Coding) end of February? | Xiaomi,0.0,0.0,0.0,0.041499999999999995,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680163,Which company has the best AI model on LiveBench (Coding) end of February? | Alibaba,0.0,0.0,0.0,0.0375,1803877140.0,0,,1796901933.5318897
-A,polymarket,7680171,Which company has the best AI model on LiveBench (Coding) end of February? | Amazon,0.0,0.0,0.0,0.039,1803877140.0,0,,1796901933.5318897
-A,polymarket,7680174,Which company has the best AI model on LiveBench (Coding) end of February? | Thinking Machines,0.0,0.0,0.0,0.038,1803877140.0,0,,1796901933.5318897
-A,polymarket,7680170,Which company has the best AI model on LiveBench (Coding) end of February? | DeepSeek,0.0,0.0,0.0,0.031,1803877140.0,0,,1796901933.5318897
+A,polymarket,7680171,Which company has the best AI model on LiveBench (Coding) end of February? | Amazon,0.0,0.0,0.0,0.0385,1803877140.0,0,,1796901933.5318897
+A,polymarket,7680174,Which company has the best AI model on LiveBench (Coding) end of February? | Thinking Machines,0.0,0.0,0.0,0.0385,1803877140.0,0,,1796901933.5318897
+A,polymarket,7680170,Which company has the best AI model on LiveBench (Coding) end of February? | DeepSeek,0.0,0.0,0.0,0.028,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680175,Which company has the best AI model on LiveBench (Coding) end of February? | MiniMax,0.0,0.0,0.0,0.0355,1803877140.0,0,,1796901933.5318897
-A,polymarket,7680180,Which company has the best AI model on LiveBench (Coding) end of February? | Microsoft,0.0,0.0,0.0,0.0335,1803877140.0,0,,1796901933.5318897
+A,polymarket,7680180,Which company has the best AI model on LiveBench (Coding) end of February? | Microsoft,0.0,0.0,0.0,0.0355,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680179,Which company has the best AI model on LiveBench (Coding) end of February? | StepFun,0.0,0.0,0.0,0.031,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680173,Which company has the best AI model on LiveBench (Coding) end of February? | Nvidia,0.0,0.0,0.0,0.028,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680176,Which company has the best AI model on LiveBench (Coding) end of February? | Mistral,0.0,0.0,0.0,0.029500000000000002,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680169,Which company has the best AI model on LiveBench (Coding) end of February? | SpaceXAI,0.0,0.0,0.0,0.026,1803877140.0,0,,1796901933.5318897
 A,polymarket,7680167,Which company has the best AI model on LiveBench (Coding) end of February? | Z.ai,0.0,0.0,0.0,0.024,1803877140.0,0,,1796901933.5318897
-A,polymarket,7694295,What will be the top US Netflix movie this week? (December 15) | Bad Day,-5.0,3.4000000000000004,0.0,0.765,1797397140.0,0,,1796906070.0
-A,polymarket,7694297,What will be the top US Netflix movie this week? (December 15) | Dr. Seuss' The Grinch,0.0,0.0,0.0,0.18,1797397140.0,0,,1796901933.5318897
+A,polymarket,7694295,What will be the top US Netflix movie this week? (December 15) | Bad Day,-5.0,3.4000000000000004,0.0,0.79,1797397140.0,0,,1796906070.0
+A,polymarket,7694297,What will be the top US Netflix movie this week? (December 15) | Dr. Seuss' The Grinch,0.0,0.0,0.0,0.19,1797397140.0,0,,1796901933.5318897
 A,polymarket,7694304,What will be the top US Netflix movie this week? (December 15) | In Waves,0.0,0.0,0.0,0.0125,1797397140.0,0,,1796901933.5318897
-A,polymarket,7694302,What will be the top US Netflix movie this week? (December 15) | Longlegs,0.0,0.0,0.0,0.059000000000000004,1797397140.0,0,,1796901933.5318897
-A,polymarket,7694291,What will be the top US Netflix movie this week? (December 15) | The Super Mario Galaxy Movie,0.0,0.0,0.0,0.0115,1797397140.0,0,,1796901933.5318897
-A,polymarket,7694299,"What will be the top US Netflix movie this week? (December 15) | You, Me & Tuscany",0.0,0.0,0.0,0.041,1797397140.0,0,,1796901933.5318897
-A,polymarket,7694300,What will be the top US Netflix movie this week? (December 15) | The Peanuts Movie,0.0,0.0,0.0,0.042499999999999996,1797397140.0,0,,1796901933.5318897
-A,polymarket,7694307,What will be the top US Netflix movie this week? (December 15) | The Kitchen,0.0,0.0,0.0,0.034999999999999996,1797397140.0,0,,1796901933.5318897
+A,polymarket,7694302,What will be the top US Netflix movie this week? (December 15) | Longlegs,0.0,0.0,0.0,0.0155,1797397140.0,0,,1796901933.5318897
+A,polymarket,7694291,What will be the top US Netflix movie this week? (December 15) | The Super Mario Galaxy Movie,0.0,0.0,0.0,0.011,1797397140.0,0,,1796901933.5318897
+A,polymarket,7694299,"What will be the top US Netflix movie this week? (December 15) | You, Me & Tuscany",0.0,0.0,0.0,0.0115,1797397140.0,0,,1796901933.5318897
+A,polymarket,7694300,What will be the top US Netflix movie this week? (December 15) | The Peanuts Movie,0.0,0.0,0.0,0.0115,1797397140.0,0,,1796901933.5318897
+A,polymarket,7694307,What will be the top US Netflix movie this week? (December 15) | The Kitchen,0.0,0.0,0.0,0.011,1797397140.0,0,,1796901933.5318897
 A,polymarket,7694301,What will be the top US Netflix movie this week? (December 15) | The Mosquito Bowl,0.0,0.0,0.0,0.0115,1797397140.0,0,,1796901933.5318897
 A,polymarket,7694293,What will be the top US Netflix movie this week? (December 15) | In a Holidaze,0.0,0.0,0.0,0.026000000000000002,1797397140.0,0,,1796901933.5318897
-B,kalshi,KXRT-DUNE-77,Dune: Part Three: Rotten Tomatoes score | Above 77,-6.219999999999999,3.5961999999999996,0.0,0.25,1797865200.0,0,,1796922014.786963
+B,kalshi,KXRT-DUNE-77,Dune: Part Three: Rotten Tomatoes score | Above 77,-6.219999999999999,3.5961999999999996,0.0,0.245,1797865200.0,0,,1796922014.786963
 B,kalshi,KXDPWORLDTOUR-AFBMO26-HDUP,AfrAsia Bank Mauritius Open Winner | Hennie Du Plessis,0.0,1.0580000000000005,0.0,0.10500000000000001,1797120000.0,0,,1796908538.638134
-B,kalshi,KXROLEINPRODUCTIONDOOMSDAY-MAR,Avengers: Doomsday Cast | Mark Ruffalo as Hulk?,-19.86,17.2054,0.0,0.905,1798865940.0,0,,1796930029.668778
-B,kalshi,KXRT-ZER-45,ZERO A.D.: The Birth of Christ · Rotten Tomatoes score | Above 45,-99.0,56.239999999999995,0.0,0.435,1797260400.0,0,,1796933042.291782
-B,kalshi,KXINXY-26DEC31H1600-B7300,"S&P close price end of 2026? | 7,200 to 7,399.99",-6.0,2.83,0.4099999999999999,0.26,1798750800.0,0,,1796927668.98933
+B,kalshi,KXROLEINPRODUCTIONDOOMSDAY-MAR,Avengers: Doomsday Cast | Mark Ruffalo as Hulk?,2.1400000000000006,-2.5946,0.0,0.885,1798865940.0,0,,1796935022.508226
+B,kalshi,KXRT-ZER-45,ZERO A.D.: The Birth of Christ · Rotten Tomatoes score | Above 45,-99.0,56.239999999999995,0.0,0.495,1797260400.0,0,,1796933042.291782
+B,kalshi,KXINXY-26DEC31H1600-B7300,"S&P close price end of 2026? | 7,200 to 7,399.99",17.59,-2.9993,0.5199999999999999,0.235,1798750800.0,0,,1796934211.617992
 B,kalshi,KXRT-AVE-50,Avengers: Doomsday: Rotten Tomatoes score | Above 50,-1.0,0.93,0.0,0.9299999999999999,1797865200.0,0,,1796910926.64985
-B,kalshi,KXINXY-26DEC31H1600-B7500,"S&P close price end of 2026? | 7,400 to 7,599.99",0.0,0.25,0.16999999999999998,0.14500000000000002,1798750800.0,0,,1796913082.310789
-B,kalshi,KXYTVIEWSW-FUT26DEC13-7.0M,"Future: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 7M",-25.000000000000004,8.5,0.0,0.215,1797346800.0,0,,1796919678.943277
-B,kalshi,KXROLEINPRODUCTIONDOOMSDAY-TOM,Avengers: Doomsday Cast | Tom Holland as Spider-Man?,0.0,0.7400000000000073,0.0,0.5700000000000001,1798865940.0,0,,1796909976.77289
-B,polymarket,7362306,H200 average rental price in December 2026? | Above $6.25,-37.0,20.35,0.0,0.605,1798779540.0,0,,1796915460.0
+B,kalshi,KXINXY-26DEC31H1600-B7500,"S&P close price end of 2026? | 7,400 to 7,599.99",0.0,0.25,0.16999999999999998,0.125,1798750800.0,0,,1796913082.310789
+B,kalshi,KXYTVIEWSW-FUT26DEC13-7.0M,"Future: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 7M",-40.86,12.940800000000001,0.0,0.25,1797346800.0,0,,1796935518.506617
+B,kalshi,KXROLEINPRODUCTIONDOOMSDAY-TOM,Avengers: Doomsday Cast | Tom Holland as Spider-Man?,0.0,0.7400000000000073,0.0,0.6,1798865940.0,0,,1796909976.77289
+B,polymarket,7362306,H200 average rental price in December 2026? | Above $6.25,-37.0,20.35,0.0,0.6,1798779540.0,0,,1796915460.0
 B,polymarket,7277636,B200 average rental price in December 2026? | Above $8.80,0.0,0.0,0.0,0.29000000000000004,1798779540.0,0,,1796908417.18786
-B,polymarket,6439063,"""Avengers: Doomsday"" Opening Weekend Box Office | 360m-400m",23.0,-2.507,0.0,0.08249999999999999,1797768000.0,0,,1796911025.0
-B,polymarket,5673503,Central Bank of Chile decision in December | No change,-0.9400000000000013,1.2507999999999946,0.0,0.8,1797292800.0,0,,1796920311.0
-B,polymarket,7550191,# of views of next MrBeast Gaming video on week 1? | 62-68M,-10.0,5.48,0.0,0.4065,1797310740.0,0,,1796909046.0
-B,polymarket,5673504,Central Bank of Chile decision in December | 25 bps increase,0.0,0.7200000000000006,0.0,0.185,1797292800.0,0,,1796909822.0
-B,polymarket,5151803,Next Israeli Minister of Interior? | Gadi Eisenkot,-22.0,20.548000000000002,0.0,0.9205,1803877140.0,0,,1796909165.0
-B,polymarket,7657980,How many gifts will Santa deliver in 2026? | 8.2 - 8.3B,-22.0,20.504,0.0,0.9365,1798261140.0,0,,1796910723.0
-B,polymarket,7681553,"Bitcoin above ___ on December 15? | 46,000",-5.0,3.55,0.0,0.64,1797354000.0,0,,1796911830.0
-B,polymarket,5154351,Fed decisions (Oct-Jan) | Pause-Hike-Hike,0.0,0.8989999999999974,0.0,0.6685000000000001,1801094340.0,0,,1796909714.0
-B,polymarket,7687730,GPT Astra 6.3+ released on...? | December 11,4.569498999999997,8.573084488000001,0.0,0.39,1797051540.0,0,,1796931794.0
-B,polymarket,7580430,"Bitcoin above ___ on December 11? | 48,000",0.0,0.34999999999999787,0.0,0.375,1797008400.0,0,,1796914572.0
+B,polymarket,6439063,"""Avengers: Doomsday"" Opening Weekend Box Office | 360m-400m",23.0,-2.507,0.0,0.066,1797768000.0,0,,1796911025.0
+B,polymarket,5673503,Central Bank of Chile decision in December | No change,-0.9400000000000013,1.2507999999999946,0.0,0.845,1797292800.0,0,,1796920311.0
+B,polymarket,7550191,# of views of next MrBeast Gaming video on week 1? | 62-68M,29.0,-6.882999999999999,0.0,0.35050000000000003,1797310740.0,0,,1796934374.0
+B,polymarket,5673504,Central Bank of Chile decision in December | 25 bps increase,0.0,0.7200000000000006,0.0,0.15500000000000003,1797292800.0,0,,1796909822.0
+B,polymarket,5151803,Next Israeli Minister of Interior? | Gadi Eisenkot,-22.0,20.548000000000002,0.0,0.977,1803877140.0,0,,1796909165.0
+B,polymarket,7657980,How many gifts will Santa deliver in 2026? | 8.2 - 8.3B,-22.0,20.504,0.0,0.9385,1798261140.0,0,,1796910723.0
+B,polymarket,7681553,"Bitcoin above ___ on December 15? | 46,000",-5.0,3.55,0.0,0.62,1797354000.0,0,,1796911830.0
+B,polymarket,5154351,Fed decisions (Oct-Jan) | Pause-Hike-Hike,0.0,0.8989999999999974,0.0,0.6655,1801094340.0,0,,1796909714.0
+B,polymarket,7687730,GPT Astra 6.3+ released on...? | December 11,22.095532,2.8771237630000006,0.0,0.37,1797051540.0,0,,1796937804.0
+B,polymarket,7580430,"Bitcoin above ___ on December 11? | 48,000",0.0,0.34999999999999787,0.0,0.325,1797008400.0,0,,1796914572.0
 B,polymarket,7324445,Sindarov vs. Gukesh: Game 13 | Javokhir Sindarov,17.290314000000002,1.9532277800000002,0.0,0.0235,1797516000.0,0,,1796923892.0
-A,polymarket,7518597,Next Muse Spark Model (1.4+) released on...? | December 25,0.0,0.0,0.0,0.073,1798261140.0,0,,1796908417.18786
-A,polymarket,7518596,Next Muse Spark Model (1.4+) released on...? | December 24,0.0,0.0,0.0,0.047,1798174740.0,0,,1796908417.18786
-A,polymarket,7518600,Next Muse Spark Model (1.4+) released on...? | December 28,0.0,0.0,0.0,0.061,1798520340.0,0,,1796908417.18786
-A,polymarket,7680032,#3 AI Lab end of February? (Style Control On) | Thinking Machines,0.0,0.0,0.0,0.0955,1803877140.0,0,,1796908417.18786
-A,polymarket,7680152,Best AI Lab on February 15? | Microsoft,0.0,0.0,0.0,0.0355,1802753940.0,0,,1796908417.18786
-A,polymarket,7680172,Which company has the best AI model on LiveBench (Coding) end of February? | ByteDance,0.0,0.0,0.0,0.0245,1803877140.0,0,,1796908417.18786
+A,polymarket,7518597,Next Muse Spark Model (1.4+) released on...? | December 25,0.0,0.0,0.0,0.068,1798261140.0,0,,1796908417.18786
+A,polymarket,7518596,Next Muse Spark Model (1.4+) released on...? | December 24,0.0,0.0,0.0,0.041499999999999995,1798174740.0,0,,1796908417.18786
+A,polymarket,7518600,Next Muse Spark Model (1.4+) released on...? | December 28,0.0,0.0,0.0,0.055,1798520340.0,0,,1796908417.18786
+A,polymarket,7680032,#3 AI Lab end of February? (Style Control On) | Thinking Machines,0.0,0.0,0.0,0.10650000000000001,1803877140.0,0,,1796908417.18786
+A,polymarket,7680152,Best AI Lab on February 15? | Microsoft,0.0,0.0,0.0,0.041499999999999995,1802753940.0,0,,1796908417.18786
+A,polymarket,7680172,Which company has the best AI model on LiveBench (Coding) end of February? | ByteDance,0.0,0.0,0.0,0.024,1803877140.0,0,,1796908417.18786
 A,polymarket,7680132,Which company has the best Code Arena WebDev AI model end of February? | Anthropic,0.0,0.0,0.0,0.5549999999999999,1803877140.0,0,,1796908417.18786
 A,polymarket,7680149,Which company has the best Code Arena WebDev AI model end of February? | Google,0.0,0.0,0.0,0.185,1803877140.0,0,,1796908417.18786
 A,polymarket,7680130,Which company has the best Code Arena WebDev AI model end of February? | Moonshot,0.0,0.0,0.0,0.0675,1803877140.0,0,,1796908417.18786
-A,polymarket,7680141,Which company has the best Code Arena WebDev AI model end of February? | Meta,0.0,0.0,0.0,0.07050000000000001,1803877140.0,0,,1796908417.18786
-A,polymarket,7680157,Which company has the best Code Arena WebDev AI model end of February? | Poolside,0.0,0.0,0.0,0.053500000000000006,1803877140.0,0,,1796908417.18786
+A,polymarket,7680141,Which company has the best Code Arena WebDev AI model end of February? | Meta,0.0,0.0,0.0,0.079,1803877140.0,0,,1796908417.18786
+A,polymarket,7680157,Which company has the best Code Arena WebDev AI model end of February? | Poolside,0.0,0.0,0.0,0.053000000000000005,1803877140.0,0,,1796908417.18786
 A,polymarket,7680153,Which company has the best Code Arena WebDev AI model end of February? | DeepSeek,0.0,0.0,0.0,0.06,1803877140.0,0,,1796908417.18786
 A,polymarket,7680145,Which company has the best Code Arena WebDev AI model end of February? | Alibaba,0.0,0.0,0.0,0.045,1803877140.0,0,,1796908417.18786
 A,polymarket,7680147,Which company has the best Code Arena WebDev AI model end of February? | MiniMax,0.0,0.0,0.0,0.044000000000000004,1803877140.0,0,,1796908417.18786
-A,polymarket,7680155,Which company has the best Code Arena WebDev AI model end of February? | Thinking Machines,0.0,0.0,0.0,0.067,1803877140.0,0,,1796908417.18786
-A,polymarket,7680151,Which company has the best Code Arena WebDev AI model end of February? | Xiaomi,0.0,0.0,0.0,0.0365,1803877140.0,0,,1796908417.18786
-A,polymarket,7680156,Which company has the best Code Arena WebDev AI model end of February? | Tencent,0.0,0.0,0.0,0.07400000000000001,1803877140.0,0,,1796908417.18786
-A,polymarket,7680159,Which company has the best Code Arena WebDev AI model end of February? | Mistral,0.0,0.0,0.0,0.0815,1803877140.0,0,,1796908417.18786
+A,polymarket,7680155,Which company has the best Code Arena WebDev AI model end of February? | Thinking Machines,0.0,0.0,0.0,0.0675,1803877140.0,0,,1796908417.18786
+A,polymarket,7680151,Which company has the best Code Arena WebDev AI model end of February? | Xiaomi,0.0,0.0,0.0,0.0345,1803877140.0,0,,1796908417.18786
+A,polymarket,7680156,Which company has the best Code Arena WebDev AI model end of February? | Tencent,0.0,0.0,0.0,0.0695,1803877140.0,0,,1796908417.18786
+A,polymarket,7680159,Which company has the best Code Arena WebDev AI model end of February? | Mistral,0.0,0.0,0.0,0.076,1803877140.0,0,,1796908417.18786
 A,polymarket,7680137,Which company has the best Code Arena WebDev AI model end of February? | Z.ai,0.0,0.0,0.0,0.020999999999999998,1803877140.0,0,,1796908417.18786
 A,polymarket,7680143,Which company has the best Code Arena WebDev AI model end of February? | ByteDance,0.0,0.0,0.0,0.009000000000000001,1803877140.0,0,,1796908417.18786
 A,polymarket,7680139,Which company has the best Code Arena WebDev AI model end of February? | SpaceXAI,0.0,0.0,0.0,0.0055,1803877140.0,0,,1796908417.18786
 A,polymarket,5176720,Which company has the best Text-to-Video AI end of December? | Google,0.0,0.0,0.0,0.855,1798779540.0,0,,1796908417.18786
-A,polymarket,5176735,Which company has the best Text-to-Video AI end of December? | OpenAI,0.0,0.0,0.0,0.056999999999999995,1798779540.0,0,,1796908417.18786
-A,polymarket,5176750,Which company has the best Text-to-Video AI end of December? | KlingAI,0.0,0.0,0.0,0.05,1798779540.0,0,,1796908417.18786
+A,polymarket,5176735,Which company has the best Text-to-Video AI end of December? | OpenAI,0.0,0.0,0.0,0.1915,1798779540.0,0,,1796908417.18786
+A,polymarket,5176750,Which company has the best Text-to-Video AI end of December? | KlingAI,0.0,0.0,0.0,0.0505,1798779540.0,0,,1796908417.18786
 A,polymarket,5176722,Which company has the best Text-to-Video AI end of December? | ByteDance,0.0,0.0,0.0,0.054,1798779540.0,0,,1796908417.18786
-A,polymarket,5176763,Which company has the best Text-to-Video AI end of December? | Kandinsky,0.0,0.0,0.0,0.0595,1798779540.0,0,,1796908417.18786
+A,polymarket,5176763,Which company has the best Text-to-Video AI end of December? | Kandinsky,0.0,0.0,0.0,0.057,1798779540.0,0,,1796908417.18786
 A,polymarket,5176776,Which company has the best Text-to-Video AI end of December? | Pika,0.0,0.0,0.0,0.0465,1798779540.0,0,,1796908417.18786
 A,polymarket,5176739,Which company has the best Text-to-Video AI end of December? | SpaceXAI,0.0,0.0,0.0,0.031,1798779540.0,0,,1796908417.18786
 A,polymarket,5176743,Which company has the best Text-to-Video AI end of December? | Pixverse,0.0,0.0,0.0,0.024,1798779540.0,0,,1796908417.18786
 A,polymarket,5176772,Which company has the best Text-to-Video AI end of December? | Lightricks,0.0,0.0,0.0,0.015,1798779540.0,0,,1796908417.18786
 A,polymarket,5176726,Which company has the best Text-to-Video AI end of December? | Meta,0.0,0.0,0.0,0.004,1798779540.0,0,,1796908417.18786
 A,polymarket,5176746,Which company has the best Text-to-Video AI end of December? | Runway,0.0,0.0,0.0,0.002,1798779540.0,0,,1796908417.18786
-A,polymarket,7694322,What will be the top global Netflix show this week? (December 15) | The Murder of JonBenét Ramsey: Limited Series,0.0,0.0,0.0,0.635,1797397140.0,0,,1796908417.18786
-A,polymarket,7694320,What will be the top global Netflix show this week? (December 15) | Trinity: Season 1,0.0,0.0,0.0,0.24000000000000002,1797397140.0,0,,1796908417.18786
-A,polymarket,7694323,What will be the top global Netflix show this week? (December 15) | Tyson Fury vs. Anthony Joshua,0.0,0.0,0.0,0.065,1797397140.0,0,,1796908417.18786
-A,polymarket,7694325,What will be the top global Netflix show this week? (December 15) | Salish's 12 Games of Christmas: Season 1,0.0,0.0,0.0,0.0445,1797397140.0,0,,1796908417.18786
+A,polymarket,7694322,What will be the top global Netflix show this week? (December 15) | The Murder of JonBenét Ramsey: Limited Series,0.0,0.0,0.0,0.71,1797397140.0,0,,1796908417.18786
+A,polymarket,7694320,What will be the top global Netflix show this week? (December 15) | Trinity: Season 1,0.0,0.0,0.0,0.19,1797397140.0,0,,1796908417.18786
+A,polymarket,7694323,What will be the top global Netflix show this week? (December 15) | Tyson Fury vs. Anthony Joshua,0.0,0.0,0.0,0.055,1797397140.0,0,,1796908417.18786
+A,polymarket,7694325,What will be the top global Netflix show this week? (December 15) | Salish's 12 Games of Christmas: Season 1,0.0,0.0,0.0,0.045,1797397140.0,0,,1796908417.18786
 A,polymarket,7694327,What will be the top global Netflix show this week? (December 15) | The Trials of Karen Read: Season 1,0.0,0.0,0.0,0.0445,1797397140.0,0,,1796908417.18786
-A,polymarket,7694329,What will be the top global Netflix show this week? (December 15) | From: Season 1,0.0,0.0,0.0,0.0445,1797397140.0,0,,1796908417.18786
+A,polymarket,7694329,What will be the top global Netflix show this week? (December 15) | From: Season 1,0.0,0.0,0.0,0.045,1797397140.0,0,,1796908417.18786
 A,polymarket,7694326,What will be the top global Netflix show this week? (December 15) | The Hunting Wives: Season 1,0.0,0.0,0.0,0.0445,1797397140.0,0,,1796908417.18786
-A,polymarket,7694328,What will be the top global Netflix show this week? (December 15) | The Body: Season 1,0.0,0.0,0.0,0.0445,1797397140.0,0,,1796908417.18786
-A,polymarket,7694321,What will be the top global Netflix show this week? (December 15) | Pride and Prejudice: Limited Series,0.0,0.0,0.0,0.044500000000000005,1797397140.0,0,,1796908417.18786
-A,polymarket,7694324,What will be the top global Netflix show this week? (December 15) | The Hunting Wives: Season 2,0.0,0.0,0.0,0.0245,1797397140.0,0,,1796908417.18786
-B,kalshi,KXTRUMPADMINLEAVE-26DEC31-MWAL,Who will leave their role in the Trump administration in 2026? | Mike Waltz,-31.000000000000004,20.46,0.0,0.535,1798815540.0,0,,1796915968.441884
+A,polymarket,7694328,What will be the top global Netflix show this week? (December 15) | The Body: Season 1,0.0,0.0,0.0,0.045,1797397140.0,0,,1796908417.18786
+A,polymarket,7694321,What will be the top global Netflix show this week? (December 15) | Pride and Prejudice: Limited Series,0.0,0.0,0.0,0.044000000000000004,1797397140.0,0,,1796908417.18786
+A,polymarket,7694324,What will be the top global Netflix show this week? (December 15) | The Hunting Wives: Season 2,0.0,0.0,0.0,0.029,1797397140.0,0,,1796908417.18786
+B,kalshi,KXTRUMPADMINLEAVE-26DEC31-MWAL,Who will leave their role in the Trump administration in 2026? | Mike Waltz,-30.999999999999996,20.83,0.0,0.52,1798815540.0,0,,1796933139.863612
 B,kalshi,KXDPWORLDTOURMAKECUT-AFBMO26-SJAM,AfrAsia Bank Mauritius Open: To Make the Cut | Scott Jamieson,0.0,0.0,0.0,0.905,1797026400.0,0,,1796915586.3395474
 B,kalshi,KXDJTATTACKWARSH-27-JAN,"Will Trump publicly criticize Kevin Warsh? | Before Jan 1, 2027",0.0,0.6599999999999966,0.0,0.4,1798779540.0,1,,1796915764.030689
 B,kalshi,KXNFLTD-26DEC13LARSF-SFKALLEN10-1,Los Angeles R vs San Francisco: Touchdowns | Keenan Allen: 1+,-25.0,5.25,0.0,0.22,1797207900.0,0,,1796917516.676429
-B,kalshi,KXCPI-26DEC-T-0.1,CPI in December | Above -0.1%,26.0,-19.5,0.09,0.69,1799846940.0,0,,1796926951.252757
-B,kalshi,KXGAMEAWARDS-BIG-MIN,Game Awards: Best Independent Game | Mina the Hollower,-6.399999999999999,6.289999999999996,0.0,0.62,1798729200.0,0,,1796931627.720718
-B,kalshi,KXRT-WER-75,Werwulf · Rotten Tomatoes score | Above 75,21.0,-12.049999999999997,0.0,0.475,1798470000.0,0,,1796915880.320192
-B,kalshi,KXSDHOME-30NOV26-GT1115000,"San Diego, CA home values in November | Above $1,115,000",-17.61,9.1572,0.0,0.47000000000000003,1797519600.0,0,,1796921429.515557
-B,kalshi,KXINXY-26DEC31H1600-B7100,"S&P close price end of 2026? | 7,000 to 7,199.99",-49.0,10.05,0.30000000000000004,0.19,1798750800.0,0,,1796929020.839207
+B,kalshi,KXCPI-26DEC-T-0.1,CPI in December | Above -0.1%,26.0,-19.5,0.09,0.655,1799846940.0,0,,1796926951.252757
+B,kalshi,KXGAMEAWARDS-BIG-MIN,Game Awards: Best Independent Game | Mina the Hollower,-6.399999999999999,6.289999999999996,0.0,0.605,1798729200.0,0,,1796931627.720718
+B,kalshi,KXRT-WER-75,Werwulf · Rotten Tomatoes score | Above 75,21.0,-12.049999999999997,0.0,0.325,1798470000.0,0,,1796915880.320192
+B,kalshi,KXSDHOME-30NOV26-GT1115000,"San Diego, CA home values in November | Above $1,115,000",-17.61,9.1572,0.0,0.455,1797519600.0,0,,1796921429.515557
+B,kalshi,KXINXY-26DEC31H1600-B7100,"S&P close price end of 2026? | 7,000 to 7,199.99",-49.0,11.05,0.45000000000000007,0.21000000000000002,1798750800.0,0,,1796936178.077312
 B,kalshi,KXRT-ZER-50,ZERO A.D.: The Birth of Christ · Rotten Tomatoes score | Above 50,2.0,-0.9400000000000013,0.0,0.265,1797260400.0,0,,1796922819.742121
 A,kalshi,KXJOINCLUB-27FEB03ENDRICK-RMA,Endrick: Next Club | Real Madrid,0.0,0.0,0.0,0.6,1801666800.0,0,,1796915586.3395474
 A,kalshi,KXJOINCLUB-27FEB03ENDRICK-ARS,Endrick: Next Club | Arsenal,0.0,0.0,0.0,0.06,1801666800.0,0,,1796915586.3395474
@@ -778,44 +778,44 @@ A,kalshi,KXJOINCLUB-27FEB03ENDRICK-VIL,Endrick: Next Club | Villarreal,0.0,0.0,0
 A,kalshi,KXJOINCLUB-27FEB03ENDRICK-FUL,Endrick: Next Club | Fulham,0.0,0.0,0.0,0.055,1801666800.0,0,,1796915586.3395474
 A,kalshi,KXJOINCLUB-27FEB03ENDRICK-NEW,Endrick: Next Club | Newcastle United,0.0,0.0,0.0,0.055,1801666800.0,0,,1796915586.3395474
 A,kalshi,KXJOINCLUB-27FEB03ENDRICK-PAL,Endrick: Next Club | Palmeiras,0.0,0.0,0.0,0.055,1801666800.0,0,,1796915586.3395474
-A,kalshi,KXLOWTPHX-26DEC11-T46,"Lowest temperature in Phoenix on Dec 11, 2026? | 47° or above",0.0,0.0,0.0,0.835,1797058740.0,0,,1796915586.3395474
-A,kalshi,KXLOWTPHX-26DEC11-B45.5,"Lowest temperature in Phoenix on Dec 11, 2026? | 45° to 46°",0.0,0.0,0.0,0.11499999999999999,1797058740.0,0,,1796915586.3395474
+A,kalshi,KXLOWTPHX-26DEC11-T46,"Lowest temperature in Phoenix on Dec 11, 2026? | 47° or above",0.0,0.0,0.0,0.84,1797058740.0,0,,1796915586.3395474
+A,kalshi,KXLOWTPHX-26DEC11-B45.5,"Lowest temperature in Phoenix on Dec 11, 2026? | 45° to 46°",0.0,0.0,0.0,0.135,1797058740.0,0,,1796915586.3395474
 A,kalshi,KXLOWTPHX-26DEC11-B43.5,"Lowest temperature in Phoenix on Dec 11, 2026? | 43° to 44°",0.0,0.0,0.0,0.035,1797058740.0,0,,1796915586.3395474
 A,kalshi,KXLOWTPHX-26DEC11-B39.5,"Lowest temperature in Phoenix on Dec 11, 2026? | 39° to 40°",0.0,0.0,0.0,0.09000000000000001,1797058740.0,0,,1796915586.3395474
 A,kalshi,KXLOWTPHX-26DEC11-B41.5,"Lowest temperature in Phoenix on Dec 11, 2026? | 41° to 42°",0.0,0.0,0.0,0.02,1797058740.0,0,,1796915586.3395474
 A,kalshi,KXLOWTPHX-26DEC11-T39,"Lowest temperature in Phoenix on Dec 11, 2026? | 38° or below",0.0,0.0,0.0,0.055,1797058740.0,0,,1796915586.3395474
-B,polymarket,6439064,"""Avengers: Doomsday"" Opening Weekend Box Office | 400m+",0.0,0.2199999999999971,0.0,0.9,1797768000.0,0,,1796916278.0
+B,polymarket,6439064,"""Avengers: Doomsday"" Opening Weekend Box Office | 400m+",0.0,0.2199999999999971,0.0,0.905,1797768000.0,0,,1796916278.0
 B,polymarket,7324453,Sindarov vs. Gukesh: Game 13 | Draw,0.0,4.200000000000003,0.0,0.765,1797516000.0,0,,1796928917.0
 B,polymarket,7324452,Gukesh vs. Sindarov: Game 14 | Draw,-51.0,44.83,0.0,0.87,1797602400.0,0,,1796927955.0
 B,polymarket,7324462,Sindarov vs. Gukesh: Game 13 | Gukesh Dommaraju,0.0,6.163999999999998,0.0,0.2295,1797516000.0,0,,1796927672.0
 B,polymarket,7362304,H200 average rental price in December 2026? | Above $6.75,0.0,0.2400000000000002,0.0,0.195,1798779540.0,0,,1796919198.0
 B,polymarket,7710193,Rio de Janeiro (Doubles): Silva/Villanueva vs Carou/Taverna | Rio de Janeiro (Doubles): Silva/Villanueva vs Carou/Taverna,0.0,-5.939999999999998,0.0,1.0,1797512400.0,1,1.0,1796916548.0
-B,polymarket,7373971,Russia x Ukraine prisoner exchange by...? | December 15,0.0,1.2799999999999994,0.0,0.295,1797397140.0,0,,1796917364.0
+B,polymarket,7373971,Russia x Ukraine prisoner exchange by...? | December 15,0.0,1.2799999999999994,0.0,0.26,1797397140.0,0,,1796917364.0
 B,polymarket,7710044,W35 Sharm ElSheikh: Connie Ma vs Weronika Ewald | W35 Sharm ElSheikh: Connie Ma vs Weronika Ewald,0.0,0.4599999999999973,0.0,0.86,1797503400.0,1,,1796915790.0
-A,polymarket,7518589,Next Muse Spark Model (1.4+) released on...? | December 17,0.0,0.0,0.0,0.0755,1797569940.0,0,,1796915730.5941186
+A,polymarket,7518589,Next Muse Spark Model (1.4+) released on...? | December 17,0.0,0.0,0.0,0.051000000000000004,1797569940.0,0,,1796915730.5941186
 A,polymarket,7518581,Next Muse Spark Model (1.4+) released on...? | December 9,0.0,0.0,0.0,0.048,1796878740.0,0,,1796915730.5941186
 A,polymarket,7680013,#3 AI Lab end of February? (Style Control On) | Google,0.0,0.0,0.0,0.09,1803877140.0,0,,1796915730.5941186
 A,polymarket,7680178,Which company has the best AI model on LiveBench (Coding) end of February? | Tencent,0.0,0.0,0.0,0.0375,1803877140.0,0,,1796915730.5941186
-A,polymarket,7680177,Which company has the best AI model on LiveBench (Coding) end of February? | Meituan,0.0,0.0,0.0,0.036,1803877140.0,0,,1796915730.5941186
+A,polymarket,7680177,Which company has the best AI model on LiveBench (Coding) end of February? | Meituan,0.0,0.0,0.0,0.0365,1803877140.0,0,,1796915730.5941186
 A,polymarket,7680166,Which company has the best AI model on LiveBench (Coding) end of February? | Baidu,0.0,0.0,0.0,0.034499999999999996,1803877140.0,0,,1796915730.5941186
 A,polymarket,4368307,UEFA Champions League: League Phase Most Clean Sheets (Club) | Inter Milan,0.0,0.0,0.0,0.404,1803859140.0,0,,1796915730.5941186
 A,polymarket,4368315,UEFA Champions League: League Phase Most Clean Sheets (Club) | Real Betis,0.0,0.0,0.0,0.155,1803859140.0,0,,1796915730.5941186
 A,polymarket,4368325,UEFA Champions League: League Phase Most Clean Sheets (Club) | Sporting CP,0.0,0.0,0.0,0.1345,1803859140.0,0,,1796915730.5941186
 A,polymarket,4368300,UEFA Champions League: League Phase Most Clean Sheets (Club) | Arsenal,0.0,0.0,0.0,0.15000000000000002,1803859140.0,0,,1796915730.5941186
 A,polymarket,4368331,UEFA Champions League: League Phase Most Clean Sheets (Club) | Bodø/Glimt,0.0,0.0,0.0,0.1045,1803859140.0,0,,1796915730.5941186
-A,polymarket,4368314,UEFA Champions League: League Phase Most Clean Sheets (Club) | Atlético Madrid,0.0,0.0,0.0,0.071,1803859140.0,0,,1796915730.5941186
-A,polymarket,4368329,UEFA Champions League: League Phase Most Clean Sheets (Club) | Shakhtar Donetsk,0.0,0.0,0.0,0.03,1803859140.0,0,,1796915730.5941186
-A,polymarket,4368334,UEFA Champions League: League Phase Most Clean Sheets (Club) | LASK,0.0,0.0,0.0,0.028499999999999998,1803859140.0,0,,1796915730.5941186
-A,polymarket,4368306,UEFA Champions League: League Phase Most Clean Sheets (Club) | Liverpool,0.0,0.0,0.0,0.0775,1803859140.0,0,,1796915730.5941186
-A,polymarket,4368326,UEFA Champions League: League Phase Most Clean Sheets (Club) | Club Brugge,0.0,0.0,0.0,0.019,1803859140.0,0,,1796915730.5941186
-A,polymarket,4368322,UEFA Champions League: League Phase Most Clean Sheets (Club) | PSV Eindhoven,0.0,0.0,0.0,0.0695,1803859140.0,0,,1796915730.5941186
+A,polymarket,4368314,UEFA Champions League: League Phase Most Clean Sheets (Club) | Atlético Madrid,0.0,0.0,0.0,0.072,1803859140.0,0,,1796915730.5941186
+A,polymarket,4368329,UEFA Champions League: League Phase Most Clean Sheets (Club) | Shakhtar Donetsk,0.0,0.0,0.0,0.027,1803859140.0,0,,1796915730.5941186
+A,polymarket,4368334,UEFA Champions League: League Phase Most Clean Sheets (Club) | LASK,0.0,0.0,0.0,0.027,1803859140.0,0,,1796915730.5941186
+A,polymarket,4368306,UEFA Champions League: League Phase Most Clean Sheets (Club) | Liverpool,0.0,0.0,0.0,0.076,1803859140.0,0,,1796915730.5941186
+A,polymarket,4368326,UEFA Champions League: League Phase Most Clean Sheets (Club) | Club Brugge,0.0,0.0,0.0,0.0205,1803859140.0,0,,1796915730.5941186
+A,polymarket,4368322,UEFA Champions League: League Phase Most Clean Sheets (Club) | PSV Eindhoven,0.0,0.0,0.0,0.0615,1803859140.0,0,,1796915730.5941186
 A,polymarket,4368316,UEFA Champions League: League Phase Most Clean Sheets (Club) | Bayern Munich,0.0,0.0,0.0,0.0235,1803859140.0,0,,1796915730.5941186
-A,polymarket,4368328,UEFA Champions League: League Phase Most Clean Sheets (Club) | Galatasaray,0.0,0.0,0.0,0.0455,1803859140.0,0,,1796915730.5941186
-A,polymarket,4368324,UEFA Champions League: League Phase Most Clean Sheets (Club) | Porto,0.0,0.0,0.0,0.021500000000000002,1803859140.0,0,,1796915730.5941186
+A,polymarket,4368328,UEFA Champions League: League Phase Most Clean Sheets (Club) | Galatasaray,0.0,0.0,0.0,0.019,1803859140.0,0,,1796915730.5941186
+A,polymarket,4368324,UEFA Champions League: League Phase Most Clean Sheets (Club) | Porto,0.0,0.0,0.0,0.02,1803859140.0,0,,1796915730.5941186
 A,polymarket,4368291,UEFA Champions League: League Phase Most Clean Sheets (Club) | Paris Saint-Germain,0.0,0.0,0.0,0.017,1803859140.0,0,,1796915730.5941186
 A,polymarket,3400352,Fantasy Football: 2026-27 RB Points Leader | Jahmyr Gibbs,-3.0,2.7,0.0,0.885,1801025940.0,0,,1796916342.0
-A,polymarket,3400356,Fantasy Football: 2026-27 RB Points Leader | Christian McCaffrey,0.0,0.0,0.0,0.054,1801025940.0,0,,1796915730.5941186
-A,polymarket,3400373,Fantasy Football: 2026-27 RB Points Leader | Derrick Henry,0.0,0.0,0.0,0.0425,1801025940.0,0,,1796915730.5941186
+A,polymarket,3400356,Fantasy Football: 2026-27 RB Points Leader | Christian McCaffrey,0.0,0.0,0.0,0.053,1801025940.0,0,,1796915730.5941186
+A,polymarket,3400373,Fantasy Football: 2026-27 RB Points Leader | Derrick Henry,0.0,0.0,0.0,0.0415,1801025940.0,0,,1796915730.5941186
 A,polymarket,3400355,Fantasy Football: 2026-27 RB Points Leader | Bijan Robinson,0.0,0.0,0.0,0.041,1801025940.0,0,,1796915730.5941186
 A,polymarket,3400415,Fantasy Football: 2026-27 RB Points Leader | Chuba Hubbard,0.0,0.0,0.0,0.031,1801025940.0,0,,1796915730.5941186
 A,polymarket,3400359,Fantasy Football: 2026-27 RB Points Leader | Jonathan Taylor,0.0,0.0,0.0,0.032,1801025940.0,0,,1796915730.5941186
@@ -827,41 +827,41 @@ A,polymarket,3400398,Fantasy Football: 2026-27 RB Points Leader | Bhayshul Tuten
 A,polymarket,3400391,Fantasy Football: 2026-27 RB Points Leader | Quinshon Judkins,0.0,0.0,0.0,0.0205,1801025940.0,0,,1796915730.5941186
 A,polymarket,3400385,Fantasy Football: 2026-27 RB Points Leader | Kyren Williams,0.0,0.0,0.0,0.014499999999999999,1801025940.0,0,,1796915730.5941186
 A,polymarket,3400407,Fantasy Football: 2026-27 RB Points Leader | Jaylen Warren,0.0,0.0,0.0,0.0025,1801025940.0,0,,1796915730.5941186
-A,polymarket,3400371,Fantasy Football: 2026-27 RB Points Leader | Saquon Barkley,0.0,0.0,0.0,0.0055,1801025940.0,0,,1796915730.5941186
-B,kalshi,KXGOVTSHUTDOWN-26DEC12,"Government shutdown on Dec 12, 2026? | Yes",0.0,0.21999999999999975,0.0,0.08,1797087600.0,0,,1796921886.97234
-B,kalshi,KXPGAR1LEAD-PGTQPBKF26-ADUM,PGA Tour Q-School presented by Korn Ferry End of Round 1 Leader | Adrien Dumont de Chassart,0.0,2.65,0.0,0.495,1797051540.0,0,,1796922410.068457
-B,kalshi,KXGOVTFULLFUND-26DEC-26DEC12,"When will the next government funding bill become law? | Before Dec 12, 2026",-25.0,22.140000000000004,0.0,0.9,1797051540.0,0,,1796929500.167842
+A,polymarket,3400371,Fantasy Football: 2026-27 RB Points Leader | Saquon Barkley,0.0,0.0,0.0,0.004,1801025940.0,0,,1796915730.5941186
+B,kalshi,KXGOVTSHUTDOWN-26DEC12,"Government shutdown on Dec 12, 2026? | Yes",0.0,0.21999999999999975,0.0,0.08499999999999999,1797087600.0,0,,1796921886.97234
+B,kalshi,KXPGAR1LEAD-PGTQPBKF26-ADUM,PGA Tour Q-School presented by Korn Ferry End of Round 1 Leader | Adrien Dumont de Chassart,0.0,7.490000000000002,0.0,0.495,1797051540.0,1,,1796934443.497536
+B,kalshi,KXGOVTFULLFUND-26DEC-26DEC12,"When will the next government funding bill become law? | Before Dec 12, 2026",-3.0,2.560000000000004,0.0,0.865,1797051540.0,0,,1796934981.363869
 B,kalshi,KXRT-WER-60,Werwulf · Rotten Tomatoes score | Above 60,0.0,0.0,0.0,0.915,1798470000.0,0,,1796921872.770336
 B,kalshi,KXEARNINGSMENTIONGM-27JAN27-INFL,What will General Motors say during their next earnings call? | Inflation,0.0,0.0,0.0,0.7,1802271600.0,0,,1796921872.770336
 B,polymarket,6684984,PGL Major Singapore 2026: Winner | FURIA,0.0,0.23000000000000043,0.0,0.175,1797310740.0,0,,1796925447.0
-B,polymarket,7685004,GPT Astra 6.3+ released by...? | December 11,0.0,0.0,0.0,0.515,1797051540.0,0,,1796922042.112957
-B,polymarket,7371820,"""The Hunger Games: Sunrise on the Reaping"" total domestic gross by December 31? | 320-340M",0.0,0.0,0.0,0.062,1798779540.0,0,,1796922042.112957
+B,polymarket,7685004,GPT Astra 6.3+ released by...? | December 11,0.0,0.0,0.0,0.45499999999999996,1797051540.0,0,,1796922042.112957
+B,polymarket,7371820,"""The Hunger Games: Sunrise on the Reaping"" total domestic gross by December 31? | 320-340M",0.0,0.0,0.0,0.06,1798779540.0,0,,1796922042.112957
 B,polymarket,1048199,"Taylor Swift pregnant by...? | December 31, 2026",0.0,0.0,0.0,0.245,1798779540.0,0,,1796922042.112957
-B,polymarket,6652894,How many Knesset members will vote for the new Israeli government? | 60–62,34.0,-2.809,0.0,0.1995,1803877140.0,0,,1796927693.0
-B,polymarket,7326925,NVIDIA below pre-Jensen return closing low ($125.53) by...? | December 11,-42.0,25.116,0.0,0.4575,1797051540.0,0,,1796924475.0
+B,polymarket,6652894,How many Knesset members will vote for the new Israeli government? | 60–62,60.0,-6.734999999999999,0.0,0.006,1803877140.0,0,,1796933292.0
+B,polymarket,7326925,NVIDIA below pre-Jensen return closing low ($125.53) by...? | December 11,-42.0,25.116,0.0,0.587,1797051540.0,0,,1796924475.0
 B,polymarket,7685282,Trnava 2 (Doubles): Forcano/Diez vs Hrazdil/Lanik | Trnava 2 (Doubles): Forcano/Diez vs Hrazdil/Lanik,0.0,0.0,0.0,0.2,1797498000.0,1,,1796922042.112957
 B,polymarket,7404247,"Iran full airspace closure by...? | February 28, 2027",0.0,0.0,0.0,0.2,1803877140.0,0,,1796922042.112957
 A,polymarket,7679945,Third-best AI Lab end of February? | Meta,0.0,0.0,0.0,0.37,1803877140.0,0,,1796922042.112957
-A,polymarket,7679943,Third-best AI Lab end of February? | Anthropic,0.0,0.0,0.0,0.21500000000000002,1803877140.0,0,,1796922042.112957
-A,polymarket,7679964,Third-best AI Lab end of February? | Xiaomi,0.0,0.0,0.0,0.157,1803877140.0,0,,1796922042.112957
-A,polymarket,7679953,Third-best AI Lab end of February? | OpenAI,0.0,0.0,0.0,0.169,1803877140.0,0,,1796922042.112957
-A,polymarket,7679949,Third-best AI Lab end of February? | Alibaba,0.0,0.0,0.0,0.07,1803877140.0,0,,1796922042.112957
-A,polymarket,7679979,Third-best AI Lab end of February? | Thinking Machines,0.0,0.0,0.0,0.0545,1803877140.0,0,,1796922042.112957
+A,polymarket,7679943,Third-best AI Lab end of February? | Anthropic,0.0,0.0,0.0,0.21000000000000002,1803877140.0,0,,1796922042.112957
+A,polymarket,7679964,Third-best AI Lab end of February? | Xiaomi,0.0,0.0,0.0,0.1565,1803877140.0,0,,1796922042.112957
+A,polymarket,7679953,Third-best AI Lab end of February? | OpenAI,0.0,0.0,0.0,0.17950000000000002,1803877140.0,0,,1796922042.112957
+A,polymarket,7679949,Third-best AI Lab end of February? | Alibaba,0.0,0.0,0.0,0.065,1803877140.0,0,,1796922042.112957
+A,polymarket,7679979,Third-best AI Lab end of February? | Thinking Machines,0.0,0.0,0.0,0.054,1803877140.0,0,,1796922042.112957
 A,polymarket,7679955,Third-best AI Lab end of February? | Baidu,0.0,0.0,0.0,0.049999999999999996,1803877140.0,0,,1796922042.112957
 A,polymarket,7679947,Third-best AI Lab end of February? | Google,0.0,0.0,0.0,0.055,1803877140.0,0,,1796922042.112957
 A,polymarket,7679984,Third-best AI Lab end of February? | Mistral,0.0,0.0,0.0,0.038,1803877140.0,0,,1796922042.112957
-A,polymarket,7679976,Third-best AI Lab end of February? | Nvidia,0.0,0.0,0.0,0.034,1803877140.0,0,,1796922042.112957
+A,polymarket,7679976,Third-best AI Lab end of February? | Nvidia,0.0,0.0,0.0,0.033,1803877140.0,0,,1796922042.112957
 A,polymarket,7679972,Third-best AI Lab end of February? | Amazon,0.0,0.0,0.0,0.0345,1803877140.0,0,,1796922042.112957
 A,polymarket,7679992,Third-best AI Lab end of February? | Microsoft,0.0,0.0,0.0,0.034999999999999996,1803877140.0,0,,1796922042.112957
-A,polymarket,7679974,Third-best AI Lab end of February? | ByteDance,0.0,0.0,0.0,0.0465,1803877140.0,0,,1796922042.112957
+A,polymarket,7679974,Third-best AI Lab end of February? | ByteDance,0.0,0.0,0.0,0.045500000000000006,1803877140.0,0,,1796922042.112957
 A,polymarket,7679970,Third-best AI Lab end of February? | DeepSeek,0.0,0.0,0.0,0.028,1803877140.0,0,,1796922042.112957
-A,polymarket,7679951,Third-best AI Lab end of February? | Moonshot,0.0,0.0,0.0,0.023,1803877140.0,0,,1796922042.112957
-A,polymarket,5176789,Which company has the best Text-to-Video AI end of December? | Black Forest Labs,0.0,0.0,0.0,0.0545,1798779540.0,0,,1796922042.112957
+A,polymarket,7679951,Third-best AI Lab end of February? | Moonshot,0.0,0.0,0.0,0.0235,1803877140.0,0,,1796922042.112957
+A,polymarket,5176789,Which company has the best Text-to-Video AI end of December? | Black Forest Labs,0.0,0.0,0.0,0.067,1798779540.0,0,,1796922042.112957
 A,polymarket,7680096,Best AI Lab end of February? | Google,0.0,0.0,0.0,0.52,1803877140.0,0,,1796922042.112957
 A,polymarket,7680088,Best AI Lab end of February? | Anthropic,-3.0,0.99,0.0,0.32,1803877140.0,0,,1796923446.0
 A,polymarket,7680125,Best AI Lab end of February? | StepFun,0.0,0.0,0.0,0.051500000000000004,1803877140.0,0,,1796922042.112957
-A,polymarket,7680095,Best AI Lab end of February? | Meta,0.0,0.0,0.0,0.0445,1803877140.0,0,,1796922042.112957
-A,polymarket,7680123,Best AI Lab end of February? | Tencent,0.0,0.0,0.0,0.043000000000000003,1803877140.0,0,,1796922042.112957
+A,polymarket,7680095,Best AI Lab end of February? | Meta,0.0,0.0,0.0,0.043,1803877140.0,0,,1796922042.112957
+A,polymarket,7680123,Best AI Lab end of February? | Tencent,0.0,0.0,0.0,0.042,1803877140.0,0,,1796922042.112957
 A,polymarket,7680127,Best AI Lab end of February? | Microsoft,0.0,0.0,0.0,0.034,1803877140.0,0,,1796922042.112957
 A,polymarket,7680105,Best AI Lab end of February? | Z.ai,0.0,0.0,0.0,0.0345,1803877140.0,0,,1796922042.112957
 A,polymarket,7680106,Best AI Lab end of February? | Xiaomi,0.0,0.0,0.0,0.0335,1803877140.0,0,,1796922042.112957
@@ -874,13 +874,13 @@ A,polymarket,7680109,Best AI Lab end of February? | Amazon,0.0,0.0,0.0,0.0180000
 A,polymarket,7680110,Best AI Lab end of February? | ByteDance,0.0,0.0,0.0,0.018,1803877140.0,0,,1796922042.112957
 A,polymarket,7680012,#2 AI Lab end of February? (Style Control On) | Thinking Machines,0.0,0.0,0.0,0.023,1803877140.0,0,,1796922042.112957
 A,polymarket,7680004,#2 AI Lab end of February? (Style Control On) | Z.ai,0.0,0.0,0.0,0.015,1803877140.0,0,,1796922042.112957
-B,kalshi,KXRT-DUNE-72,Dune: Part Three: Rotten Tomatoes score | Above 72,-25.0,20.0,0.0,0.805,1797865200.0,0,,1796931957.680754
-B,kalshi,KXRTCOMPARE-DUNVSAVE26DEC21-AVE,Dune vs Avengers: Highest Rotten Tomatoes Score | Avengers: Doomsday,-29.0,20.59,0.0,0.6950000000000001,1797865200.0,0,,1796931306.497028
-B,kalshi,KXNFLTD-26DEC13CHIMIA-MIAJWRIGHT5-1,Chicago vs Miami: Touchdowns | Jaylen Wright: 1+,-29.0,9.57,0.0,0.315,1797195600.0,0,,1796931352.154512
-B,kalshi,KXUSDJPYEVENT-17DEC261930-T16000,USD/JPY at 7:30pm ET · Japan CPI | Above 160.00,-0.5,0.425,0.0,0.84,1797553800.0,0,,1796928741.776619
-B,kalshi,KXGRAMMY-BCDGP69-LIGH,Grammy Winner: Best Country Duo/Group Performance | Light of a Clear Blue Morning,0.0,0.0,0.0,0.575,1802062740.0,0,,1796927499.0189953
-B,kalshi,KXYTVIEWSW-DRA26DEC13-13.75M,"Drake: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 13.75M",34.0,-18.900000000000002,0.0,0.625,1797346800.0,0,,1796929738.812042
-B,kalshi,KXBILLS-E15,Which bills will become law in 2026? | E15 year-round sales,39.0,-19.89,0.0,0.5449999999999999,1798815600.0,0,,1796927624.810915
+B,kalshi,KXRT-DUNE-72,Dune: Part Three: Rotten Tomatoes score | Above 72,-25.0,20.0,0.0,0.79,1797865200.0,0,,1796931957.680754
+B,kalshi,KXRTCOMPARE-DUNVSAVE26DEC21-AVE,Dune vs Avengers: Highest Rotten Tomatoes Score | Avengers: Doomsday,0.0,0.8699999999999979,0.0,0.64,1797865200.0,0,,1796933803.300238
+B,kalshi,KXNFLTD-26DEC13CHIMIA-MIAJWRIGHT5-1,Chicago vs Miami: Touchdowns | Jaylen Wright: 1+,0.0,0.5800000000000001,0.0,0.245,1797195600.0,0,,1796933766.604196
+B,kalshi,KXUSDJPYEVENT-17DEC261930-T16000,USD/JPY at 7:30pm ET · Japan CPI | Above 160.00,-0.5,0.425,0.0,0.855,1797553800.0,0,,1796928741.776619
+B,kalshi,KXGRAMMY-BCDGP69-LIGH,Grammy Winner: Best Country Duo/Group Performance | Light of a Clear Blue Morning,0.0,0.0,0.0,0.59,1802062740.0,0,,1796927499.0189953
+B,kalshi,KXYTVIEWSW-DRA26DEC13-13.75M,"Drake: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 13.75M",34.0,-18.900000000000002,0.0,0.6000000000000001,1797346800.0,0,,1796929738.812042
+B,kalshi,KXBILLS-E15,Which bills will become law in 2026? | E15 year-round sales,39.0,-17.990000000000006,0.0,0.615,1798815600.0,0,,1796935110.860144
 A,kalshi,KXGGWINNER-BOX27-YOU,Golden Globe Winner: Cinematic and Box Office Achievement | You Can See Everything,0.0,0.0,0.0,0.54,1799643540.0,0,,1796927499.0189953
 A,kalshi,KXGGWINNER-BOX27-THE,Golden Globe Winner: Cinematic and Box Office Achievement | The Odyssey,0.0,0.0,0.0,0.175,1799643540.0,0,,1796927499.0189953
 A,kalshi,KXGGWINNER-BOX27-OBS,Golden Globe Winner: Cinematic and Box Office Achievement | Obsession,0.0,0.0,0.0,0.15,1799643540.0,0,,1796927499.0189953
@@ -900,57 +900,57 @@ A,kalshi,KXJOINCLUB-27FEB03TABRAHAM-ACM,Tammy Abraham: Next Club | AC Milan,0.0,
 A,kalshi,KXJOINCLUB-27FEB03TABRAHAM-BES,Tammy Abraham: Next Club | Beşiktaş,0.0,0.0,0.0,0.034999999999999996,1801666800.0,0,,1796927499.0189953
 A,kalshi,KXJOINCLUB-27FEB03TABRAHAM-ROM,Tammy Abraham: Next Club | Roma,0.0,0.0,0.0,0.034999999999999996,1801666800.0,0,,1796927499.0189953
 A,kalshi,KXJOINCLUB-27FEB03TABRAHAM-CFC,Tammy Abraham: Next Club | Chelsea,0.0,0.0,0.0,0.030000000000000002,1801666800.0,0,,1796927499.0189953
-B,polymarket,7549278,Who will attend the G20 Summit? | Mohammed bin Salman,0.0,1.9000000000000004,0.0,0.28400000000000003,1797397140.0,0,,1796927939.0
-B,polymarket,7711238,"W35 Weston, FL: Ema Burgic vs Carolina Bohrer Martins | W35 Weston, FL: Ema Burgic vs Carolina Bohrer Martins",0.0,0.520000000000002,0.0,0.77,1797519600.0,0,,1796927898.0
-B,polymarket,6018065,"Houthis capture Taiz by...? (castle) | December 31, 2026",27.0,-6.4799999999999995,0.0,0.18,1798779540.0,0,,1796928353.0
+B,polymarket,7549278,Who will attend the G20 Summit? | Mohammed bin Salman,28.0,-5.632,0.0,0.093,1797397140.0,0,,1796933277.0
+B,polymarket,7711238,"W35 Weston, FL: Ema Burgic vs Carolina Bohrer Martins | W35 Weston, FL: Ema Burgic vs Carolina Bohrer Martins",0.0,0.520000000000002,0.0,0.77,1797519600.0,1,,1796927898.0
+B,polymarket,6018065,"Houthis capture Taiz by...? (castle) | December 31, 2026",27.0,-6.4799999999999995,0.0,0.175,1798779540.0,0,,1796928353.0
 B,polymarket,4175566,UEFA Champions League: Team to advance to 2027 Round of 16 | Villarreal,0.0,0.0,0.0,0.33499999999999996,1803859140.0,0,,1796927649.4789972
-B,polymarket,3731609,NBA: 2026 NBA Cup Winner | San Antonio Spurs,0.0,0.0,0.0,0.56,1798779540.0,0,,1796927649.4789972
-B,polymarket,7302122,Elon Musk # tweets in December 2026? | 1400+,10.0,-5.450000000000001,0.0,0.575,1798779600.0,0,,1796931980.0
-B,polymarket,2038086,Next Secretary-General of the United Nations | Lana Nusseibeh,-34.0,21.42,0.0,0.62,1798675200.0,0,,1796931749.0
-A,polymarket,7518585,Next Muse Spark Model (1.4+) released on...? | December 13,0.0,0.0,0.0,0.0485,1797224340.0,0,,1796927649.4789972
-A,polymarket,7680073,Third-Best Chinese AI Company end of February? | Z.ai,0.0,0.0,0.0,0.33999999999999997,1803877140.0,0,,1796927649.4789972
+B,polymarket,3731609,NBA: 2026 NBA Cup Winner | San Antonio Spurs,0.0,0.0,0.0,0.55,1798779540.0,0,,1796927649.4789972
+B,polymarket,7302122,Elon Musk # tweets in December 2026? | 1400+,45.0,-25.4,0.0,0.565,1798779600.0,0,,1796934867.0
+B,polymarket,2038086,Next Secretary-General of the United Nations | Lana Nusseibeh,-1.0,1.9500000000000024,0.0,0.5800000000000001,1798675200.0,0,,1796933348.0
+A,polymarket,7518585,Next Muse Spark Model (1.4+) released on...? | December 13,0.0,0.0,0.0,0.0395,1797224340.0,0,,1796927649.4789972
+A,polymarket,7680073,Third-Best Chinese AI Company end of February? | Z.ai,0.0,0.0,0.0,0.33499999999999996,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680070,Third-Best Chinese AI Company end of February? | Moonshot,0.0,0.0,0.0,0.245,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680068,Third-Best Chinese AI Company end of February? | Alibaba,0.0,0.0,0.0,0.175,1803877140.0,0,,1796927649.4789972
-A,polymarket,7680074,Third-Best Chinese AI Company end of February? | Xiaomi,0.0,0.0,0.0,0.185,1803877140.0,0,,1796927649.4789972
+A,polymarket,7680074,Third-Best Chinese AI Company end of February? | Xiaomi,0.0,0.0,0.0,0.175,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680075,Third-Best Chinese AI Company end of February? | DeepSeek,0.0,0.0,0.0,0.125,1803877140.0,0,,1796927649.4789972
-A,polymarket,7680080,Third-Best Chinese AI Company end of February? | StepFun,0.0,0.0,0.0,0.048499999999999995,1803877140.0,0,,1796927649.4789972
-A,polymarket,7680077,Third-Best Chinese AI Company end of February? | MiniMax,0.0,0.0,0.0,0.0545,1803877140.0,0,,1796927649.4789972
+A,polymarket,7680080,Third-Best Chinese AI Company end of February? | StepFun,0.0,0.0,0.0,0.048,1803877140.0,0,,1796927649.4789972
+A,polymarket,7680077,Third-Best Chinese AI Company end of February? | MiniMax,0.0,0.0,0.0,0.054,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680072,Third-Best Chinese AI Company end of February? | Baidu,0.0,0.0,0.0,0.038,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680078,Third-Best Chinese AI Company end of February? | Meituan,0.0,0.0,0.0,0.0385,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680076,Third-Best Chinese AI Company end of February? | ByteDance,0.0,0.0,0.0,0.05,1803877140.0,0,,1796927649.4789972
 A,polymarket,7346337,Which company has the best AI model on LiveBench (Coding) end of January? | MiniMax,0.0,0.0,0.0,0.007,1801457940.0,0,,1796927649.4789972
 A,polymarket,7670523,Tampa Mayoral Election | Bob Buckhorn,-4.0,3.24,0.0,0.795,1804049940.0,0,,1796928872.0
-A,polymarket,7670535,Tampa Mayoral Election | Julie Magill,0.0,0.0,0.0,0.05,1804049940.0,0,,1796927649.4789972
-A,polymarket,7670539,Tampa Mayoral Election | Reginald Strachan,0.0,0.0,0.0,0.042,1804049940.0,0,,1796927649.4789972
-A,polymarket,7670526,Tampa Mayoral Election | Lynn Hurtak,0.0,0.0,0.0,0.0495,1804049940.0,0,,1796927649.4789972
-A,polymarket,7670529,Tampa Mayoral Election | Taryn Sabia,0.0,0.0,0.0,0.065,1804049940.0,0,,1796927649.4789972
-A,polymarket,7670524,Tampa Mayoral Election | Bill Carlson,0.0,0.0,0.0,0.039,1804049940.0,0,,1796927649.4789972
-A,polymarket,7670528,Tampa Mayoral Election | Alan Henderson,0.0,0.0,0.0,0.0445,1804049940.0,0,,1796927649.4789972
-A,polymarket,7670540,Tampa Mayoral Election | Bob Henriquez,0.0,0.0,0.0,0.035500000000000004,1804049940.0,0,,1796927649.4789972
+A,polymarket,7670535,Tampa Mayoral Election | Julie Magill,0.0,0.0,0.0,0.045000000000000005,1804049940.0,0,,1796927649.4789972
+A,polymarket,7670539,Tampa Mayoral Election | Reginald Strachan,0.0,0.0,0.0,0.0435,1804049940.0,0,,1796927649.4789972
+A,polymarket,7670526,Tampa Mayoral Election | Lynn Hurtak,0.0,0.0,0.0,0.036500000000000005,1804049940.0,0,,1796927649.4789972
+A,polymarket,7670529,Tampa Mayoral Election | Taryn Sabia,0.0,0.0,0.0,0.07,1804049940.0,0,,1796927649.4789972
+A,polymarket,7670524,Tampa Mayoral Election | Bill Carlson,0.0,0.0,0.0,0.0335,1804049940.0,0,,1796927649.4789972
+A,polymarket,7670528,Tampa Mayoral Election | Alan Henderson,0.0,0.0,0.0,0.0385,1804049940.0,0,,1796927649.4789972
+A,polymarket,7670540,Tampa Mayoral Election | Bob Henriquez,0.0,0.0,0.0,0.033,1804049940.0,0,,1796927649.4789972
 A,polymarket,7670531,Tampa Mayoral Election | Anthony Gilbert,0.0,0.0,0.0,0.04,1804049940.0,0,,1796927649.4789972
 A,polymarket,7670533,Tampa Mayoral Election | Gary Hartfield,0.0,0.0,0.0,0.0315,1804049940.0,0,,1796927649.4789972
 A,polymarket,7670537,Tampa Mayoral Election | Tres Rodmon,0.0,0.0,0.0,0.029500000000000002,1804049940.0,0,,1796927649.4789972
-A,polymarket,7670530,Tampa Mayoral Election | Ryan Edwards,0.0,0.0,0.0,0.020999999999999998,1804049940.0,0,,1796927649.4789972
-A,polymarket,7680050,Second-best Code Arena WebDev AI Lab end of February? | Google,-5.0,1.7000000000000002,0.0,0.39,1803877140.0,0,,1796928525.0
+A,polymarket,7670530,Tampa Mayoral Election | Ryan Edwards,0.0,0.0,0.0,0.038,1804049940.0,0,,1796927649.4789972
+A,polymarket,7680050,Second-best Code Arena WebDev AI Lab end of February? | Google,-5.0,1.7000000000000002,0.0,0.345,1803877140.0,0,,1796928525.0
 A,polymarket,7680035,Second-best Code Arena WebDev AI Lab end of February? | Anthropic,0.0,0.0,0.0,0.24000000000000002,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680037,Second-best Code Arena WebDev AI Lab end of February? | OpenAI,0.0,0.0,0.0,0.265,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680041,Second-best Code Arena WebDev AI Lab end of February? | SpaceXAI,0.0,0.0,0.0,0.050499999999999996,1803877140.0,0,,1796927649.4789972
-A,polymarket,7680059,Second-best Code Arena WebDev AI Lab end of February? | Mistral,0.0,0.0,0.0,0.043000000000000003,1803877140.0,0,,1796927649.4789972
+A,polymarket,7680059,Second-best Code Arena WebDev AI Lab end of February? | Mistral,0.0,0.0,0.0,0.0515,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680052,Second-best Code Arena WebDev AI Lab end of February? | DeepSeek,0.0,0.0,0.0,0.049999999999999996,1803877140.0,0,,1796927649.4789972
-A,polymarket,7680034,Second-best Code Arena WebDev AI Lab end of February? | Moonshot,0.0,0.0,0.0,0.039999999999999994,1803877140.0,0,,1796927649.4789972
+A,polymarket,7680034,Second-best Code Arena WebDev AI Lab end of February? | Moonshot,0.0,0.0,0.0,0.038500000000000006,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680049,Second-best Code Arena WebDev AI Lab end of February? | MiniMax,0.0,0.0,0.0,0.033,1803877140.0,0,,1796927649.4789972
-A,polymarket,7680051,Second-best Code Arena WebDev AI Lab end of February? | Xiaomi,0.0,0.0,0.0,0.0495,1803877140.0,0,,1796927649.4789972
+A,polymarket,7680051,Second-best Code Arena WebDev AI Lab end of February? | Xiaomi,0.0,0.0,0.0,0.048,1803877140.0,0,,1796927649.4789972
 A,polymarket,7680045,Second-best Code Arena WebDev AI Lab end of February? | ByteDance,0.0,0.0,0.0,0.029500000000000002,1803877140.0,0,,1796927649.4789972
-A,polymarket,7680055,Second-best Code Arena WebDev AI Lab end of February? | Tencent,0.0,0.0,0.0,0.062,1803877140.0,0,,1796927649.4789972
-B,kalshi,KXYTVIEWSW-KAT26DEC13-18.0M,"KATSEYE: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 18M",0.0,0.0,0.0,0.8500000000000001,1797346800.0,0,,1796933109.8738837
-B,kalshi,KXNCAAFCOACHDATE-26MICH-26DEC12,"When will Michigan football announce its next head coach? | Before Dec 12, 2026",0.0,0.0,0.0,0.905,1797051540.0,0,,1796933109.8738837
-B,kalshi,KXPGATOUR-PGTQPBKF26-ADUM,PGA Tour Q-School presented by Korn Ferry Winner | Adrien Dumont de Chassart,0.0,0.0,0.0,0.145,1797224340.0,0,,1796933109.8738837
-B,kalshi,KXISRGOVTYPE-26NOV06-B30,What kind of government will Israel form? | Minority government,0.0,0.0,0.0,0.915,1803999600.0,0,,1796933109.8738837
-B,kalshi,KXDEEPSHARE-26DEC14-29.6,DeepSeek market share this week | Above 29.6%,0.0,0.0,0.0,0.885,1797224340.0,0,,1796933109.8738837
-B,polymarket,691340,"AI bubble burst by...? | December 31, 2026",0.0,0.0,0.0,0.4605,1798779540.0,0,,1796933260.4120753
-B,polymarket,6317343,Will Trump meet with Flávio Bolsonaro in 2026? | Will Trump meet with Flávio Bolsonaro in 2026?,0.0,0.0,0.0,0.093,1798779540.0,0,,1796933260.4120753
-B,polymarket,6652893,How many Knesset members will vote for the new Israeli government? | 57–59,0.0,0.0,0.0,0.76,1803877140.0,0,,1796933260.4120753
-A,polymarket,4368336,UEFA Champions League: League Phase Most Clean Sheets (Club) | Sabah,0.0,0.0,0.0,0.0095,1803859140.0,0,,1796933260.4120753
+A,polymarket,7680055,Second-best Code Arena WebDev AI Lab end of February? | Tencent,0.0,0.0,0.0,0.061000000000000006,1803877140.0,0,,1796927649.4789972
+B,kalshi,KXYTVIEWSW-KAT26DEC13-18.0M,"KATSEYE: Highest daily view count (December 7, 2026 - December 13, 2026) | Above 18M",0.0,0.0,0.0,0.86,1797346800.0,0,,1796933109.8738837
+B,kalshi,KXNCAAFCOACHDATE-26MICH-26DEC12,"When will Michigan football announce its next head coach? | Before Dec 12, 2026",0.0,1.5399999999999991,0.0,0.025,1797051540.0,0,,1796933192.73224
+B,kalshi,KXPGATOUR-PGTQPBKF26-ADUM,PGA Tour Q-School presented by Korn Ferry Winner | Adrien Dumont de Chassart,0.0,1.2000000000000006,0.13,0.14500000000000002,1797224340.0,0,,1796933129.996474
+B,kalshi,KXISRGOVTYPE-26NOV06-B30,What kind of government will Israel form? | Minority government,-19.85,19.601,0.0,0.925,1803999600.0,0,,1796933933.822603
+B,kalshi,KXDEEPSHARE-26DEC14-29.6,DeepSeek market share this week | Above 29.6%,0.0,0.0,0.0,0.925,1797224340.0,0,,1796933109.8738837
+B,polymarket,691340,"AI bubble burst by...? | December 31, 2026",-38.0,18.05,0.0,0.6355,1798779540.0,0,,1796933486.0
+B,polymarket,6317343,Will Trump meet with Flávio Bolsonaro in 2026? | Will Trump meet with Flávio Bolsonaro in 2026?,-22.0,2.486,0.0,0.173,1798779540.0,0,,1796933534.0
+B,polymarket,6652893,How many Knesset members will vote for the new Israeli government? | 57–59,-27.0,21.33,0.0,0.995,1803877140.0,0,,1796933324.0
+A,polymarket,4368336,UEFA Champions League: League Phase Most Clean Sheets (Club) | Sabah,0.0,0.0,0.0,0.0085,1803859140.0,0,,1796933260.4120753
 A,polymarket,4368313,UEFA Champions League: League Phase Most Clean Sheets (Club) | Villarreal,0.0,0.0,0.0,0.0055,1803859140.0,0,,1796933260.4120753
 A,polymarket,7679975,Which company has #1 AI model end of February? (Style Control On) | Xiaomi,0.0,0.0,0.0,0.023,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679965,Which company has #1 AI model end of February? (Style Control On) | Alibaba,0.0,0.0,0.0,0.020999999999999998,1803877140.0,0,,1796933260.4120753
@@ -959,12 +959,46 @@ A,polymarket,7679997,Which company has #1 AI model end of February? (Style Contr
 A,polymarket,7679980,Which company has #1 AI model end of February? (Style Control On) | MiniMax,0.0,0.0,0.0,0.0105,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679988,Which company has #1 AI model end of February? (Style Control On) | Amazon,0.0,0.0,0.0,0.012,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679921,Best Chinese AI Company end of February? | Xiaomi,0.0,0.0,0.0,0.265,1803877140.0,0,,1796933260.4120753
-A,polymarket,7679914,Best Chinese AI Company end of February? | Alibaba,0.0,0.0,0.0,0.265,1803877140.0,0,,1796933260.4120753
+A,polymarket,7679914,Best Chinese AI Company end of February? | Alibaba,0.0,0.0,0.0,0.275,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679920,Best Chinese AI Company end of February? | Z.ai,0.0,0.0,0.0,0.18,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679916,Best Chinese AI Company end of February? | Moonshot,0.0,0.0,0.0,0.185,1803877140.0,0,,1796933260.4120753
-A,polymarket,7679923,Best Chinese AI Company end of February? | DeepSeek,0.0,0.0,0.0,0.075,1803877140.0,0,,1796933260.4120753
+A,polymarket,7679923,Best Chinese AI Company end of February? | DeepSeek,0.0,0.0,0.0,0.065,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679918,Best Chinese AI Company end of February? | Baidu,0.0,0.0,0.0,0.075,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679928,Best Chinese AI Company end of February? | Tencent,0.0,0.0,0.0,0.0475,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679925,Best Chinese AI Company end of February? | ByteDance,0.0,0.0,0.0,0.038,1803877140.0,0,,1796933260.4120753
 A,polymarket,7679926,Best Chinese AI Company end of February? | MiniMax,0.0,0.0,0.0,0.038,1803877140.0,0,,1796933260.4120753
-A,polymarket,7679927,Best Chinese AI Company end of February? | Meituan,0.0,0.0,0.0,0.0385,1803877140.0,0,,1796933260.4120753
+A,polymarket,7679927,Best Chinese AI Company end of February? | Meituan,0.0,0.0,0.0,0.038,1803877140.0,0,,1796933260.4120753
+B,kalshi,KXPCSAHOUSEVOTE-26SEP-DEC15,"When will the House vote on the Protect College Sports Act? | Before Dec 15, 2026",0.0,0.0,0.0,0.19,1797310740.0,0,,1796937875.4129343
+B,kalshi,KXCPIYOY-26DEC-T3.3,CPI YoY in December | Above 3.3%,0.0,0.0,0.0,0.665,1799846940.0,0,,1796937875.4129343
+B,polymarket,7277465,B300 average rental price in December 2026? | Above $11.50,0.0,0.0,0.0,0.20500000000000002,1798779540.0,0,,1796938027.5965905
+B,polymarket,4096507,Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31,0.0,0.0,0.0,0.5700000000000001,1798761540.0,0,,1796938027.5965905
+B,polymarket,7624978,Test Match: Australia vs New Zealand | Australia,0.0,0.0,0.0,0.27,1797387600.0,0,,1796938027.5965905
+B,polymarket,7550187,# of views of next MrBeast Gaming video on week 1? | 56-62M,0.0,0.0,0.0,0.6,1797310740.0,0,,1796938027.5965905
+B,polymarket,7638356,XRP above ___ on December 13? | 0.70,0.0,0.0,0.0,0.911,1797181200.0,0,,1796938027.5965905
+B,polymarket,7491736,"""Avengers: Doomsday"" Opening Weekend Box Office (Higher Brackets) | <400m",0.0,0.0,0.0,0.1,1797768000.0,0,,1796938027.5965905
+B,polymarket,7709576,"Russia-Ukraine-EU Trilateral Diplomatic Meeting by...? | January 31, 2027",0.0,0.0,0.0,0.15,1801457940.0,0,,1796938027.5965905
+B,polymarket,6404223,Bank of England Decision in February? | No Change,0.0,0.0,0.0,0.5549999999999999,1801785540.0,0,,1796938027.5965905
+B,polymarket,7578594,December Unemployment Rate | 4.1%,0.0,0.0,0.0,0.3,1799415000.0,0,,1796938027.5965905
+B,polymarket,3013089,FK Dynamo Kyiv vs. FK Livyi Bereh - More Markets | O/U 2.5,0.0,0.0,0.0,0.45499999999999996,1797073200.0,0,,1796938027.5965905
+A,polymarket,7586232,3rd largest company end of January 2027? | Alphabet,0.0,0.0,0.0,0.365,1801457940.0,0,,1796938027.5965905
+A,polymarket,7586236,3rd largest company end of January 2027? | Microsoft,0.0,0.0,0.0,0.38,1801457940.0,0,,1796938027.5965905
+A,polymarket,7586234,3rd largest company end of January 2027? | NVIDIA,0.0,0.0,0.0,0.195,1801457940.0,0,,1796938027.5965905
+A,polymarket,7586243,3rd largest company end of January 2027? | Tesla,0.0,0.0,0.0,0.071,1801457940.0,0,,1796938027.5965905
+A,polymarket,7586244,3rd largest company end of January 2027? | Broadcom,0.0,0.0,0.0,0.058499999999999996,1801457940.0,0,,1796938027.5965905
+A,polymarket,7586241,3rd largest company end of January 2027? | SpaceX,0.0,0.0,0.0,0.0545,1801457940.0,0,,1796938027.5965905
+A,polymarket,7586242,3rd largest company end of January 2027? | Saudi Aramco,0.0,0.0,0.0,0.0535,1801457940.0,0,,1796938027.5965905
+A,polymarket,7586239,3rd largest company end of January 2027? | Amazon,0.0,0.0,0.0,0.052,1801457940.0,0,,1796938027.5965905
+A,polymarket,7586230,3rd largest company end of January 2027? | Apple,0.0,0.0,0.0,0.043000000000000003,1801457940.0,0,,1796938027.5965905
+A,polymarket,7680121,Best AI Lab end of February? | Meituan,0.0,0.0,0.0,0.021500000000000002,1803877140.0,0,,1796938027.5965905
+A,polymarket,4368297,UEFA Champions League: League Phase Most Clean Sheets (Club) | Aston Villa,0.0,0.0,0.0,0.042,1803859140.0,0,,1796938027.5965905
+A,polymarket,7694289,What will be the #2 global Netflix movie this week? (December 15) | Dr. Seuss' The Grinch,0.0,0.0,0.0,0.56,1797397140.0,0,,1796938027.5965905
+A,polymarket,7694284,What will be the #2 global Netflix movie this week? (December 15) | In a Holidaze,0.0,0.0,0.0,0.33999999999999997,1797397140.0,0,,1796938027.5965905
+A,polymarket,7694292,"What will be the #2 global Netflix movie this week? (December 15) | You, Me & Tuscany",0.0,0.0,0.0,0.059,1797397140.0,0,,1796938027.5965905
+A,polymarket,7694290,What will be the #2 global Netflix movie this week? (December 15) | The Super Mario Galaxy Movie,0.0,0.0,0.0,0.041,1797397140.0,0,,1796938027.5965905
+A,polymarket,7694298,What will be the #2 global Netflix movie this week? (December 15) | The Mosquito Bowl,0.0,0.0,0.0,0.0445,1797397140.0,0,,1796938027.5965905
+A,polymarket,7694303,What will be the #2 global Netflix movie this week? (December 15) | Spider-Man: Brand New Day,0.0,0.0,0.0,0.043000000000000003,1797397140.0,0,,1796938027.5965905
+A,polymarket,7694305,What will be the #2 global Netflix movie this week? (December 15) | Guarding Stars,0.0,0.0,0.0,0.0445,1797397140.0,0,,1796938027.5965905
+A,polymarket,7694287,What will be the #2 global Netflix movie this week? (December 15) | Bad Day,0.0,0.0,0.0,0.031,1797397140.0,0,,1796938027.5965905
+A,polymarket,7694296,What will be the #2 global Netflix movie this week? (December 15) | Steps,0.0,0.0,0.0,0.029500000000000002,1797397140.0,0,,1796938027.5965905
+A,polymarket,7346318,Which company has the best AI model on LiveBench (Coding) end of January? | Amazon,0.0,0.0,0.0,0.009000000000000001,1801457940.0,0,,1796938027.5965905
+A,polymarket,7346343,Which company has the best AI model on LiveBench (Coding) end of January? | Mistral,0.0,0.0,0.0,0.009000000000000001,1801457940.0,0,,1796938027.5965905
