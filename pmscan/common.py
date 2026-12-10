@@ -33,6 +33,10 @@ class Market:
     token_yes: Optional[str] = None
     token_no: Optional[str] = None
     group: Optional[str] = None  # vilken underliggande en tröskelmarknad gäller (lag, spelare ...)
+    volume_usd: float = 0.0      # ungefärlig omsättning senaste 24 h i dollar
+    tick: float = 0.01           # minsta prissteg
+    condition_id: Optional[str] = None  # Polymarket: nyckel för avslutshistorik
+    series: Optional[str] = None # Kalshi: serie (för avgiftsuppslag)
 
 
 @dataclass

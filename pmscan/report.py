@@ -88,13 +88,19 @@ def build(store: Store) -> str:
     if soon[0]:
         L.append(f"\n{soon[0]} öppna affärer har passerat stängningstid men väntar på avgörande "
                  f"({soon[1]:.0f} $). Avräkning körs automatiskt vid varje skanning.")
+    mm = build_mm(store)
+    if mm:
+        L.append(mm)
     return "\n".join(L)
 
 
 def export_csv(store: Store, prefix: str = "pmscan") -> list[str]:
     files = []
-    for table in ("sightings", "trades"):
-        rows = store.db.execute(f"SELECT * FROM {table}").fetchall()
+    for table in ("sightings", "trades", "mm_fills", "mm_positions"):
+        try:
+            rows = store.db.execute(f"SELECT * FROM {table}").fetchall()
+        except Exception:  # noqa: BLE001  (tabellen finns inte än)
+            continue
         path = f"{prefix}_{table}.csv"
         with open(path, "w", newline="", encoding="utf-8") as f:
             w = csv.writer(f)
@@ -103,3 +109,56 @@ def export_csv(store: Store, prefix: str = "pmscan") -> list[str]:
                 w.writerows([tuple(r) for r in rows])
         files.append(path)
     return files
+
+
+def build_mm(store: Store) -> str:
+    db = store.db
+    try:
+        n = db.execute("SELECT COUNT(*) FROM mm_snapshots").fetchone()[0]
+    except Exception:  # noqa: BLE001
+        return ""
+    if not n:
+        return ""
+    from .mm import MM
+    mm = MM(store, {})
+    L = ["\nMARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud"]
+    L.append(f"{'strat':<6}{'plats':<12}{'körn.':>6}{'bud':>7}{'fyllda':>8}{'fyllgrad':>9}{'oms. $':>9}"
+             f"{'spread $':>10}{'lager $':>9}{'avg. $':>8}{'P&L $':>9}{'expo nu':>9}{'expo max':>9}")
+    for (strat, venue) in db.execute("SELECT DISTINCT strategy, venue FROM mm_orders ORDER BY 1,2").fetchall():
+        runs = db.execute("SELECT COUNT(DISTINCT placed_ts) FROM mm_orders WHERE strategy=? AND venue=?",
+                          (strat, venue)).fetchone()[0]
+        o = db.execute("SELECT COUNT(*), SUM(filled>0) FROM mm_orders WHERE strategy=? AND venue=? AND status='done'",
+                       (strat, venue)).fetchone()
+        f = db.execute("SELECT COALESCE(SUM(qty*price),0), COALESCE(SUM(edge),0), COALESCE(SUM(fee),0) "
+                       "FROM mm_fills WHERE strategy=? AND venue=?", (strat, venue)).fetchone()
+        pnl, expo, _ = mm.pnl(strat, venue)
+        peak = db.execute("SELECT COALESCE(MAX(exposure),0) FROM mm_snapshots WHERE strategy=? AND venue=?",
+                          (strat, venue)).fetchone()[0]
+        inv = pnl + f[2] - f[1]
+        done, hit = o[0] or 0, o[1] or 0
+        L.append(f"{strat:<6}{venue:<12}{runs:>6}{done:>7}{hit:>8}{(100*hit/done if done else 0):>8.1f}%"
+                 f"{f[0]:>9.0f}{f[1]:>10.2f}{inv:>9.2f}{f[2]:>8.2f}{pnl:>9.2f}{expo:>9.0f}{peak:>9.0f}")
+    L.append("  spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att"
+             " priset rörde sig medan vi satt med positionen\n  (negativt = vi blev fyllda av folk som visste"
+             " mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.")
+
+    # A: hur ofta fylls hela paketet?
+    rows = db.execute("SELECT group_id, COUNT(*) legs, SUM(filled>0) hit, MIN(filled) minf, MAX(size) sz "
+                      "FROM mm_orders WHERE strategy='A' AND status='done' GROUP BY group_id").fetchall()
+    if rows:
+        tot = len(rows)
+        any_ = sum(1 for r in rows if r["hit"])
+        allr = sum(1 for r in rows if r["hit"] == r["legs"])
+        locked = sum(r["minf"] * float(r["group_id"].split("|")[-1]) for r in rows if r["minf"] > 0)
+        L.append(f"\nA-PAKET: {tot} lagda, {any_} med minst ett ben fyllt, {allr} med ALLA ben fyllda"
+                 f" (garanterad vinst låst: {locked:.2f} $). Delvis fyllda paket = riktad risk.")
+
+    worst = db.execute("SELECT strategy, venue, title, cash + pos*COALESCE(mark,0.5) - fees AS p FROM mm_positions "
+                       "ORDER BY p LIMIT 5").fetchall()
+    if worst and worst[0]["p"] < 0:
+        L.append("\nSÄMSTA MARKNADER (MM)")
+        for r in worst:
+            if r["p"] >= 0:
+                break
+            L.append(f"  {r['p']:>8.2f} $  {r['strategy']} {r['venue']:<11} {r['title'][:90]}")
+    return "\n".join(L)

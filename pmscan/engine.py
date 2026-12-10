@@ -9,6 +9,7 @@ from .common import Http
 from .kalshi import Kalshi
 from .paper import Store, settle_payout
 from .polymarket import Polymarket
+from .mm import MM
 from .strategies import detect, rebuild
 
 log = logging.getLogger("pmscan")
@@ -27,7 +28,7 @@ def scan_venue(name: str, client, store: Store, cfg: dict) -> None:
     except Exception as e:  # noqa: BLE001
         log.error("%s: hämtning misslyckades: %s", name, e)
         store.add_scan(name, 0, 0, 0, 0, time.time() - t0, str(e))
-        return
+        return []
 
     horizon = time.time() + cfg["max_days_to_close"] * 86400
     candidates = []
@@ -78,6 +79,16 @@ def scan_venue(name: str, client, store: Store, cfg: dict) -> None:
     store.db.commit()
     log.info("%s: %d event, %d kandidater, %d bekräftade, %d nya pappersaffärer (%.0fs)",
              name, len(events), len(candidates), confirmed, opened, time.time() - t0)
+    return events
+
+
+def mm_step(name: str, client, events, store: Store, cfg: dict) -> None:
+    if not cfg.get("mm_enabled") or not events:
+        return
+    try:
+        MM(store, cfg).step(name, client, events)
+    except Exception:  # noqa: BLE001  (MM får aldrig stoppa skannern)
+        log.exception("%s: MM-simuleringen misslyckades", name)
 
 
 def settle_all(clients: dict, store: Store) -> None:
@@ -111,7 +122,8 @@ def run_once(cfg: dict, settle: bool = True) -> None:
     store = Store(cfg["db_path"])
     clients = make_clients(cfg)
     for name, c in clients.items():
-        scan_venue(name, c, store, cfg)
+        events = scan_venue(name, c, store, cfg)
+        mm_step(name, c, events, store, cfg)
     if settle:
         settle_all(clients, store)
 
@@ -137,7 +149,8 @@ def run_loop(cfg: dict) -> None:
         for name, c in clients.items():
             if stop["flag"]:
                 break
-            scan_venue(name, c, store, cfg)
+            events = scan_venue(name, c, store, cfg)
+            mm_step(name, c, events, store, cfg)
         i += 1
         if i % cfg["settle_every_n_scans"] == 0:
             settle_all(clients, store)

@@ -10,6 +10,7 @@ log = logging.getLogger("pmscan.polymarket")
 
 GAMMA = "https://gamma-api.polymarket.com"
 CLOB = "https://clob.polymarket.com"
+DATA = "https://data-api.polymarket.com"
 VENUE = "polymarket"
 
 
@@ -62,7 +63,51 @@ class Polymarket:
             fee_rate=self._fee_rate(m),
             fee_round_cent=False,
             token_yes=tok_yes, token_no=tok_no,
+            volume_usd=fnum(dig(m, "volume24hr", "volume24hrClob", "trading.volume24hr")) or 0.0,
+            tick=fnum(dig(m, "orderPriceMinTickSize", "trading.orderPriceMinTickSize")) or 0.01,
+            condition_id=dig(m, "conditionId", "condition_id"),
         )
+
+    def maker_rate(self, series=None) -> float:
+        return 0.0   # Polymarket tar ingen avgift av den som lägger bud (belöningar ignoreras)
+
+    def trades(self, markets: list, since: float) -> list[dict]:
+        """Avslut (taker-sidan) sedan `since` via Data API v2, max 20 marknader per anrop."""
+        by_cond = {m.condition_id: m for m in markets if m.condition_id}
+        conds = list(by_cond)
+        out = []
+        for i in range(0, len(conds), 20):
+            chunk = conds[i:i + 20]
+            cursor = None
+            for _ in range(20):
+                params = {"condition": ",".join(chunk), "taker_only": "true"}
+                if cursor:
+                    params["cursor"] = cursor
+                else:
+                    params["limit"] = 1000
+                d = self.http.get_json(f"{DATA}/v2/trades", params)
+                rows = (d.get("data") or []) if isinstance(d, dict) else (d or [])
+                oldest = None
+                for t in rows:
+                    ts = fnum(t.get("timestamp"))
+                    if ts and ts > 1e12:
+                        ts /= 1000
+                    oldest = ts if oldest is None else min(oldest, ts or oldest)
+                    m = by_cond.get(t.get("condition_id") or t.get("conditionId"))
+                    price, qty = fnum(t.get("price")), fnum(t.get("size"))
+                    if m is None or ts is None or ts <= since or price is None or not qty:
+                        continue
+                    tok = str(t.get("token_id") or t.get("asset") or "")
+                    is_yes = (tok == m.token_yes) if m.token_yes and tok else fnum(t.get("outcome_index")) == 0
+                    buy = str(t.get("side", "")).upper() == "BUY"
+                    out.append({"market_id": m.id, "ts": ts, "qty": qty,
+                                "price": price if is_yes else round(1 - price, 6),
+                                "taker_buys_yes": buy if is_yes else not buy,
+                                "id": t.get("transaction_hash")})
+                cursor = (d.get("pagination") or {}).get("next_cursor") if isinstance(d, dict) else None
+                if not cursor or not rows or (oldest is not None and oldest <= since):
+                    break
+        return out
 
     def _is_negrisk(self, e: dict) -> bool:
         if e.get("negRisk") or e.get("enableNegRisk"):

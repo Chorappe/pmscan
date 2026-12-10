@@ -42,6 +42,7 @@ class Kalshi:
         self.http = http
         self.cfg = cfg
         self._fee_mult: dict[str, float] = {}
+        self._fee_type: dict[str, str] = {}
 
     # ---------- avgifter ----------
     def fee_rate(self, series: Optional[str]) -> float:
@@ -54,6 +55,7 @@ class Kalshi:
                 d = self.http.get_json(f"{BASE}/series/{series}")
                 s = d.get("series", d)
                 mult = fnum(s.get("fee_multiplier")) or 1.0
+                self._fee_type[series] = str(s.get("fee_type", "")).lower()
                 if str(s.get("fee_type", "")).lower() in ("free", "none", "no_fee"):
                     mult = 0.0
             except Exception as e:  # noqa: BLE001
@@ -61,8 +63,40 @@ class Kalshi:
             self._fee_mult[series] = mult
         return base * self._fee_mult[series]
 
+    def maker_rate(self, series: Optional[str]) -> float:
+        """Kalshi tar maker-avgift bara i serier med fee_type som innehåller 'maker'."""
+        self.fee_rate(series)  # fyller cache för multiplikator
+        ft = self._fee_type.get(series or "", "")
+        if "maker" not in ft:
+            return 0.0
+        return self.cfg["kalshi_maker_rate"] * self._fee_mult.get(series or "", 1.0)
+
+    def trades(self, markets: list, since: float) -> list[dict]:
+        """Avslut sedan `since`, normaliserade: market_id, ts, price (JA-pris), qty, taker_buys_yes."""
+        out = []
+        for m in markets:
+            cursor = None
+            for _ in range(10):
+                params = {"ticker": m.id, "min_ts": int(since), "limit": 1000}
+                if cursor:
+                    params["cursor"] = cursor
+                d = self.http.get_json(f"{BASE}/markets/trades", params)
+                for t in d.get("trades", []):
+                    side = t.get("taker_outcome_side") or t.get("taker_side")
+                    price = _px(t, "yes_price")
+                    qty = _size(t, "count")
+                    ts = parse_ts(t.get("created_time"))
+                    if side not in ("yes", "no") or price is None or not qty or ts is None:
+                        continue
+                    out.append({"market_id": m.id, "ts": ts, "price": price, "qty": qty,
+                                "taker_buys_yes": side == "yes", "id": t.get("trade_id")})
+                cursor = d.get("cursor")
+                if not cursor or not d.get("trades"):
+                    break
+        return out
+
     # ---------- normalisering ----------
-    def norm_market(self, m: dict, fee_rate: float) -> Market:
+    def norm_market(self, m: dict, fee_rate: float, series: Optional[str] = None) -> Market:
         yes_bid = clean_bid(_px(m, "yes_bid"))
         yes_ask = clean_ask(_px(m, "yes_ask"))
         no_bid = clean_bid(_px(m, "no_bid"))
@@ -86,6 +120,9 @@ class Kalshi:
             fee_rate=fee_rate,
             fee_round_cent=True,
             group=_group(m),
+            volume_usd=(_size(m, "volume_24h") or 0.0) * (
+                ((yes_bid or 0) + (yes_ask or 0)) / 2 if yes_bid and yes_ask else 0.5),
+            series=series,
         )
 
     def _active(self, m: dict) -> bool:
@@ -115,7 +152,7 @@ class Kalshi:
     def _norm_event(self, e: dict) -> Optional[Event]:
         series = e.get("series_ticker")
         # Avgiftsmultiplikator hämtas först när en möjlighet hittas (se refresh)
-        mkts = [self.norm_market(m, self.cfg["kalshi_taker_rate"])
+        mkts = [self.norm_market(m, self.cfg["kalshi_taker_rate"], series)
                 for m in e.get("markets") or [] if self._active(m)]
         return Event(
             venue=VENUE,
@@ -136,7 +173,7 @@ class Kalshi:
             d = self.http.get_json(f"{BASE}/markets", {"tickers": ",".join(chunk), "limit": 1000})
             for m in d.get("markets", []):
                 if self._active(m):
-                    out[m["ticker"]] = self.norm_market(m, rate)
+                    out[m["ticker"]] = self.norm_market(m, rate, ev.series)
         return out
 
     def resolution(self, market_id: str) -> Optional[float]:

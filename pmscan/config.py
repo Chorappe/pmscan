@@ -26,6 +26,25 @@ CONFIG = {
     # Avgifter
     "kalshi_taker_rate": 0.07,          # multipliceras med seriens fee_multiplier
     "polymarket_default_rate": 0.05,    # används om marknaden har avgifter men ingen rate anges
+    "kalshi_maker_rate": 0.0175,        # maker-avgift i serier som har det (annars 0)
+
+    # ---- Market making-simulering (mm) ----
+    "mm_enabled": True,
+    # B: spreadhandel i enskilda marknader
+    "mm_b_markets_per_venue": 30,
+    "mm_b_min_spread": 0.03,       # bara marknader med minst så här bred spread
+    "mm_b_max_spread": 0.20,
+    "mm_b_min_volume_usd": 500,    # omsättning senaste 24 h
+    "mm_b_mid_range": [0.08, 0.92],
+    "mm_quote_usd": 20,            # storlek per bud
+    "mm_max_inventory_usd": 60,    # max position per marknad innan vi slutar köpa/sälja åt det hållet
+    "mm_min_days_to_close": 1.0,   # undvik marknader nära avgörande (t.ex. matcher som pågår)
+    "mm_max_days_to_close": 90,
+    # A: inkonsekvenser via bud (paket av bud som ger vinst om alla fylls)
+    "mm_a_packages_per_venue": 10,
+    "mm_a_package_usd": 50,
+    "mm_a_min_margin": 0.01,       # minsta vinst per paket (per kontrakt) om allt fylls
+    "mm_a_max_legs": 15,
 
     # HTTP
     "http_timeout_s": 20,

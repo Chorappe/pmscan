@@ -79,3 +79,24 @@ Viktigast: `min_roi`, `min_profit_usd`, `max_days_to_close`, `paper_max_stake_us
   men om något ser konstigt ut, kör med `-v` och skicka loggen.
 - Trappor detekteras bara på Kalshi, där tröskelvärdena finns som egna fält.
 - Avgifter ändras ibland, senast för Polymarket i november 2026. Kontrollera mot plattformarnas dokumentation.
+
+## Market making-simulering (från 10 december)
+
+Körs i samma skanning (`pmscan/mm.py`) och visas längst ned i `REPORT.md`.
+
+- **B: spreadhandel.** I upp till 30 marknader per plattform med bred spread (≥ 3 cent), omsättning
+  och minst ett dygn kvar till stängning lägger vi ett köpbud och ett säljbud ett prissteg innanför
+  bästa bud/utbud, ungefär 20 $ per sida och högst 60 $ i position per marknad.
+- **A: inkonsekvenser via bud.** Paket av bud som ger garanterad vinst om alla ben fylls:
+  sälj JA på alla utfall i ett event där högst ett kan bli JA, eller köp JA på en lägre och sälj
+  JA på en högre tröskel. Rapporten visar hur ofta hela paket fylls och hur ofta bara delar fylls.
+
+**Så simuleras fyllnad:** buden lever till nästa körning (cirka en timme). Sedan hämtas alla riktiga
+avslut i marknaden, och ett köpbud räknas som fyllt om en taker sålt till vårt pris eller lägre.
+Eftersom vi låg ett prissteg innanför hade vi stått först i kön. Avgift för budläggare: 0 på
+Polymarket och Kalshis maker-avgift i de serier som har en.
+
+**Begränsningar:** riktiga market makers uppdaterar buden på sekunder, vi bara en gång i timmen.
+Simuleringen blir därför *pessimistisk* när det gäller hur ofta vi blir "överkörda" av nyheter,
+men *optimistisk* på en punkt: vi antar att våra bud inte hade påverkat någon annan. Polymarkets
+likviditetsbelöningar ingår inte.
