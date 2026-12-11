@@ -1,22 +1,22 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-11 07:26
+Uppdaterad 2026-12-11 09:26
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-11 07:22   (298 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-11 09:22   (300 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
-ME_ALLA_JA    kalshi          50       52.6%   223.2%      6.19    44/50           781 min
-ME_ALLA_JA    polymarket      93        9.0%   155.9%      2.61    63/93          2018 min
+ME_ALLA_JA    kalshi          51       53.6%   223.2%      4.40    45/51           781 min
+ME_ALLA_JA    polymarket      93        9.2%   155.9%      2.61    64/93          2036 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
-ME_ALLA_JA    kalshi          23      424      161.81       21    21.41   6.8%         9         2.0
-ME_ALLA_JA    polymarket      72     1836      160.36       18   -56.25  -8.1%         7         1.1
+ME_ALLA_JA    kalshi          24      428      163.09       21    21.41   6.8%         9         2.0
+ME_ALLA_JA    polymarket      71     1834      158.44       19   -58.33  -8.4%         8         1.4
 
-Totalt avgjort: P&L -34.84 $ på 1004 $ insatt
+Totalt avgjort: P&L -36.92 $ på 1006 $ insatt
 
 STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
    -104.27 $  ME_ALLA_JA   Chiefs vs. Rams - First Touchdown Scorer  https://polymarket.com/event/nfl-kc-la-2026-12-04-first-td-scorer
@@ -29,19 +29,19 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi          15   1530       6     0.4%       11      0.83    -1.73    0.00    -0.90       24       24
-A     polymarket      15   1903      21     1.1%       34      1.35     0.76    0.00     2.11       49       49
-B     kalshi          15    838     390    46.5%     4955    196.90  -175.89    3.15    17.86      790      790
-B     polymarket      15    833     344    41.3%     4232    197.83  -312.92    0.00  -115.08      972      972
+A     kalshi          16   1634       8     0.5%       18      0.95    -1.55    0.00    -0.59       29       29
+A     polymarket      16   2044      24     1.2%       37      1.62    -0.09    0.00     1.53       55       55
+B     kalshi          16    897     410    45.7%     5148    206.13  -185.17    3.37    17.59      804      804
+B     polymarket      16    891     371    41.6%     4554    211.81  -363.01    0.00  -151.20     1102     1102
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 280 lagda, 23 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 300 lagda, 28 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -31.13 $  B polymarket  W15 Hamilton: Kayo Nishimura vs Ava Beck | W15 Hamilton: Kayo Nishimura vs Ava Beck
+    -29.10 $  B polymarket  Kai Cenat finishes Marvel movie marathon by...? | December 11 (11:59 PM ET)
     -28.30 $  B kalshi      Doak Walker Award Winner | Aiden Flora
+    -24.42 $  B polymarket  Gemini Krypton released by...? | December 31
     -22.43 $  B polymarket  Next Vice President of Indonesia? | Sugiono
-    -19.60 $  B polymarket  M15 San Diego, CA: Alan Fernando Rubio Fierros vs Olaf Pieczkowski | M15 San Diego, CA: Al
-    -16.65 $  B polymarket  W15 Antalya: Diana-Ioana Simionescu vs Shiho Tsujioka | W15 Antalya: Diana-Ioana Simionesc
 ```
