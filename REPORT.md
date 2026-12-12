@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-12 16:37
+Uppdaterad 2026-12-12 17:44
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-12 16:33   (342 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-12 17:40   (344 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -29,19 +29,19 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi          37   3956      24     0.6%       33      2.77    -0.74    0.11     1.91       98       98
-A     polymarket      37   5037      54     1.1%       71      3.46    -4.25    0.00    -0.79      116      116
-B     kalshi          37   2129     936    44.0%    11149    416.32  -538.12    9.56  -131.36     1284     1290
-B     polymarket      37   2138     790    37.0%     9814    413.12  -581.51    0.00  -168.39     1766     1780
+A     kalshi          38   4066      26     0.6%       37      3.05    -0.78    0.11     2.16      108      108
+A     polymarket      38   5187      54     1.0%       71      3.46    -3.76    0.00    -0.30      117      117
+B     kalshi          38   2187     958    43.8%    11473    423.40  -552.94   10.09  -139.63     1316     1316
+B     polymarket      38   2196     804    36.6%    10039    419.48  -575.42    0.00  -155.94     1778     1780
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 720 lagda, 56 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 740 lagda, 57 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -77.88 $  B kalshi      Doak Walker Award Winner | Aiden Flora
-    -36.73 $  B kalshi      Number of Honey Deuces sold at the US Open | Above 650,000 units
+    -37.33 $  B kalshi      Number of Honey Deuces sold at the US Open | Above 650,000 units
     -35.83 $  B polymarket  Women's Test: South Africa Women vs India Women | Draw
     -31.13 $  B polymarket  W15 Hamilton: Kayo Nishimura vs Ava Beck | W15 Hamilton: Kayo Nishimura vs Ava Beck
-    -29.49 $  B polymarket  Kai Cenat finishes Marvel movie marathon by...? | December 11 (11:59 PM ET)
+    -30.12 $  B polymarket  Gemini Krypton released by...? | December 31
 ```
