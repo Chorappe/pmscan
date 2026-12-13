@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-13 06:52
+Uppdaterad 2026-12-13 08:56
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-13 06:48   (362 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-13 08:52   (364 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -29,14 +29,14 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi          47   5060      34     0.7%       48      4.17    -0.71    0.11     3.35      134      134
-A     polymarket      47   6499      61     0.9%       78      3.81    -3.84    0.00    -0.03      125      125
-B     kalshi          47   2712    1169    43.1%    14266    524.29  -669.27   13.33  -158.31     1322     1363
-B     polymarket      47   2715     952    35.1%    11838    483.47  -683.01    0.00  -199.54     1719     1780
+A     kalshi          48   5174      34     0.7%       48      4.17    -0.29    0.11     3.77      134      134
+A     polymarket      48   6641      61     0.9%       78      3.81    -3.69    0.00     0.12      125      125
+B     kalshi          48   2771    1192    43.0%    14525    527.36  -684.11   13.46  -170.21     1315     1363
+B     polymarket      48   2772     972    35.1%    12106    489.91  -672.51    0.00  -182.60     1794     1794
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 920 lagda, 69 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 940 lagda, 69 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -77.88 $  B kalshi      Doak Walker Award Winner | Aiden Flora
