@@ -1,22 +1,22 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-14 09:28
+Uppdaterad 2026-12-14 11:33
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-14 09:24   (398 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-14 11:29   (400 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
-ME_ALLA_JA    kalshi          70       46.8%   223.2%      3.90    60/70           887 min
+ME_ALLA_JA    kalshi          71       46.6%   235.8%      3.79    60/71           838 min
 ME_ALLA_JA    polymarket     103        9.2%   164.7%      2.40    69/103         1897 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
-ME_ALLA_JA    kalshi          32      988      295.86       29   -42.10 -10.6%        13         2.0
-ME_ALLA_JA    polymarket      75     2001      164.59       25   -63.44  -7.5%        10         2.6
+ME_ALLA_JA    kalshi          33     1075      297.15       29   -42.10 -10.6%        13         2.0
+ME_ALLA_JA    polymarket      74     1977      164.21       26   -63.06  -7.2%        10         2.7
 
-Totalt avgjort: P&L -105.54 $ på 1247 $ insatt
+Totalt avgjort: P&L -105.16 $ på 1272 $ insatt
 
 STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
    -104.27 $  ME_ALLA_JA   Chiefs vs. Rams - First Touchdown Scorer  https://polymarket.com/event/nfl-kc-la-2026-12-04-first-td-scorer
@@ -25,23 +25,23 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
     -27.95 $  ME_ALLA_JA   49ers vs. Giants - First Touchdown Scorer  https://polymarket.com/event/nfl-sf-nyg-2026-12-06-first-td-scorer
     -27.95 $  ME_ALLA_JA   Lions vs. Falcons - First Touchdown Scorer  https://polymarket.com/event/nfl-det-atl-2026-12-06-first-td-scorer
 
-7 öppna affärer har passerat stängningstid men väntar på avgörande (127 $). Avräkning körs automatiskt vid varje skanning.
+6 öppna affärer har passerat stängningstid men väntar på avgörande (102 $). Avräkning körs automatiskt vid varje skanning.
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi          65   7192      54     0.8%       73      5.73    -1.06    0.11     4.56      174      174
-A     polymarket      65   9102      72     0.8%       91      4.15     5.13    0.00     9.28      146      146
-B     kalshi          65   3766    1624    43.1%    19893    662.84  -743.20   19.30   -99.66     1672     1705
-B     polymarket      65   3738    1238    33.1%    14910    606.41  -981.12    0.00  -374.71     2034     2040
+A     kalshi          66   7312      54     0.7%       73      5.73    -0.47    0.11     5.16      175      175
+A     polymarket      66   9247      72     0.8%       91      4.15     3.04    0.00     7.19      144      146
+B     kalshi          66   3825    1644    43.0%    20101    671.32  -762.37   19.30  -110.35     1710     1710
+B     polymarket      66   3794    1256    33.1%    15143    615.95  -986.64    0.00  -370.69     2008     2040
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 1280 lagda, 87 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 1300 lagda, 87 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -77.88 $  B kalshi      Doak Walker Award Winner | Aiden Flora
     -64.72 $  B polymarket  Women's Test: South Africa Women vs India Women | Draw
     -49.43 $  B kalshi      When will the next government funding bill become law? | Before Dec 12, 2026
     -44.87 $  B polymarket  Women's Test: South Africa Women vs India Women | India Women
-    -42.05 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
+    -43.06 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
 ```
