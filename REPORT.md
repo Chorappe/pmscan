@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-14 06:47
+Uppdaterad 2026-12-14 09:28
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-14 06:43   (396 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-14 09:24   (398 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -29,19 +29,19 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi          64   7072      53     0.7%       72      5.65    -0.46    0.11     5.08      174      174
-A     polymarket      64   8955      72     0.8%       91      4.15     4.59    0.00     8.74      146      146
-B     kalshi          64   3707    1594    43.0%    19508    646.28  -725.48   18.99   -98.19     1582     1705
-B     polymarket      64   3681    1223    33.2%    14700    599.37  -957.10    0.00  -357.73     1999     2040
+A     kalshi          65   7192      54     0.8%       73      5.73    -1.06    0.11     4.56      174      174
+A     polymarket      65   9102      72     0.8%       91      4.15     5.13    0.00     9.28      146      146
+B     kalshi          65   3766    1624    43.1%    19893    662.84  -743.20   19.30   -99.66     1672     1705
+B     polymarket      65   3738    1238    33.1%    14910    606.41  -981.12    0.00  -374.71     2034     2040
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 1260 lagda, 86 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 1280 lagda, 87 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -77.88 $  B kalshi      Doak Walker Award Winner | Aiden Flora
     -64.72 $  B polymarket  Women's Test: South Africa Women vs India Women | Draw
     -49.43 $  B kalshi      When will the next government funding bill become law? | Before Dec 12, 2026
     -44.87 $  B polymarket  Women's Test: South Africa Women vs India Women | India Women
-    -43.06 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
+    -42.05 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
 ```
