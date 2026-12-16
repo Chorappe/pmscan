@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-16 04:54
+Uppdaterad 2026-12-16 05:34
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-16 04:50   (456 skanningar, 0 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-16 05:30   (458 skanningar, 0 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -29,19 +29,19 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi          94  10921      61     0.6%       87      6.50    -2.19    0.11     4.20      194      195
-A     polymarket      94  13057      97     0.7%      118      5.34    -1.25    0.00     4.10      172      184
-B     kalshi          94   5481    2374    43.3%    30280    990.40  -917.67   22.41    50.32     1790     2000
-B     polymarket      94   5418    1702    31.4%    19917    800.01 -1244.79    0.00  -444.78     1788     2085
+A     kalshi          95  11071      62     0.6%       89      6.62    -2.34    0.11     4.17      195      195
+A     polymarket      95  13190      97     0.7%      118      5.34    -1.25    0.00     4.09      172      184
+B     kalshi          95   5541    2394    43.2%    30552    997.36  -899.20   22.48    75.68     1824     2000
+B     polymarket      95   5476    1710    31.2%    20009    801.51 -1249.12    0.00  -447.61     1797     2085
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 1860 lagda, 114 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 1880 lagda, 115 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -98.16 $  B polymarket  Donald Trump # Truth Social posts December 8 - December 15, 2026? | 40-59
     -77.88 $  B kalshi      Doak Walker Award Winner | Aiden Flora
-    -70.76 $  B kalshi      Avengers: Doomsday Cast | Gwyneth Paltrow as Pepper Potts?
+    -66.56 $  B kalshi      Avengers: Doomsday Cast | Gwyneth Paltrow as Pepper Potts?
     -64.72 $  B polymarket  Women's Test: South Africa Women vs India Women | Draw
     -63.29 $  B polymarket  AI bubble burst by...? | December 31, 2026
 ```
