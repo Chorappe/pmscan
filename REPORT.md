@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-19 23:42
+Uppdaterad 2026-12-20 00:07
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-19 23:37   (692 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-20 00:02   (694 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -29,14 +29,14 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         211  28377      95     0.3%      118      9.09   -12.91    0.11    -3.93      248      265
-A     polymarket     211  28669     170     0.6%      274     10.12   -11.62    0.00    -1.50      278      278
-B     kalshi         211  12333    4521    36.7%    59278   1662.36 -1213.17   35.26   413.93     3551     3594
-B     polymarket     211  12106    3121    25.8%    36060   1510.30 -2256.66    0.00  -746.36     2688     2703
+A     kalshi         212  28526      95     0.3%      118      9.09   -12.88    0.11    -3.90      248      265
+A     polymarket     212  28795     171     0.6%      278     10.12   -11.53    0.00    -1.41      279      279
+B     kalshi         212  12393    4539    36.6%    59544   1668.35 -1222.03   35.26   411.06     3536     3594
+B     polymarket     212  12159    3126    25.7%    36125   1513.83 -2296.78    0.00  -782.94     2672     2703
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 4200 lagda, 197 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 4220 lagda, 198 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -98.16 $  B polymarket  Donald Trump # Truth Social posts December 8 - December 15, 2026? | 40-59
