@@ -1,20 +1,20 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-21 14:34
+Uppdaterad 2026-12-21 15:31
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-21 14:29   (782 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-21 15:26   (784 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
 ME_ALLA_JA    kalshi         106       39.2%   206.7%      4.30    90/106          986 min
-ME_ALLA_JA    polymarket     156        8.1%   196.3%      2.05    98/156         1543 min
+ME_ALLA_JA    polymarket     157        8.0%   191.7%      1.99    98/157         1484 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
 ME_ALLA_JA    kalshi          40     1518      448.09       50  -222.53 -23.4%        24         2.8
-ME_ALLA_JA    polymarket     107     2846      194.86       34   -99.02  -8.8%        14         4.0
+ME_ALLA_JA    polymarket     108     2858      195.12       34   -99.02  -8.8%        14         4.0
 
 Totalt avgjort: P&L -321.55 $ på 2072 $ insatt
 
@@ -25,23 +25,23 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
     -45.40 $  ME_ALLA_JA   Los Angeles C vs San Antonio: Points Leader  https://kalshi.com/markets/kxnbaptsleader
     -38.72 $  ME_ALLA_JA   Denver vs Las Vegas: Most Receiving Yards  https://kalshi.com/markets/kxnflmostrecyds
 
-5 öppna affärer har passerat stängningstid men väntar på avgörande (148 $). Avräkning körs automatiskt vid varje skanning.
+11 öppna affärer har passerat stängningstid men väntar på avgörande (369 $). Avräkning körs automatiskt vid varje skanning.
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         256  35118     101     0.3%      124      9.59    -9.67    0.11    -0.20      239      265
-A     polymarket     256  34202     211     0.6%      350     11.90   -18.66    0.00    -6.75      360      360
-B     kalshi         256  14901    5116    34.3%    66212   1891.01 -1627.80   42.02   221.19     3357     3613
-B     polymarket     256  14672    3714    25.3%    42437   1740.10 -2894.42    0.00 -1154.32     2449     2824
+A     kalshi         257  35268     101     0.3%      124      9.59   -10.41    0.11    -0.94      238      265
+A     polymarket     257  34319     214     0.6%      353     12.17   -18.24    0.00    -6.07      374      374
+B     kalshi         257  14958    5132    34.3%    66379   1894.94 -1639.33   42.02   213.60     2657     3613
+B     polymarket     257  14728    3730    25.3%    42589   1744.07 -2875.36    0.00 -1131.29     2411     2824
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 5100 lagda, 235 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 5120 lagda, 238 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -98.16 $  B polymarket  Donald Trump # Truth Social posts December 8 - December 15, 2026? | 40-59
-    -90.04 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
+    -94.03 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
+    -84.90 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
     -78.64 $  B kalshi      New York J vs Arizona: Receptions | Harrison Wallace III: 5+
     -77.88 $  B kalshi      Doak Walker Award Winner | Aiden Flora
-    -75.92 $  B kalshi      Will California start laying high-speed rail track? | Before Jan 1, 2027
 ```
