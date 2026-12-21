@@ -36,10 +36,11 @@ def parse_set(cfg, items):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["scan", "loop", "settle", "report", "config"])
+    ap.add_argument("cmd", choices=["scan", "loop", "settle", "report", "config", "rt", "rtreport"])
     ap.add_argument("--set", action="append", metavar="NYCKEL=VÄRDE")
     ap.add_argument("--csv", action="store_true", help="exportera även CSV (report)")
     ap.add_argument("--out", help="skriv rapporten till fil, t.ex. REPORT.md (report)")
+    ap.add_argument("--minutes", type=float, default=50, help="körtid för rt")
     ap.add_argument("-v", "--verbose", action="store_true")
     a = ap.parse_args()
 
@@ -60,6 +61,16 @@ def main():
         run_loop(cfg)
     elif a.cmd == "settle":
         settle_all(make_clients(cfg), Store(cfg["db_path"]))
+    elif a.cmd == "rt":
+        from pmscan.rt import run as rt_run
+        rt_run(cfg, a.minutes)
+    elif a.cmd == "rtreport":
+        from pmscan.report import build_rt
+        txt = build_rt(cfg["rt_db_path"], cfg["db_path"])
+        print(txt)
+        if a.out:
+            with open(a.out, "w", encoding="utf-8") as f:
+                f.write(txt + "\n")
     elif a.cmd == "report":
         store = Store(cfg["db_path"])
         txt = build(store)

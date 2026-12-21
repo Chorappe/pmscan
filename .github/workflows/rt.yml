@@ -1,0 +1,47 @@
+name: pmscan-realtid
+
+# Realtidstest på Polymarket (papper). Varje körning lyssnar ~50 minuter, sedan
+# sparas resultatet och nästa timmes körning fortsätter där den slutade.
+on:
+  schedule:
+    - cron: "3 * * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Körtid i minuter"
+        default: "50"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pmscan-rt
+  cancel-in-progress: false
+
+jobs:
+  rt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 58
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Realtidstest
+        run: python run.py rt --minutes "${{ github.event.inputs.minutes || '50' }}"
+        continue-on-error: true
+      - name: Rapport
+        run: python run.py rtreport --out REPORT_RT.md
+      - name: Spara resultat i repot
+        run: |
+          git config user.name "pmscan-bot"
+          git config user.email "pmscan-bot@users.noreply.github.com"
+          git add rt.sqlite REPORT_RT.md
+          git commit -m "realtid $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

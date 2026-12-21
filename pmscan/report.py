@@ -162,3 +162,90 @@ def build_mm(store: Store) -> str:
                 break
             L.append(f"  {r['p']:>8.2f} $  {r['strategy']} {r['venue']:<11} {r['title'][:90]}")
     return "\n".join(L)
+
+
+def build_rt(rt_path: str = "rt.sqlite", main_path: str = "pmscan.sqlite") -> str:
+    """Rapport för realtidstestet på Polymarket (papper)."""
+    import os
+    import sqlite3
+    import time as _t
+    if not os.path.exists(rt_path):
+        return "Realtidstestet har inte körts än."
+    db = sqlite3.connect(rt_path)
+    db.row_factory = sqlite3.Row
+    q = lambda s, *a: db.execute(s, a).fetchall()
+    fmt = lambda ts: _t.strftime("%Y-%m-%d %H:%M", _t.gmtime(ts)) if ts else "-"
+    runs = q("SELECT MIN(start) a, MAX(end) b, COUNT(*) n, SUM(end-start) up, SUM(msgs) msgs, "
+             "SUM(trades) tr, SUM(fills) fi FROM rt_runs")[0]
+    if not runs["n"]:
+        return "Realtidstestet har inte avslutat någon körning än."
+    L = ["# Realtidstest Polymarket (papper)", "",
+         f"Period {fmt(runs['a'])} till {fmt(runs['b'])} UTC. {runs['n']} körningar, "
+         f"{(runs['up'] or 0) / 3600:.1f} timmar i drift, {runs['msgs'] or 0} meddelanden, "
+         f"{runs['tr'] or 0} avslut sedda, {runs['fi'] or 0} fyllnader.", ""]
+    f = q("SELECT COUNT(*) n, COALESCE(SUM(qty*price),0) turn, COALESCE(SUM(edge),0) edge, "
+          "COALESCE(SUM(improved),0) imp FROM rt_fills")[0]
+    pos = q("SELECT COALESCE(SUM(cash + pos*COALESCE(mark,0.5) - fees),0) pnl, COALESCE(SUM(fees),0) fees, "
+            "SUM(ABS(pos)>1e-9 AND settled=0) open FROM rt_positions")[0]
+    snap = q("SELECT COALESCE(MAX(exposure),0) mx FROM rt_snapshots")[0]
+    last = q("SELECT exposure FROM rt_snapshots ORDER BY ts DESC LIMIT 1")
+    pnl, edge, fees = pos["pnl"], f["edge"], pos["fees"]
+    inv = pnl + fees - edge
+    L += ["| Mått | Värde |", "| --- | --- |",
+          f"| Fyllnader | {f['n']} (varav {f['imp']} där vi låg först i kön) |",
+          f"| Omsättning | {f['turn']:.0f} $ |",
+          f"| Spreadintäkt | {edge:+.2f} $ |",
+          f"| Förlust/vinst när priset rörde sig | {inv:+.2f} $ |",
+          f"| Avgifter | {-fees:.2f} $ |",
+          f"| **P&L inkl. orealiserat** | **{pnl:+.2f} $** |",
+          f"| Exponering nu / max | {(last[0][0] if last else 0):.0f} $ / {snap['mx']:.0f} $ |",
+          f"| Öppna positioner | {pos['open'] or 0} |", ""]
+    ok = inv >= 0 or abs(inv) < edge
+    L += [f"**Stoppkriterium:** prisrörelseförlusten ({inv:+.2f} $) ska vara mindre än spreadintäkten "
+          f"({edge:+.2f} $). Läge just nu: {'KLARAR' if ok else 'KLARAR INTE'}.", ""]
+
+    # per dag
+    days = {}
+    for r in q("SELECT ts, pnl FROM rt_snapshots ORDER BY ts"):
+        days[_t.strftime("%Y-%m-%d", _t.gmtime(r["ts"]))] = r["pnl"]
+    fd = {r["d"]: r for r in q("SELECT strftime('%Y-%m-%d', ts, 'unixepoch') d, COUNT(*) n, SUM(qty*price) t, "
+                                "SUM(edge) e FROM rt_fills GROUP BY d")}
+    if days:
+        L += ["| Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |",
+              "| --- | --- | --- | --- | --- | --- |"]
+        prev = 0.0
+        for d in sorted(days):
+            r = fd.get(d)
+            L.append(f"| {d} | {r['n'] if r else 0} | {(r['t'] or 0) if r else 0:.0f} | "
+                     f"{(r['e'] or 0) if r else 0:+.2f} | {days[d] - prev:+.2f} | {days[d]:+.2f} |")
+            prev = days[d]
+        L.append("")
+
+    ev = q("SELECT kind, COUNT(*) n FROM rt_events GROUP BY kind ORDER BY n DESC")
+    if ev:
+        L += ["Händelser: " + ", ".join(f"{r['kind']} {r['n']}" for r in ev), ""]
+    halted = q("SELECT value FROM rt_state WHERE key='halted'")
+    if halted and halted[0][0] == "1":
+        L += ["**ROBOTEN ÄR STOPPAD** efter max nedgång från topp. Inga nya bud läggs förrän den nollställs manuellt.", ""]
+
+    # jämförelse med timsimuleringen under samma period
+    if os.path.exists(main_path):
+        try:
+            m = sqlite3.connect(main_path)
+            a = m.execute("SELECT pnl FROM mm_snapshots WHERE strategy='B' AND venue='polymarket' AND ts>=? "
+                          "ORDER BY ts LIMIT 1", (runs["a"],)).fetchone()
+            b = m.execute("SELECT pnl FROM mm_snapshots WHERE strategy='B' AND venue='polymarket' "
+                          "ORDER BY ts DESC LIMIT 1").fetchone()
+            if a and b:
+                L += [f"Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades {b[0] - a[0]:+.2f} $ "
+                      "under samma period.", ""]
+        except sqlite3.Error:
+            pass
+
+    rows = q("SELECT title, cash + pos*COALESCE(mark,0.5) - fees p FROM rt_positions "
+             "WHERE cash != 0 OR pos != 0 ORDER BY p")
+    if rows:
+        L += ["Sämsta marknader:"] + [f"- {r['p']:+.2f} $ {r['title'][:90]}" for r in rows[:5]]
+        L += ["", "Bästa marknader:"] + [f"- {r['p']:+.2f} $ {r['title'][:90]}" for r in rows[::-1][:5] if r["p"] > 0]
+    L += ["", "Papper, inte riktiga pengar. Fyllnad räknas mot riktiga avslut efter 1 s fördröjning."]
+    return "\n".join(L)

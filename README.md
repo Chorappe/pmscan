@@ -100,3 +100,15 @@ Polymarket och Kalshis maker-avgift i de serier som har en.
 Simuleringen blir därför *pessimistisk* när det gäller hur ofta vi blir "överkörda" av nyheter,
 men *optimistisk* på en punkt: vi antar att våra bud inte hade påverkat någon annan. Polymarkets
 likviditetsbelöningar ingår inte.
+
+## Realtidstest på Polymarket (från 21 december)
+
+`python run.py rt --minutes 50` lyssnar på Polymarkets öppna marknadsflöde och simulerar
+market making på papper i upp till 30 marknader (sport, politik och nyheter hoppas över).
+Buden flyttas vid varje ändring i boken och dras tillbaka vid snabba prisrörelser, och spärrarna
+från planen gäller: 10 $ per order, 30 $ per marknad, 500 $ totalt, 20 $ daglig förlustgräns
+och fullt stopp vid 100 $ nedgång från toppen. GitHub kör den ~50 minuter varje timme
+(`.github/workflows/rt.yml`), och resultatet hamnar i `REPORT_RT.md`.
+
+Stoppkriterium efter två veckor: om förlusten när priset rör sig mot oss fortfarande är större
+än spreadintäkten avslutas market making helt.
