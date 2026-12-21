@@ -1,40 +1,40 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-21 15:34 UTC. 5 körningar, 3.4 timmar i drift, 835524 meddelanden, 569 avslut sedda, 113 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-21 16:30 UTC. 6 körningar, 4.3 timmar i drift, 1156694 meddelanden, 836 avslut sedda, 134 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
-| Fyllnader | 113 (varav 95 där vi låg först i kön) |
-| Omsättning | 512 $ |
-| Spreadintäkt | +23.61 $ |
-| Förlust/vinst när priset rörde sig | -25.29 $ |
+| Fyllnader | 134 (varav 114 där vi låg först i kön) |
+| Omsättning | 635 $ |
+| Spreadintäkt | +26.41 $ |
+| Förlust/vinst när priset rörde sig | -46.47 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-1.68 $** |
-| Exponering nu / max | 179 $ / 179 $ |
-| Öppna positioner | 25 |
+| **P&L inkl. orealiserat** | **-20.05 $** |
+| Exponering nu / max | 167 $ / 179 $ |
+| Öppna positioner | 27 |
 
-**Stoppkriterium:** prisrörelseförlusten (-25.29 $) ska vara mindre än spreadintäkten (+23.61 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-46.47 $) ska vara mindre än spreadintäkten (+26.41 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-21 | 113 | 512 | +23.61 | -1.68 | -1.68 |
+| 2026-12-21 | 134 | 635 | +26.41 | -20.05 | -20.05 |
 
-Händelser: DRAGNING 140, ANSLUTEN 5
+Händelser: DRAGNING 211, ANSLUTEN 6, DAGSPAUS 1
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -9.54 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades +13.48 $ under samma period.
 
 Sämsta marknader:
-- -5.79 $ Will Anthropic’s valuation hit __ by December 31? | ↑$2.25T
-- -5.12 $ Lowest temperature in Hong Kong on December 22? | 13°C
-- -1.71 $ Highest temperature in Wellington on December 22? | 16°C
-- -1.06 $ Highest temperature in Helsinki on December 22? | 6°C
-- -1.01 $ Japan GDP growth in Q4 2026 (QoQ Annualized)? | 0.0%–0.8%
+- -13.43 $ Lowest temperature in Hong Kong on December 22? | 13°C
+- -8.27 $ Lowest temperature in Hong Kong on December 22? | 14°C
+- -5.28 $ Will Anthropic’s valuation hit __ by December 31? | ↑$2.25T
+- -2.05 $ Highest temperature in Wellington on December 22? | 16°C
+- -2.01 $ Highest temperature in Helsinki on December 22? | 6°C
 
 Bästa marknader:
-- +4.49 $ Next Claude Opus (5.6+) released by...? | December 23
-- +3.25 $ Next Claude Opus (5.6+) released by...? | December 22
-- +1.49 $ Next Claude Opus (5.6+) released by...? | December 25
-- +1.14 $ Will Jumper launch a token by ___? | December 31, 2026
-- +1.06 $ Lowest temperature in Hong Kong on December 22? | 14°C
+- +6.18 $ Next Claude Opus (5.6+) released by...? | December 23
+- +2.95 $ Next Claude Opus (5.6+) released by...? | December 22
+- +1.41 $ Solana above ___ on December 22? | 60
+- +1.04 $ Will Jumper launch a token by ___? | December 31, 2026
+- +0.96 $ How many Jensen Huang affairs will be reported by December 31? | 5
 
 Papper, inte riktiga pengar. Fyllnad räknas mot riktiga avslut efter 1 s fördröjning.
