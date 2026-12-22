@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-22 14:34
+Uppdaterad 2026-12-22 15:31
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-22 14:28   (836 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-22 15:26   (838 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -13,10 +13,10 @@ ME_ALLA_JA    polymarket     160        8.6%   191.7%      2.05   104/160       
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
-ME_ALLA_JA    kalshi          39     1548      433.19       52  -255.92 -24.9%        25         2.7
+ME_ALLA_JA    kalshi          38     1547      432.89       53  -255.62 -24.9%        25         2.9
 ME_ALLA_JA    polymarket     111     2982      199.73       34   -99.02  -8.8%        14         4.0
 
-Totalt avgjort: P&L -354.94 $ på 2146 $ insatt
+Totalt avgjort: P&L -354.64 $ på 2147 $ insatt
 
 STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
    -104.27 $  ME_ALLA_JA   Chiefs vs. Rams - First Touchdown Scorer  https://polymarket.com/event/nfl-kc-la-2026-12-04-first-td-scorer
@@ -25,23 +25,23 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
     -45.40 $  ME_ALLA_JA   Los Angeles C vs San Antonio: Points Leader  https://kalshi.com/markets/kxnbaptsleader
     -38.72 $  ME_ALLA_JA   Denver vs Las Vegas: Most Receiving Yards  https://kalshi.com/markets/kxnflmostrecyds
 
-17 öppna affärer har passerat stängningstid men väntar på avgörande (541 $). Avräkning körs automatiskt vid varje skanning.
+16 öppna affärer har passerat stängningstid men väntar på avgörande (541 $). Avräkning körs automatiskt vid varje skanning.
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         283  39049     101     0.3%      124      9.59   -10.64    0.11    -1.16      238      265
-A     polymarket     283  37393     235     0.6%      392     13.08   -33.78    0.00   -20.70      408      408
-B     kalshi         283  16442    5487    33.4%    70382   2010.66 -1668.69   43.35   298.63     3041     3613
-B     polymarket     283  16228    4033    24.9%    46055   1878.55 -2903.85    0.00 -1025.30     1953     2824
+A     kalshi         284  39199     101     0.3%      124      9.59    -9.24    0.11     0.23      240      265
+A     polymarket     284  37506     239     0.6%      402     13.58   -37.13    0.00   -23.55      417      417
+B     kalshi         284  16495    5501    33.3%    70514   2013.59 -1641.93   43.35   328.31     2892     3613
+B     polymarket     284  16288    4048    24.9%    46193   1882.63 -2903.71    0.00 -1021.08     1896     2824
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 5640 lagda, 257 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 5660 lagda, 260 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -98.16 $  B polymarket  Donald Trump # Truth Social posts December 8 - December 15, 2026? | 40-59
     -94.03 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
-    -83.29 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
+    -89.00 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
     -78.64 $  B kalshi      New York J vs Arizona: Receptions | Harrison Wallace III: 5+
     -77.88 $  B kalshi      Doak Walker Award Winner | Aiden Flora
 ```
