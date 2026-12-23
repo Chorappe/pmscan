@@ -1,34 +1,34 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-23 02:44 UTC. 37 körningar, 30.1 timmar i drift, 7257345 meddelanden, 9759 avslut sedda, 371 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-23 04:31 UTC. 38 körningar, 31.0 timmar i drift, 7402854 meddelanden, 9880 avslut sedda, 371 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
 | Fyllnader | 371 (varav 293 där vi låg först i kön) |
 | Omsättning | 1897 $ |
 | Spreadintäkt | +62.93 $ |
-| Förlust/vinst när priset rörde sig | -120.39 $ |
+| Förlust/vinst när priset rörde sig | -124.78 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-57.46 $** |
+| **P&L inkl. orealiserat** | **-61.85 $** |
 | Exponering nu / max | 173 $ / 197 $ |
-| Öppna positioner | 33 |
+| Öppna positioner | 30 |
 
-**Stoppkriterium:** prisrörelseförlusten (-120.39 $) ska vara mindre än spreadintäkten (+62.93 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-124.78 $) ska vara mindre än spreadintäkten (+62.93 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-21 | 134 | 635 | +26.41 | -15.91 | -15.91 |
 | 2026-12-22 | 221 | 1208 | +35.19 | -21.29 | -37.20 |
-| 2026-12-23 | 16 | 54 | +1.33 | -20.26 | -57.46 |
+| 2026-12-23 | 16 | 54 | +1.33 | -24.64 | -61.85 |
 
-Händelser: DRAGNING 1374, ANSLUTEN 41, AVGJORD 9, AVBROTT 4, DAGSPAUS 3
+Händelser: DRAGNING 1435, ANSLUTEN 42, AVGJORD 12, AVBROTT 4, DAGSPAUS 3
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades +122.53 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades +83.34 $ under samma period.
 
 Sämsta marknader:
-- -19.43 $ Lowest temperature in Hong Kong on December 22? | 13°C
+- -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
+- -12.61 $ Lowest temperature in Hong Kong on December 22? | 14°C
 - -10.20 $ Highest temperature in Amsterdam on December 22? | 8°C
-- -8.27 $ Lowest temperature in Hong Kong on December 22? | 14°C
 - -8.11 $ Next Claude Opus (5.6+) released by...? | December 23
 - -7.17 $ Will Anthropic’s valuation hit __ by December 31? | ↑$2.25T
 
