@@ -1,6 +1,6 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-24 22:15 UTC. 79 körningar, 63.3 timmar i drift, 13781829 meddelanden, 21683 avslut sedda, 865 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-24 23:18 UTC. 80 körningar, 64.1 timmar i drift, 13923234 meddelanden, 22178 avslut sedda, 865 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
@@ -10,7 +10,7 @@ Period 2026-12-21 11:00 till 2026-12-24 22:15 UTC. 79 körningar, 63.3 timmar i 
 | Förlust/vinst när priset rörde sig | -185.19 $ |
 | Avgifter | -0.00 $ |
 | **P&L inkl. orealiserat** | **-81.97 $** |
-| Exponering nu / max | 166 $ / 197 $ |
+| Exponering nu / max | 180 $ / 197 $ |
 | Öppna positioner | 39 |
 
 **Stoppkriterium:** prisrörelseförlusten (-185.19 $) ska vara mindre än spreadintäkten (+103.21 $). Läge just nu: KLARAR INTE.
@@ -22,9 +22,9 @@ Period 2026-12-21 11:00 till 2026-12-24 22:15 UTC. 79 körningar, 63.3 timmar i 
 | 2026-12-23 | 16 | 54 | +1.33 | -24.64 | -61.85 |
 | 2026-12-24 | 494 | 2446 | +40.29 | -20.13 | -81.97 |
 
-Händelser: DRAGNING 3083, ANSLUTEN 85, AVGJORD 14, AVBROTT 6, DAGSPAUS 4
+Händelser: DRAGNING 3098, ANSLUTEN 86, AVGJORD 14, AVBROTT 6, DAGSPAUS 4
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -130.24 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -133.91 $ under samma period.
 
 Sämsta marknader:
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
