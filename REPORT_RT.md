@@ -1,35 +1,35 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-24 13:32 UTC. 70 körningar, 56.3 timmar i drift, 12611621 meddelanden, 18432 avslut sedda, 693 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-24 14:39 UTC. 71 körningar, 57.1 timmar i drift, 12706710 meddelanden, 18760 avslut sedda, 721 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
-| Fyllnader | 693 (varav 561 där vi låg först i kön) |
-| Omsättning | 3295 $ |
-| Spreadintäkt | +90.06 $ |
-| Förlust/vinst när priset rörde sig | -147.69 $ |
+| Fyllnader | 721 (varav 586 där vi låg först i kön) |
+| Omsättning | 3460 $ |
+| Spreadintäkt | +92.18 $ |
+| Förlust/vinst när priset rörde sig | -150.49 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-57.63 $** |
-| Exponering nu / max | 168 $ / 197 $ |
+| **P&L inkl. orealiserat** | **-58.32 $** |
+| Exponering nu / max | 157 $ / 197 $ |
 | Öppna positioner | 37 |
 
-**Stoppkriterium:** prisrörelseförlusten (-147.69 $) ska vara mindre än spreadintäkten (+90.06 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-150.49 $) ska vara mindre än spreadintäkten (+92.18 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-21 | 134 | 635 | +26.41 | -15.91 | -15.91 |
 | 2026-12-22 | 221 | 1208 | +35.19 | -21.29 | -37.20 |
 | 2026-12-23 | 16 | 54 | +1.33 | -24.64 | -61.85 |
-| 2026-12-24 | 322 | 1397 | +27.13 | +4.22 | -57.63 |
+| 2026-12-24 | 350 | 1562 | +29.25 | +3.53 | -58.32 |
 
-Händelser: DRAGNING 2964, ANSLUTEN 76, AVGJORD 13, AVBROTT 6, DAGSPAUS 3
+Händelser: DRAGNING 2977, ANSLUTEN 77, AVGJORD 13, AVBROTT 6, DAGSPAUS 3
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -41.85 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -41.63 $ under samma period.
 
 Sämsta marknader:
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
-- -12.95 $ Which movie has biggest opening week in 2026? | Avengers: Doomsday
-- -12.67 $ H200 average rental price in December 2026? | Above $5.50
+- -13.06 $ Which movie has biggest opening week in 2026? | Avengers: Doomsday
+- -12.75 $ H200 average rental price in December 2026? | Above $5.50
 - -12.61 $ Lowest temperature in Hong Kong on December 22? | 14°C
 - -11.96 $ Will Jumper launch a token by ___? | December 31, 2026
 
