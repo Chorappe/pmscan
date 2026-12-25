@@ -1,19 +1,19 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-25 14:16
+Uppdaterad 2026-12-25 15:09
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-25 14:11   (994 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-25 15:03   (996 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
-ME_ALLA_JA    kalshi         131       35.1%   183.3%      5.18   109/131          976 min
-ME_ALLA_JA    polymarket     181        8.6%   198.4%      1.86   118/181         1679 min
+ME_ALLA_JA    kalshi         132       35.0%   183.3%      5.54   110/132          959 min
+ME_ALLA_JA    polymarket     181        8.6%   198.4%      1.86   119/181         1705 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
-ME_ALLA_JA    kalshi          47     1906      739.14       66  -256.38 -17.5%        31         3.8
+ME_ALLA_JA    kalshi          48     1989      752.39       66  -256.38 -17.5%        31         3.8
 ME_ALLA_JA    polymarket     115     2999      205.48       37   -97.62  -8.4%        14         4.3
 
 Totalt avgjort: P&L -354.00 $ på 2619 $ insatt
@@ -29,14 +29,14 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         362  50551     115     0.2%      137     10.82   -10.78    0.11    -0.08      263      265
-A     polymarket     362  46935     332     0.7%      581     20.52   -86.53    0.00   -66.01      463      487
-B     kalshi         362  20921    6753    32.3%    83808   2424.96 -2194.51   45.35   185.11     2955     3613
-B     polymarket     362  20816    4918    23.6%    55114   2216.81 -3497.42    0.00 -1280.61     2193     2824
+A     kalshi         363  50701     115     0.2%      137     10.82   -10.85    0.11    -0.15      263      265
+A     polymarket     363  47066     334     0.7%      586     20.67   -85.55    0.00   -64.88      469      487
+B     kalshi         363  20978    6761    32.2%    83874   2427.23 -2207.72   45.35   174.16     2999     3613
+B     polymarket     363  20872    4930    23.6%    55219   2221.42 -3456.47    0.00 -1235.05     2162     2824
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 7220 lagda, 353 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 7240 lagda, 354 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
     -98.16 $  B polymarket  Donald Trump # Truth Social posts December 8 - December 15, 2026? | 40-59
