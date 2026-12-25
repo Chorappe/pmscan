@@ -23,11 +23,11 @@ Period 2026-12-21 11:00 till 2026-12-25 02:41 UTC. 83 körningar, 66.5 timmar i 
 | 2026-12-24 | 494 | 2446 | +40.29 | -20.13 | -81.97 |
 | 2026-12-25 | 25 | 133 | +3.46 | -13.41 | -95.38 |
 
-Händelser: DRAGNING 3128, ANSLUTEN 89, AVGJORD 14, AVBROTT 6, DAGSPAUS 4, STOPPAD 2, STOPP 1
+Händelser: DRAGNING 3128, ANSLUTEN 89, AVGJORD 14, AVBROTT 6, DAGSPAUS 4, STOPPAD 3, STOPP 1
 
 **ROBOTEN ÄR STOPPAD** efter max nedgång från topp. Inga nya bud läggs förrän den nollställs manuellt.
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -25.76 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -41.63 $ under samma period.
 
 Sämsta marknader:
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
