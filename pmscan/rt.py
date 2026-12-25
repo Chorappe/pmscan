@@ -522,7 +522,10 @@ def run(cfg: dict, minutes: float) -> None:
     start = time.time()
     engine = Engine(db, cfg)
     if engine.halted:
+        # Inga nya bud, men öppna positioner avräknas fortfarande när marknaderna avgörs
+        settle_closed(http, db, set(), start)
         engine.event(start, "STOPPAD", None, "roboten är stoppad efter nedgång; nollställ rt_state.halted manuellt")
+        engine.snapshot(time.time())
         db.commit()
         return
     universe = select_universe(http, cfg, db, start)
