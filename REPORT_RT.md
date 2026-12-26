@@ -1,19 +1,19 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-26 19:17 UTC. 117 körningar, 93.1 timmar i drift, 19113335 meddelanden, 29735 avslut sedda, 974 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-26 20:16 UTC. 118 körningar, 93.9 timmar i drift, 19259991 meddelanden, 29896 avslut sedda, 974 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
 | Fyllnader | 974 (varav 787 där vi låg först i kön) |
 | Omsättning | 5073 $ |
 | Spreadintäkt | +115.32 $ |
-| Förlust/vinst när priset rörde sig | -249.49 $ |
+| Förlust/vinst när priset rörde sig | -249.54 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-134.17 $** |
-| Exponering nu / max | 150 $ / 200 $ |
-| Öppna positioner | 39 |
+| **P&L inkl. orealiserat** | **-134.22 $** |
+| Exponering nu / max | 160 $ / 200 $ |
+| Öppna positioner | 38 |
 
-**Stoppkriterium:** prisrörelseförlusten (-249.49 $) ska vara mindre än spreadintäkten (+115.32 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-249.54 $) ska vara mindre än spreadintäkten (+115.32 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
@@ -22,11 +22,11 @@ Period 2026-12-21 11:00 till 2026-12-26 19:17 UTC. 117 körningar, 93.1 timmar i
 | 2026-12-23 | 16 | 54 | +1.33 | -24.64 | -61.85 |
 | 2026-12-24 | 494 | 2446 | +40.29 | -20.13 | -81.97 |
 | 2026-12-25 | 25 | 133 | +3.46 | -30.71 | -112.68 |
-| 2026-12-26 | 84 | 598 | +8.65 | -21.49 | -134.17 |
+| 2026-12-26 | 84 | 598 | +8.65 | -21.54 | -134.22 |
 
-Händelser: DRAGNING 3547, ANSLUTEN 123, AVGJORD 15, STOPPAD 8, DAGSPAUS 6, AVBROTT 6, STOPP 1, NOLLSTÄLLD 1
+Händelser: DRAGNING 3577, ANSLUTEN 124, AVGJORD 16, STOPPAD 8, DAGSPAUS 6, AVBROTT 6, STOPP 1, NOLLSTÄLLD 1
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -294.64 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -287.31 $ under samma period.
 
 Sämsta marknader:
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
