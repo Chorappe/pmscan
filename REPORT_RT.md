@@ -1,6 +1,6 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-27 05:29 UTC. 127 körningar, 101.0 timmar i drift, 20066895 meddelanden, 31793 avslut sedda, 977 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-27 06:24 UTC. 128 körningar, 101.7 timmar i drift, 20169450 meddelanden, 32316 avslut sedda, 977 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
@@ -25,9 +25,9 @@ Period 2026-12-21 11:00 till 2026-12-27 05:29 UTC. 127 körningar, 101.0 timmar 
 | 2026-12-26 | 84 | 598 | +8.65 | -21.54 | -134.22 |
 | 2026-12-27 | 3 | 4 | +0.20 | -20.11 | -154.34 |
 
-Händelser: DRAGNING 3732, ANSLUTEN 133, AVGJORD 18, STOPPAD 8, DAGSPAUS 7, AVBROTT 6, STOPP 1, NOLLSTÄLLD 1
+Händelser: DRAGNING 3782, ANSLUTEN 134, AVGJORD 18, STOPPAD 8, DAGSPAUS 7, AVBROTT 6, STOPP 1, NOLLSTÄLLD 1
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -361.38 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -339.43 $ under samma period.
 
 Sämsta marknader:
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
