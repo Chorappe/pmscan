@@ -1,19 +1,19 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-28 04:38 UTC. 150 körningar, 119.0 timmar i drift, 22989609 meddelanden, 37002 avslut sedda, 1066 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-28 05:46 UTC. 151 körningar, 119.8 timmar i drift, 23164781 meddelanden, 37122 avslut sedda, 1073 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
-| Fyllnader | 1066 (varav 871 där vi låg först i kön) |
-| Omsättning | 5572 $ |
-| Spreadintäkt | +120.26 $ |
-| Förlust/vinst när priset rörde sig | -275.48 $ |
+| Fyllnader | 1073 (varav 876 där vi låg först i kön) |
+| Omsättning | 5657 $ |
+| Spreadintäkt | +120.58 $ |
+| Förlust/vinst när priset rörde sig | -272.62 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-155.22 $** |
-| Exponering nu / max | 130 $ / 200 $ |
+| **P&L inkl. orealiserat** | **-152.04 $** |
+| Exponering nu / max | 140 $ / 200 $ |
 | Öppna positioner | 41 |
 
-**Stoppkriterium:** prisrörelseförlusten (-275.48 $) ska vara mindre än spreadintäkten (+120.26 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-272.62 $) ska vara mindre än spreadintäkten (+120.58 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
@@ -24,17 +24,17 @@ Period 2026-12-21 11:00 till 2026-12-28 04:38 UTC. 150 körningar, 119.0 timmar 
 | 2026-12-25 | 25 | 133 | +3.46 | -30.71 | -112.68 |
 | 2026-12-26 | 84 | 598 | +8.65 | -21.54 | -134.22 |
 | 2026-12-27 | 3 | 4 | +0.20 | -20.11 | -154.34 |
-| 2026-12-28 | 89 | 495 | +4.74 | -0.89 | -155.22 |
+| 2026-12-28 | 96 | 579 | +5.05 | +2.30 | -152.04 |
 
-Händelser: DRAGNING 4244, ANSLUTEN 157, AVGJORD 18, STOPPAD 8, DAGSPAUS 7, AVBROTT 7, STOPP 1, NOLLSTÄLLD 1
+Händelser: DRAGNING 4245, ANSLUTEN 158, AVGJORD 18, STOPPAD 8, DAGSPAUS 7, AVBROTT 7, STOPP 1, NOLLSTÄLLD 1
 
 Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -228.41 $ under samma period.
 
 Sämsta marknader:
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
-- -16.60 $ H200 average rental price in December 2026? | Above $5.50
+- -16.58 $ H200 average rental price in December 2026? | Above $5.50
 - -14.72 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $120M+
-- -13.78 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $130M+
+- -13.70 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $130M+
 - -13.12 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $140M+
 
 Bästa marknader:
