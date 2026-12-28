@@ -1,6 +1,6 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-28 22:18 UTC. 167 körningar, 132.3 timmar i drift, 25621191 meddelanden, 41913 avslut sedda, 1185 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-28 23:18 UTC. 168 körningar, 133.1 timmar i drift, 25805220 meddelanden, 42357 avslut sedda, 1185 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
@@ -26,9 +26,9 @@ Period 2026-12-21 11:00 till 2026-12-28 22:18 UTC. 167 körningar, 132.3 timmar 
 | 2026-12-27 | 3 | 4 | +0.20 | -20.11 | -154.34 |
 | 2026-12-28 | 208 | 1357 | +12.48 | -23.37 | -177.70 |
 
-Händelser: DRAGNING 4425, ANSLUTEN 177, AVGJORD 19, AVBROTT 10, STOPPAD 8, DAGSPAUS 8, STOPP 1, NOLLSTÄLLD 1
+Händelser: DRAGNING 4431, ANSLUTEN 178, AVGJORD 19, AVBROTT 10, STOPPAD 8, DAGSPAUS 8, STOPP 1, NOLLSTÄLLD 1
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -294.58 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -350.82 $ under samma period.
 
 Sämsta marknader:
 - -28.29 $ H200 average rental price in December 2026? | Above $5.50
