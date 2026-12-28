@@ -1,6 +1,6 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-28 15:34 UTC. 160 körningar, 126.8 timmar i drift, 24568838 meddelanden, 40212 avslut sedda, 1185 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-28 16:28 UTC. 161 körningar, 127.6 timmar i drift, 24781380 meddelanden, 40653 avslut sedda, 1185 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
@@ -10,7 +10,7 @@ Period 2026-12-21 11:00 till 2026-12-28 15:34 UTC. 160 körningar, 126.8 timmar 
 | Förlust/vinst när priset rörde sig | -305.71 $ |
 | Avgifter | -0.00 $ |
 | **P&L inkl. orealiserat** | **-177.70 $** |
-| Exponering nu / max | 94 $ / 200 $ |
+| Exponering nu / max | 92 $ / 200 $ |
 | Öppna positioner | 43 |
 
 **Stoppkriterium:** prisrörelseförlusten (-305.71 $) ska vara mindre än spreadintäkten (+128.01 $). Läge just nu: KLARAR INTE.
@@ -26,9 +26,9 @@ Period 2026-12-21 11:00 till 2026-12-28 15:34 UTC. 160 körningar, 126.8 timmar 
 | 2026-12-27 | 3 | 4 | +0.20 | -20.11 | -154.34 |
 | 2026-12-28 | 208 | 1357 | +12.48 | -23.37 | -177.70 |
 
-Händelser: DRAGNING 4379, ANSLUTEN 170, AVGJORD 19, AVBROTT 10, STOPPAD 8, DAGSPAUS 8, STOPP 1, NOLLSTÄLLD 1
+Händelser: DRAGNING 4408, ANSLUTEN 171, AVGJORD 19, AVBROTT 10, STOPPAD 8, DAGSPAUS 8, STOPP 1, NOLLSTÄLLD 1
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -467.32 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -285.87 $ under samma period.
 
 Sämsta marknader:
 - -28.29 $ H200 average rental price in December 2026? | Above $5.50
