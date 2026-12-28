@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-28 10:35
+Uppdaterad 2026-12-28 11:32
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-28 10:30   (1172 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-28 11:26   (1174 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -29,18 +29,18 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         451  63495     126     0.2%      154     11.71   -11.52    0.11     0.07      281      282
-A     polymarket     451  58361     439     0.8%      762     27.00  -123.59    0.00   -96.59      595      648
-B     kalshi         451  25990    8012    30.8%    96307   2772.23 -2250.93   59.79   461.50     3344     3613
-B     polymarket     451  25956    5996    23.1%    67568   2609.52 -4100.10    0.00 -1490.57     2602     2895
+A     kalshi         452  63638     126     0.2%      154     11.71   -11.65    0.11    -0.06      281      282
+A     polymarket     452  58485     439     0.8%      762     27.00  -115.51    0.00   -88.51      603      648
+B     kalshi         452  26046    8025    30.8%    96376   2773.85 -2244.29   59.79   469.76     3333     3613
+B     polymarket     452  26012    6016    23.1%    67819   2614.74 -4167.94    0.00 -1553.20     2579     2895
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 9000 lagda, 451 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 9020 lagda, 451 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
+    -98.70 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
     -98.16 $  B polymarket  Donald Trump # Truth Social posts December 8 - December 15, 2026? | 40-59
-    -96.76 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
     -94.03 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
     -89.78 $  B kalshi      Mr. Irrelevant · Rotten Tomatoes score | Above 85
     -81.58 $  B polymarket  "The Hunger Games: Sunrise on the Reaping" total domestic gross by December 31? | 320-340M
