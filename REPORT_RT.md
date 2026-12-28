@@ -1,19 +1,19 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-28 00:12 UTC. 146 körningar, 115.9 timmar i drift, 22347212 meddelanden, 35790 avslut sedda, 986 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-28 01:29 UTC. 147 körningar, 116.6 timmar i drift, 22472076 meddelanden, 36019 avslut sedda, 1007 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
-| Fyllnader | 986 (varav 798 där vi låg först i kön) |
-| Omsättning | 5141 $ |
-| Spreadintäkt | +115.64 $ |
-| Förlust/vinst när priset rörde sig | -267.79 $ |
+| Fyllnader | 1007 (varav 818 där vi låg först i kön) |
+| Omsättning | 5220 $ |
+| Spreadintäkt | +115.67 $ |
+| Förlust/vinst när priset rörde sig | -269.63 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-152.15 $** |
-| Exponering nu / max | 125 $ / 200 $ |
+| **P&L inkl. orealiserat** | **-153.96 $** |
+| Exponering nu / max | 94 $ / 200 $ |
 | Öppna positioner | 38 |
 
-**Stoppkriterium:** prisrörelseförlusten (-267.79 $) ska vara mindre än spreadintäkten (+115.64 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-269.63 $) ska vara mindre än spreadintäkten (+115.67 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
@@ -24,24 +24,24 @@ Period 2026-12-21 11:00 till 2026-12-28 00:12 UTC. 146 körningar, 115.9 timmar 
 | 2026-12-25 | 25 | 133 | +3.46 | -30.71 | -112.68 |
 | 2026-12-26 | 84 | 598 | +8.65 | -21.54 | -134.22 |
 | 2026-12-27 | 3 | 4 | +0.20 | -20.11 | -154.34 |
-| 2026-12-28 | 9 | 63 | +0.12 | +2.19 | -152.15 |
+| 2026-12-28 | 30 | 142 | +0.15 | +0.37 | -153.96 |
 
-Händelser: DRAGNING 4223, ANSLUTEN 153, AVGJORD 18, STOPPAD 8, DAGSPAUS 7, AVBROTT 7, STOPP 1, NOLLSTÄLLD 1
+Händelser: DRAGNING 4225, ANSLUTEN 154, AVGJORD 18, STOPPAD 8, DAGSPAUS 7, AVBROTT 7, STOPP 1, NOLLSTÄLLD 1
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -226.47 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -217.27 $ under samma period.
 
 Sämsta marknader:
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
-- -15.17 $ H200 average rental price in December 2026? | Above $5.50
-- -14.45 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $120M+
-- -13.23 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $130M+
+- -14.53 $ H200 average rental price in December 2026? | Above $5.50
+- -14.46 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $120M+
+- -13.36 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $130M+
 - -13.01 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $140M+
 
 Bästa marknader:
 - +19.02 $ Highest temperature in Munich on December 23? | 6°C
 - +11.64 $ Next Claude Opus (5.6+) released by...? | December 24
 - +9.91 $ B300 average rental price in December 2026? | Above $10.50
-- +7.83 $ "The Hunger Games: Sunrise on the Reaping" total domestic gross by December 31? | 320-340M
+- +7.89 $ "The Hunger Games: Sunrise on the Reaping" total domestic gross by December 31? | 320-340M
 - +7.77 $ Next Claude Opus (5.6+) released by...? | December 25
 
 Papper, inte riktiga pengar. Fyllnad räknas mot riktiga avslut efter 1 s fördröjning.
