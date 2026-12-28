@@ -1,22 +1,22 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-28 03:47
+Uppdaterad 2026-12-28 04:59
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-28 03:42   (1160 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-28 04:53   (1162 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
 ME_ALLA_JA    kalshi         139       34.8%   183.0%      4.99   116/139          943 min
-ME_ALLA_JA    polymarket     188        8.6%   203.5%      1.78   123/188         1931 min
+ME_ALLA_JA    polymarket     190        8.6%   203.5%      1.75   123/190         1837 min
   livslängd = tid mellan första och sista skanning där möjligheten fanns. 0 min = sågs bara en gång (troligen borta innan du hinner agera).
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
-ME_ALLA_JA    kalshi          43     1895      720.65       77  -216.74 -12.3%        34         3.5
+ME_ALLA_JA    kalshi          42     1872      713.09       78  -209.18 -11.8%        34         3.5
 ME_ALLA_JA    polymarket     114     2993      204.31       38   -96.45  -8.3%        14         4.3
 
-Totalt avgjort: P&L -313.19 $ på 2917 $ insatt
+Totalt avgjort: P&L -305.63 $ på 2940 $ insatt
 
 STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
    -104.27 $  ME_ALLA_JA   Chiefs vs. Rams - First Touchdown Scorer  https://polymarket.com/event/nfl-kc-la-2026-12-04-first-td-scorer
@@ -25,18 +25,18 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
     -45.40 $  ME_ALLA_JA   Los Angeles C vs San Antonio: Points Leader  https://kalshi.com/markets/kxnbaptsleader
     -42.81 $  ME_ALLA_JA   #2 Global Netflix Movie this week?  https://kalshi.com/markets/kxnetflixrankmovieglobal2
 
-4 öppna affärer har passerat stängningstid men väntar på avgörande (123 $). Avräkning körs automatiskt vid varje skanning.
+5 öppna affärer har passerat stängningstid men väntar på avgörande (126 $). Avräkning körs automatiskt vid varje skanning.
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         445  62637     126     0.2%      154     11.71   -11.17    0.11     0.42      282      282
-A     polymarket     445  57610     435     0.8%      752     26.72  -119.38    0.00   -92.67      628      648
-B     kalshi         445  25650    7929    30.9%    95472   2754.32 -2297.07   58.29   398.96     3188     3613
-B     polymarket     445  25616    5898    23.0%    66417   2581.84 -3955.03    0.00 -1373.19     2760     2824
+A     kalshi         446  62780     126     0.2%      154     11.71   -11.35    0.11     0.25      282      282
+A     polymarket     446  57736     435     0.8%      752     26.72  -121.46    0.00   -94.74      626      648
+B     kalshi         446  25708    7946    30.9%    95685   2759.18 -2293.00   58.82   407.36     3254     3613
+B     polymarket     446  25675    5915    23.0%    66608   2587.82 -3987.58    0.00 -1399.76     2737     2824
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 8880 lagda, 447 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 8900 lagda, 447 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
    -106.47 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
