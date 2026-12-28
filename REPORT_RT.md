@@ -1,19 +1,19 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-28 11:33 UTC. 156 körningar, 123.7 timmar i drift, 23905667 meddelanden, 38819 avslut sedda, 1185 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-28 12:28 UTC. 157 körningar, 124.5 timmar i drift, 24032474 meddelanden, 39048 avslut sedda, 1185 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
 | Fyllnader | 1185 (varav 968 där vi låg först i kön) |
 | Omsättning | 6434 $ |
 | Spreadintäkt | +128.01 $ |
-| Förlust/vinst när priset rörde sig | -305.74 $ |
+| Förlust/vinst när priset rörde sig | -305.71 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-177.73 $** |
-| Exponering nu / max | 100 $ / 200 $ |
-| Öppna positioner | 44 |
+| **P&L inkl. orealiserat** | **-177.70 $** |
+| Exponering nu / max | 95 $ / 200 $ |
+| Öppna positioner | 43 |
 
-**Stoppkriterium:** prisrörelseförlusten (-305.74 $) ska vara mindre än spreadintäkten (+128.01 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-305.71 $) ska vara mindre än spreadintäkten (+128.01 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
@@ -24,11 +24,11 @@ Period 2026-12-21 11:00 till 2026-12-28 11:33 UTC. 156 körningar, 123.7 timmar 
 | 2026-12-25 | 25 | 133 | +3.46 | -30.71 | -112.68 |
 | 2026-12-26 | 84 | 598 | +8.65 | -21.54 | -134.22 |
 | 2026-12-27 | 3 | 4 | +0.20 | -20.11 | -154.34 |
-| 2026-12-28 | 208 | 1357 | +12.48 | -23.39 | -177.73 |
+| 2026-12-28 | 208 | 1357 | +12.48 | -23.37 | -177.70 |
 
-Händelser: DRAGNING 4300, ANSLUTEN 164, AVGJORD 18, STOPPAD 8, DAGSPAUS 8, AVBROTT 8, STOPP 1, NOLLSTÄLLD 1
+Händelser: DRAGNING 4313, ANSLUTEN 166, AVGJORD 19, AVBROTT 9, STOPPAD 8, DAGSPAUS 8, STOPP 1, NOLLSTÄLLD 1
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -345.79 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -408.43 $ under samma period.
 
 Sämsta marknader:
 - -28.29 $ H200 average rental price in December 2026? | Above $5.50
