@@ -7,13 +7,13 @@ Period 2026-12-21 11:00 till 2026-12-29 04:42 UTC. 171 körningar, 135.5 timmar 
 | Fyllnader | 1299 (varav 1060 där vi låg först i kön) |
 | Omsättning | 6832 $ |
 | Spreadintäkt | +138.88 $ |
-| Förlust/vinst när priset rörde sig | -334.73 $ |
+| Förlust/vinst när priset rörde sig | -335.01 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-195.85 $** |
-| Exponering nu / max | 186 $ / 200 $ |
-| Öppna positioner | 43 |
+| **P&L inkl. orealiserat** | **-196.13 $** |
+| Exponering nu / max | 185 $ / 200 $ |
+| Öppna positioner | 42 |
 
-**Stoppkriterium:** prisrörelseförlusten (-334.73 $) ska vara mindre än spreadintäkten (+138.88 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-335.01 $) ska vara mindre än spreadintäkten (+138.88 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
@@ -25,13 +25,13 @@ Period 2026-12-21 11:00 till 2026-12-29 04:42 UTC. 171 körningar, 135.5 timmar 
 | 2026-12-26 | 84 | 598 | +8.65 | -21.54 | -134.22 |
 | 2026-12-27 | 3 | 4 | +0.20 | -20.11 | -154.34 |
 | 2026-12-28 | 208 | 1357 | +12.48 | -23.37 | -177.70 |
-| 2026-12-29 | 114 | 399 | +10.87 | -18.15 | -195.85 |
+| 2026-12-29 | 114 | 399 | +10.87 | -18.43 | -196.13 |
 
-Händelser: DRAGNING 4538, ANSLUTEN 181, AVGJORD 23, STOPPAD 17, AVBROTT 10, DAGSPAUS 8, STOPP 2, NOLLSTÄLLD 1
+Händelser: DRAGNING 4538, ANSLUTEN 181, AVGJORD 24, STOPPAD 18, AVBROTT 10, DAGSPAUS 8, STOPP 2, NOLLSTÄLLD 1
 
 **ROBOTEN ÄR STOPPAD** efter max nedgång från topp. Inga nya bud läggs förrän den nollställs manuellt.
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -303.30 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -306.27 $ under samma period.
 
 Sämsta marknader:
 - -30.21 $ H200 average rental price in December 2026? | Above $5.50
