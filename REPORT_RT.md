@@ -1,19 +1,19 @@
 # Realtidstest Polymarket (papper)
 
-Period 2026-12-21 11:00 till 2026-12-29 01:54 UTC. 170 körningar, 134.7 timmar i drift, 26602388 meddelanden, 44195 avslut sedda, 1281 fyllnader.
+Period 2026-12-21 11:00 till 2026-12-29 04:42 UTC. 171 körningar, 135.5 timmar i drift, 27164229 meddelanden, 44600 avslut sedda, 1299 fyllnader.
 
 | Mått | Värde |
 | --- | --- |
-| Fyllnader | 1281 (varav 1043 där vi låg först i kön) |
-| Omsättning | 6788 $ |
-| Spreadintäkt | +138.30 $ |
-| Förlust/vinst när priset rörde sig | -327.63 $ |
+| Fyllnader | 1299 (varav 1060 där vi låg först i kön) |
+| Omsättning | 6832 $ |
+| Spreadintäkt | +138.88 $ |
+| Förlust/vinst när priset rörde sig | -334.73 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-189.33 $** |
-| Exponering nu / max | 127 $ / 200 $ |
-| Öppna positioner | 42 |
+| **P&L inkl. orealiserat** | **-195.85 $** |
+| Exponering nu / max | 113 $ / 200 $ |
+| Öppna positioner | 43 |
 
-**Stoppkriterium:** prisrörelseförlusten (-327.63 $) ska vara mindre än spreadintäkten (+138.30 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-334.73 $) ska vara mindre än spreadintäkten (+138.88 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
@@ -25,16 +25,18 @@ Period 2026-12-21 11:00 till 2026-12-29 01:54 UTC. 170 körningar, 134.7 timmar 
 | 2026-12-26 | 84 | 598 | +8.65 | -21.54 | -134.22 |
 | 2026-12-27 | 3 | 4 | +0.20 | -20.11 | -154.34 |
 | 2026-12-28 | 208 | 1357 | +12.48 | -23.37 | -177.70 |
-| 2026-12-29 | 96 | 354 | +10.29 | -11.63 | -189.33 |
+| 2026-12-29 | 114 | 399 | +10.87 | -18.15 | -195.85 |
 
-Händelser: DRAGNING 4497, ANSLUTEN 180, AVGJORD 23, AVBROTT 10, STOPPAD 8, DAGSPAUS 8, STOPP 1, NOLLSTÄLLD 1
+Händelser: DRAGNING 4538, ANSLUTEN 181, AVGJORD 23, AVBROTT 10, STOPPAD 8, DAGSPAUS 8, STOPP 2, NOLLSTÄLLD 1
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -361.69 $ under samma period.
+**ROBOTEN ÄR STOPPAD** efter max nedgång från topp. Inga nya bud läggs förrän den nollställs manuellt.
+
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -169.36 $ under samma period.
 
 Sämsta marknader:
-- -30.78 $ H200 average rental price in December 2026? | Above $5.50
+- -30.21 $ H200 average rental price in December 2026? | Above $5.50
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
-- -15.98 $ Will Anthropic’s valuation hit __ by December 31? | ↑$2.25T
+- -15.57 $ Will Anthropic’s valuation hit __ by December 31? | ↑$2.25T
 - -14.87 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $120M+
 - -13.95 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $130M+
 
