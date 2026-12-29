@@ -175,7 +175,13 @@ class Engine:
         return self.db.execute(q, ids).fetchone()[0]
 
     def total_exposure(self) -> float:
-        return sum(m.exposure() for m in self.mkts.values())
+        """Exponering i bevakade marknader + lager i marknader som inte bevakas just nu."""
+        ids = list(self.mkts)
+        q = ("SELECT COALESCE(SUM(CASE WHEN pos>0 THEN pos*COALESCE(mark,0.5) "
+             "ELSE -pos*(1-COALESCE(mark,0.5)) END),0) FROM rt_positions WHERE settled=0")
+        if ids:
+            q += " AND market_id NOT IN (%s)" % ",".join("?" * len(ids))
+        return sum(m.exposure() for m in self.mkts.values()) + self.db.execute(q, ids).fetchone()[0]
 
     def check_risk(self, now: float) -> None:
         day = time.strftime("%Y-%m-%d", time.gmtime(now))
