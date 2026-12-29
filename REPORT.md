@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-29 21:52
+Uppdaterad 2026-12-29 22:28
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-29 21:46   (1242 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-29 22:22   (1244 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -14,9 +14,9 @@ ME_ALLA_JA    polymarket     198        8.8%   208.7%      1.83   131/198       
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
 ME_ALLA_JA    kalshi          48     2452     2449.96       85  -354.51 -17.9%        38         3.8
-ME_ALLA_JA    polymarket     115     2998      207.24       40   -96.88  -8.3%        15         4.6
+ME_ALLA_JA    polymarket     114     2992      206.98       41   -96.62  -8.2%        15         4.6
 
-Totalt avgjort: P&L -451.39 $ på 3149 $ insatt
+Totalt avgjort: P&L -451.13 $ på 3155 $ insatt
 
 STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
    -106.77 $  ME_ALLA_JA   Top Global Netflix Show this week?  https://kalshi.com/markets/kxnetflixrankshowglobal
@@ -29,19 +29,19 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         486  68537     132     0.2%      159     11.93   -13.11    0.11    -1.29      293      293
-A     polymarket     486  62669     475     0.8%      824     28.80  -152.90    0.00  -124.09      542      648
-B     kalshi         486  27949    8565    30.6%   102102   2936.91 -2214.21   65.86   656.84     2917     3613
-B     polymarket     486  28000    6485    23.2%    72941   2756.34 -4285.25    0.00 -1528.91     2732     2895
+A     kalshi         487  68679     132     0.2%      159     11.93   -13.13    0.11    -1.31      293      293
+A     polymarket     487  62805     475     0.8%      824     28.80  -152.23    0.00  -123.43      449      648
+B     kalshi         487  28007    8577    30.6%   102248   2939.77 -2203.31   66.24   670.23     2920     3613
+B     polymarket     487  28059    6495    23.1%    73086   2761.43 -4319.63    0.00 -1558.20     2743     2895
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 9700 lagda, 479 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 9720 lagda, 479 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
    -114.81 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
     -98.16 $  B polymarket  Donald Trump # Truth Social posts December 8 - December 15, 2026? | 40-59
     -94.03 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
     -92.93 $  B kalshi      Mr. Irrelevant · Rotten Tomatoes score | Above 85
-    -88.18 $  B polymarket  GPU rental prices (H200) end of December 2026? | $6.50+
+    -86.03 $  B polymarket  GPU rental prices (H200) end of December 2026? | $6.50+
 ```
