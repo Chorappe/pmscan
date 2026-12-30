@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2026-12-30 17:32
+Uppdaterad 2026-12-30 18:23
 
 ```
-PERIOD  2026-12-03 13:38  ->  2026-12-30 17:26   (1286 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2026-12-30 18:17   (1288 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -13,10 +13,10 @@ ME_ALLA_JA    polymarket     205        9.2%   208.7%      1.86   137/205       
 
 PAPPERSAFFÄRER
 strategi      plats        öppna   låst $ förv. vinst avgjorda    P&L $    ROI förluster snitt dagar
-ME_ALLA_JA    kalshi          53     2580     2448.50       88  -479.99 -22.8%        41         3.9
+ME_ALLA_JA    kalshi          51     2462     2366.93       90  -598.42 -26.9%        43         3.9
 ME_ALLA_JA    polymarket     115     2999      207.46       41   -96.62  -8.2%        15         4.6
 
-Totalt avgjort: P&L -576.61 $ på 3280 $ insatt
+Totalt avgjort: P&L -695.04 $ på 3399 $ insatt
 
 STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
    -106.77 $  ME_ALLA_JA   Top Global Netflix Show this week?  https://kalshi.com/markets/kxnetflixrankshowglobal
@@ -25,23 +25,23 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
     -90.97 $  ME_ALLA_JA   Philadelphia vs Sacramento: Points Leader  https://kalshi.com/markets/kxnbaptsleader
     -75.03 $  ME_ALLA_JA   Top Global Netflix Movie this week?  https://kalshi.com/markets/kxnetflixrankmovieglobal
 
-5 öppna affärer har passerat stängningstid men väntar på avgörande (235 $). Avräkning körs automatiskt vid varje skanning.
+3 öppna affärer har passerat stängningstid men väntar på avgörande (116 $). Avräkning körs automatiskt vid varje skanning.
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         508  71737     136     0.2%      164     12.29   -13.66    0.11    -1.48      300      301
-A     polymarket     508  65649     500     0.8%      861     29.87  -144.08    0.00  -114.22      422      648
-B     kalshi         508  29210    8868    30.4%   104975   3015.42 -2339.08   68.29   608.05     3072     3613
-B     polymarket     508  29279    6764    23.1%    75753   2867.44 -4461.02    0.00 -1593.58     2462     2895
+A     kalshi         509  71880     136     0.2%      164     12.29   -14.04    0.11    -1.86      300      301
+A     polymarket     509  65789     500     0.8%      861     29.87  -141.16    0.00  -111.29      422      648
+B     kalshi         509  29267    8882    30.3%   105123   3017.69 -2365.68   68.29   583.73     3052     3613
+B     polymarket     509  29336    6772    23.1%    75824   2870.38 -4492.29    0.00 -1621.91     2446     2895
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 10140 lagda, 503 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 10160 lagda, 503 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
-   -106.47 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
+   -107.44 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
     -98.16 $  B polymarket  Donald Trump # Truth Social posts December 8 - December 15, 2026? | 40-59
     -94.03 $  B kalshi      Dune: Part Three: Rotten Tomatoes score | Above 75
     -92.93 $  B kalshi      Mr. Irrelevant · Rotten Tomatoes score | Above 85
-    -88.64 $  B polymarket  GPU rental prices (H200) end of December 2026? | $6.50+
+    -88.80 $  B polymarket  GPU rental prices (H200) end of December 2026? | $6.50+
 ```
