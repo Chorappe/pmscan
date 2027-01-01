@@ -28,12 +28,13 @@ Period 2026-12-21 11:00 till 2026-12-29 04:42 UTC. 171 körningar, 135.5 timmar 
 | 2026-12-29 | 114 | 399 | +10.87 | -18.43 | -196.13 |
 | 2026-12-30 | 0 | 0 | +0.00 | +7.46 | -188.67 |
 | 2026-12-31 | 0 | 0 | +0.00 | -21.13 | -209.79 |
+| 2027-01-01 | 0 | 0 | +0.00 | +0.00 | -209.79 |
 
-Händelser: DRAGNING 4538, ANSLUTEN 181, STOPPAD 74, AVGJORD 33, AVBROTT 10, DAGSPAUS 8, STOPP 2, NOLLSTÄLLD 1
+Händelser: DRAGNING 4538, ANSLUTEN 181, STOPPAD 75, AVGJORD 33, AVBROTT 10, DAGSPAUS 8, STOPP 2, NOLLSTÄLLD 1
 
 **ROBOTEN ÄR STOPPAD** efter max nedgång från topp. Inga nya bud läggs förrän den nollställs manuellt.
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -547.52 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -597.01 $ under samma period.
 
 Sämsta marknader:
 - -30.21 $ H200 average rental price in December 2026? | Above $5.50
