@@ -7,13 +7,13 @@ Period 2026-12-21 11:00 till 2026-12-29 04:42 UTC. 171 körningar, 135.5 timmar 
 | Fyllnader | 1299 (varav 1060 där vi låg först i kön) |
 | Omsättning | 6832 $ |
 | Spreadintäkt | +138.88 $ |
-| Förlust/vinst när priset rörde sig | -329.14 $ |
+| Förlust/vinst när priset rörde sig | -330.03 $ |
 | Avgifter | -0.00 $ |
-| **P&L inkl. orealiserat** | **-190.26 $** |
-| Exponering nu / max | 140 $ / 200 $ |
-| Öppna positioner | 29 |
+| **P&L inkl. orealiserat** | **-191.16 $** |
+| Exponering nu / max | 107 $ / 200 $ |
+| Öppna positioner | 23 |
 
-**Stoppkriterium:** prisrörelseförlusten (-329.14 $) ska vara mindre än spreadintäkten (+138.88 $). Läge just nu: KLARAR INTE.
+**Stoppkriterium:** prisrörelseförlusten (-330.03 $) ska vara mindre än spreadintäkten (+138.88 $). Läge just nu: KLARAR INTE.
 
 | Dag (UTC) | Fyllnader | Omsättning $ | Spread $ | P&L dag $ | P&L totalt $ |
 | --- | --- | --- | --- | --- | --- |
@@ -28,26 +28,26 @@ Period 2026-12-21 11:00 till 2026-12-29 04:42 UTC. 171 körningar, 135.5 timmar 
 | 2026-12-29 | 114 | 399 | +10.87 | -18.43 | -196.13 |
 | 2026-12-30 | 0 | 0 | +0.00 | +7.46 | -188.67 |
 | 2026-12-31 | 0 | 0 | +0.00 | -21.13 | -209.79 |
-| 2027-01-01 | 0 | 0 | +0.00 | +19.53 | -190.26 |
+| 2027-01-01 | 0 | 0 | +0.00 | +18.64 | -191.16 |
 
-Händelser: DRAGNING 4538, ANSLUTEN 181, STOPPAD 81, AVGJORD 37, AVBROTT 10, DAGSPAUS 8, STOPP 2, NOLLSTÄLLD 1
+Händelser: DRAGNING 4538, ANSLUTEN 181, STOPPAD 82, AVGJORD 43, AVBROTT 10, DAGSPAUS 8, STOPP 2, NOLLSTÄLLD 1
 
 **ROBOTEN ÄR STOPPAD** efter max nedgång från topp. Inga nya bud läggs förrän den nollställs manuellt.
 
-Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -566.02 $ under samma period.
+Jämförelse: timsimuleringen (B, Polymarket, alla kategorier) ändrades -586.83 $ under samma period.
 
 Sämsta marknader:
 - -30.21 $ H200 average rental price in December 2026? | Above $5.50
 - -19.48 $ Lowest temperature in Hong Kong on December 22? | 13°C
+- -16.95 $ How many Jensen Huang affairs will be reported by December 31? | 4
 - -15.57 $ Will Anthropic’s valuation hit __ by December 31? | ↑$2.25T
 - -14.87 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $120M+
-- -13.95 $ "Avengers: Doomsday" 2nd Weekend Box Office? | $130M+
 
 Bästa marknader:
 - +19.02 $ Highest temperature in Munich on December 23? | 6°C
 - +11.64 $ Next Claude Opus (5.6+) released by...? | December 24
+- +11.39 $ Measles cases in U.S. in 2026? | ↑10k
 - +9.91 $ B300 average rental price in December 2026? | Above $10.50
 - +8.13 $ "The Hunger Games: Sunrise on the Reaping" total domestic gross by December 31? | 320-340M
-- +7.77 $ Next Claude Opus (5.6+) released by...? | December 25
 
 Papper, inte riktiga pengar. Fyllnad räknas mot riktiga avslut efter 1 s fördröjning.
