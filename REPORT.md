@@ -1,9 +1,9 @@
 # pmscan-rapport
 
-Uppdaterad 2027-01-02 00:19
+Uppdaterad 2027-01-02 01:35
 
 ```
-PERIOD  2026-12-03 13:38  ->  2027-01-02 00:13   (1404 skanningar, 2 med fel)
+PERIOD  2026-12-03 13:38  ->  2027-01-02 01:29   (1406 skanningar, 2 med fel)
 
 MÖJLIGHETER (unika, efter avgifter)
 strategi      plats        antal  median ROI  p90 ROI  median $ klarar +1c  livslängd med.
@@ -29,14 +29,14 @@ STÖRSTA FÖRLUSTER (läs dessa noga, de visar var antagandena brister)
 
 MARKET MAKING (papper)  B = spreadhandel, A = inkonsekvenser via bud
 strat plats        körn.    bud  fyllda fyllgrad   oms. $  spread $  lager $  avg. $    P&L $  expo nu expo max
-A     kalshi         567  79865     165     0.2%      203     14.80   -15.83    0.11    -1.14      261      322
-A     polymarket     567  73286     577     0.8%      979     33.79  -136.90    0.00  -103.10      542      648
-B     kalshi         567  32554    9632    29.6%   114142   3276.07 -2812.50   70.66   392.91     2888     3613
-B     polymarket     567  32637    7746    23.7%    87702   3249.94 -5351.61    0.00 -2101.67     2420     3166
+A     kalshi         568  80005     166     0.2%      206     14.83   -18.55    0.11    -3.84      260      322
+A     polymarket     568  73401     578     0.8%      982     33.79  -134.80    0.00  -101.01      547      648
+B     kalshi         568  32611    9652    29.6%   114386   3284.47 -2877.42   70.76   336.29     2837     3613
+B     polymarket     568  32696    7771    23.8%    87948   3258.76 -5527.81    0.00 -2269.05     2194     3166
   spread $ = vad vi tjänade mot mittpriset när buden fylldes. lager $ = vinst/förlust av att priset rörde sig medan vi satt med positionen
   (negativt = vi blev fyllda av folk som visste mer). P&L = spread + lager - avgifter, inkl. orealiserat till mittpris.
 
-A-PAKET: 11320 lagda, 593 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
+A-PAKET: 11340 lagda, 595 med minst ett ben fyllt, 0 med ALLA ben fyllda (garanterad vinst låst: 0.00 $). Delvis fyllda paket = riktad risk.
 
 SÄMSTA MARKNADER (MM)
    -127.81 $  B polymarket  Will Russia enter Oleksiievo-Druzhkivka again by...? | December 31
